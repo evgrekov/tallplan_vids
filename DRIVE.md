@@ -2,7 +2,7 @@
 
 `My Drive/Projects/TT30/tallplan`:
 - `04_assets/` — официальные материалы TallPlan от команды (не генерим, только берём): `Screenshots/iOS/promo/{ft,cm}/` (18 экранов, locked-версии, `video/` — 7 записей экрана), `ASO/` (App Store, Google Play, us/metric), `Logo/`. Каталог и правила — вкладки `Assets` и `RulesGlobal` (G24–G29)
-- `01_ready/<N>_<формат>/` — финалы по форматам, не по аккаунтам: `1_facts`, `2_ugc`, `3_selfie`, `4_table`, `5_family`, `6_path`, `7_muscle`, `8_odds`; новый формат — следующий номер, номера не меняем. Файл: `<папка>_<тема>[_вариант].mp4`
+- `01_ready/<N>_<формат>/` — финалы по форматам, не по аккаунтам: `1_facts`, `2_ugc`, `3_selfie`, `4_table`, `5_family`, `6_path`, `7_muscle`, `8_odds`, `9_quiz`, `10_grid`, `11_mascot`, `12_stopmo`, `13_myth`, `14_exercise`, `15_formcheck`, `16_slides`, `17_mannequin`; новый формат — следующий номер, номера не меняем. Файл: `<папка>_<тема>[_вариант].mp4`
 - `01_ready/_archive/<формат>/` — старые финалы прошлых партий (до 2026-11-25), не в очереди
 - `02_sources/` — `brand/` (киты, мокапы), `references/` (`<формат>_<папка>.mp4` + `.info.json` с исходной ссылкой, `youtube/`), `our-top10-posts/`
 - `03_work/` — кадры, клипы, голос, музыка, черновики; раскладка как в репо (`3d/ad4/` ↔ `03_work/3d/ad4/`)
