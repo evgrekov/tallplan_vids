@@ -10,11 +10,11 @@
 | Статистика | `stats/` (старый аккаунт @go_.tall: `tiktok_go_tall.md`; наши аккаунты: `stats/ours/`; чужие каналы: `stats/refs/<handle>/`) + `top10/` (разбор слайдов топ-10 постов) |
 | Общая таблица фермы | Google Sheet «TT farm accounts», id `1XfssHqNvfstrUMoLvSEWP0U-q4wvFnnTapwADjAJu-M` (см. ниже) |
 | Выводы по референсам | `research/INSIGHTS.md` |
-| Медиа | Google Drive `My Drive/Projects/TT30/tallplan` ([TT30](https://drive.google.com/drive/folders/1l4HFp1fJXSZIwr82rDOz29jwjxJiGLRE), [tallplan](https://drive.google.com/drive/folders/1C7IKWNLZWZpoxw-gmmiZOg7-sk8jsMNu)): `01_ready/` (архив прежних финалов, новые туда не кладём), `02_sources/` (бренд, референсы, топ-10), `03_work/` (раскладка как в репо), `04_assets/` (официальные материалы TallPlan: экраны и записи экрана в `Screenshots/iOS/promo/{ft,cm}`, ASO для App Store и Google Play, логотипы; каталог — вкладка `Assets`). Раскладка — `DRIVE.md` |
+| Медиа | Google Drive `My Drive/Projects/TT30/tallplan` ([TT30](https://drive.google.com/drive/folders/1l4HFp1fJXSZIwr82rDOz29jwjxJiGLRE), [tallplan](https://drive.google.com/drive/folders/1C7IKWNLZWZpoxw-gmmiZOg7-sk8jsMNu)): `01_ready/<N>_<формат>/` (финалы по форматам: `1_facts`, `2_ugc`, `3_selfie`, `4_table`, `5_family`, `6_path`, `7_muscle`, `8_odds`; новый формат — следующий номер, номера не меняем), `02_sources/` (бренд, референсы, топ-10), `03_work/` (раскладка как в репо), `04_assets/` (официальные материалы TallPlan: экраны и записи экрана в `Screenshots/iOS/promo/{ft,cm}`, ASO для App Store и Google Play, логотипы; каталог — вкладка `Assets`). Раскладка — `DRIVE.md` |
 | brand-ассеты, которые читают скрипты (лого, скриншоты, `man.png`, `packshot.png`, шрифты) | и в репо, и на Drive |
 | Real-ESRGAN (`3d/tools/realesrgan`, 70 МБ) | только локально в репо (gitignored); при потере — скачать ncnn-vulkan сборку с github.com/xinntao/Real-ESRGAN |
 
-Новые генерации пишутся в папки репо (медиа там игнорируется git). Готовый ролик кладём в папку формата `My Drive/Projects/TT/<формат>/tallplan_<формат>_N.mp4` (нумерация продолжается, не перезаписываем) — и всё: без учёта в таблицах и `DRIVE.md`, без текстов постов, без привязки к аккаунтам.
+Новые генерации пишутся в папки репо (медиа там игнорируется git). Готовый ролик кладём в `01_ready/<N>_<формат>/<папка>_<тема>.mp4` (не перезаписываем) — и всё: без учёта в таблицах и `DRIVE.md`, без текстов постов, без привязки к аккаунтам.
 
 ## Общие правила (для всех форматов)
 - **Перед любой новой генерацией сверяемся с вкладками `Rules*` общей таблицы** (шаблон канала → общие правила → активные тренды) — только читаем; ID применённых правил пишем в спеку. Новые выводы из `research/INSIGHTS.md` переносим туда же.

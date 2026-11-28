@@ -2,7 +2,7 @@
 
 `My Drive/Projects/TT30/tallplan`:
 - `04_assets/` — официальные материалы TallPlan от команды (не генерим, только берём): `Screenshots/iOS/promo/{ft,cm}/` (18 экранов, locked-версии, `video/` — 7 записей экрана), `ASO/` (App Store, Google Play, us/metric), `Logo/`. Каталог и правила — вкладки `Assets` и `RulesGlobal` (G24–G29)
-- `01_ready/` — финалы прошлых партий по аккаунтам фермы (до 2026-11-28), архив: новые туда не кладём
+- `01_ready/<N>_<формат>/` — финалы по форматам, не по аккаунтам: `1_facts`, `2_ugc`, `3_selfie`, `4_table`, `5_family`, `6_path`, `7_muscle`, `8_odds`; новый формат — следующий номер, номера не меняем. Файл: `<папка>_<тема>[_вариант].mp4`
 - `01_ready/_archive/<формат>/` — старые финалы прошлых партий (до 2026-11-25), не в очереди
 - `02_sources/` — `brand/` (киты, мокапы), `references/` (`<формат>_<папка>.mp4` + `.info.json` с исходной ссылкой, `youtube/`), `our-top10-posts/`
 - `03_work/` — кадры, клипы, голос, музыка, черновики; раскладка как в репо (`3d/ad4/` ↔ `03_work/3d/ad4/`)
@@ -13,7 +13,7 @@
 
 `My Drive/Projects/TT30/supaintent` — отдельный проект SupaIntent (код в `supaintent/`): `01_ready/<папка>.mp4` (финал `out/final.mp4`; `stage3d_<id>.mp4` из `stage3d/videos/<id>`), `03_work/` — раскладка как в `supaintent/`; `hotleads/` (LinkedIn-сборщик лидов через Bright Data: скрипты, `data/hotleads.sqlite`, `runs/`, запуск — его `README.md`, ключ `BRIGHTDATA_API` из `.env`) и `агентства/` (данные по агентствам) — перенесены из `~/Desktop/SI` как есть.
 
-Новый ролик (с 2026-11-28): генерируем в папке репо → финал в `My Drive/Projects/TT/<формат>/tallplan_<формат>_N.mp4`, референс в `02_sources/references/`, остальное в `03_work/<та же папка>`. Никакого учёта: ни строк в `Vids`, ни строк в таблице ниже, ни текстов постов, ни привязки к аккаунтам.
+Новый ролик (с 2026-11-28): генерируем в папке репо → финал в `01_ready/<N>_<формат>/<папка>_<тема>.mp4`, референс в `02_sources/references/`, остальное в `03_work/<та же папка>`. Никакого учёта: ни строк в `Vids`, ни строк в таблице ниже, ни текстов постов, ни привязки к аккаунтам.
 
 ## Готовые ролики (архив до 2026-11-28, больше не пополняем)
 | Файл | Формат | Тема | Рабочая папка |
@@ -55,30 +55,30 @@
 | `_archive/muscle-reels/sleep.mp4` | muscle reel | sleep | `muscle/sleep` |
 | `_archive/muscle-reels/test.mp4` | muscle reel | test | `muscle/test` |
 | `_archive/muscle-reels/upback.mp4` | muscle reel | upback | `muscle/upback` |
-| `tt31_tallmcpyvts/f1_01_3-moves-to-stand-taller.mp4` | muscle remix (old clips, new voice) | 3 moves to stand taller | `muscle/f1_01` |
-| `tt31_tallmcpyvts/f1_02_stand-taller-tonight.mp4` | muscle remix + real app recording v03 | stand taller by tonight | `muscle/f1_02` |
-| `tt31_tallmcpyvts/f1_03_stretches-before-bed.mp4` | muscle remix + real app screen 07-sleep | 3 stretches before bed | `muscle/f1_03` |
-| `tt2_heightguide0/boys_average-height-by-age.mp4` | reveal table | Average height · boys by age | `table/boys` |
-| `tt2_heightguide0/girls_average-height-by-age.mp4` | reveal table | Average height · girls by age | `table/girls` |
-| `tt2_heightguide0/sleep_hours-of-sleep-by-age.mp4` | reveal table | Sleep to grow · hours and bedtime by age | `table/sleep` |
-| `tt2_heightguide0/gta6_how-much-you-grew-since-gta6.mp4` | reveal table (T-GTA6) | How much you grew since GTA 6 was announced | `table/gta6` |
-| `tt1_heightexpert7/odds_if-you-are-5-10-at-15.mp4` | face + odds (C-FACE) | If you are 5'10 at 15 | `slides/quiz/odds` |
-| `tt1_heightexpert7/xmas_christmas-wish-be-taller.mp4` | face + odds (C-FACE, T-XMAS) | Christmas wish: be taller? | `slides/quiz/xmas` |
-| `tt4_heightquest2/jake_how-tall-will-i-be.mp4` | comment reply, stick family (C-HTW) | Jake 15, 5'7: how tall will I be | `family/jake` |
-| `tt4_heightquest2/mia_am-i-done-growing.mp4` | comment reply, stick family (C-HTW) | Mia 13, 5'1: am I done growing | `family/mia` |
-| `tt4_heightquest2/xmas_did-you-grow-grandpa-genes.mp4` | comment reply, stick family (C-HTW, T-XMAS-2) | Christmas: did you grow? grandpa genes | `family/xmas` |
-| `tt7_user9813356728773/173_final-height-173cm-year-by-year.mp4` | final height path (C-STAT) | Final height 173 cm year by year | `path/173` |
-| `tt7_user9813356728773/183_final-height-183cm-year-by-year.mp4` | final height path (C-STAT) | Final height 183 cm year by year | `path/183` |
-| `tt7_user9813356728773/191_final-height-191cm-year-by-year.mp4` | final height path (C-STAT) | Final height 191 cm year by year | `path/191` |
-| `tt33_kateabsz3ot/a13_if-youre-13-height-at-18.mp4` | selfie + height table (C-SELF) | If you're 13: height at 18 | `selfie/a13` |
-| `tt33_kateabsz3ot/a14_if-youre-14-height-at-18.mp4` | selfie + height table (C-SELF) | If you're 14: height at 18 | `selfie/a14` |
-| `tt33_kateabsz3ot/a15_if-youre-15-height-at-18.mp4` | selfie + height table (C-SELF) | If you're 15: height at 18 | `selfie/a15` |
-| `ugc_no-handle-yet/u01_wait-ill-be-6-3.mp4` | UGC reaction + app screens (C-UGC-1) | Wait… I'll be 6'3?! | `ugc/u01` |
-| `ugc_no-handle-yet/u02_dads-5-8-me.mp4` | UGC reaction + app screens (C-UGC-1) | Dad's 5'8. Me?! | `ugc/u02` |
-| `ugc_no-handle-yet/u03_still-growing-at-19.mp4` | UGC reaction + app screens (C-UGC-1) | Still growing at 19?! | `ugc/u03` |
-| `ugc_no-handle-yet/u04_top-7-for-my-age.mp4` | UGC reaction + app screens (C-UGC-1) | Top 7 0.000000or my age?! | `ugc/u04` |
-| `ugc_no-handle-yet/u05_4-more-inches-xmas.mp4` | UGC reaction + app screens (C-UGC-1) | 4 more inches?! (T-XMAS) | `ugc/u05` |
-| `ugc_no-handle-yet/u06_wait-sleep-matters.mp4` | UGC reaction + app screens (C-UGC-1) | Wait, sleep matters?! | `ugc/u06` |
+| `7_muscle/f1_01_3-moves-to-stand-taller.mp4` | muscle remix (old clips, new voice) | 3 moves to stand taller | `muscle/f1_01` |
+| `7_muscle/f1_02_stand-taller-tonight.mp4` | muscle remix + real app recording v03 | stand taller by tonight | `muscle/f1_02` |
+| `7_muscle/f1_03_stretches-before-bed.mp4` | muscle remix + real app screen 07-sleep | 3 stretches before bed | `muscle/f1_03` |
+| `4_table/boys_average-height-by-age.mp4` | reveal table | Average height · boys by age | `table/boys` |
+| `4_table/girls_average-height-by-age.mp4` | reveal table | Average height · girls by age | `table/girls` |
+| `4_table/sleep_hours-of-sleep-by-age.mp4` | reveal table | Sleep to grow · hours and bedtime by age | `table/sleep` |
+| `4_table/gta6_how-much-you-grew-since-gta6.mp4` | reveal table (T-GTA6) | How much you grew since GTA 6 was announced | `table/gta6` |
+| `8_odds/odds_if-you-are-5-10-at-15.mp4` | face + odds (C-FACE) | If you are 5'10 at 15 | `slides/quiz/odds` |
+| `8_odds/xmas_christmas-wish-be-taller.mp4` | face + odds (C-FACE, T-XMAS) | Christmas wish: be taller? | `slides/quiz/xmas` |
+| `5_family/jake_how-tall-will-i-be.mp4` | comment reply, stick family (C-HTW) | Jake 15, 5'7: how tall will I be | `family/jake` |
+| `5_family/mia_am-i-done-growing.mp4` | comment reply, stick family (C-HTW) | Mia 13, 5'1: am I done growing | `family/mia` |
+| `5_family/xmas_did-you-grow-grandpa-genes.mp4` | comment reply, stick family (C-HTW, T-XMAS-2) | Christmas: did you grow? grandpa genes | `family/xmas` |
+| `6_path/173_final-height-173cm-year-by-year.mp4` | final height path (C-STAT) | Final height 173 cm year by year | `path/173` |
+| `6_path/183_final-height-183cm-year-by-year.mp4` | final height path (C-STAT) | Final height 183 cm year by year | `path/183` |
+| `6_path/191_final-height-191cm-year-by-year.mp4` | final height path (C-STAT) | Final height 191 cm year by year | `path/191` |
+| `3_selfie/a13_if-youre-13-height-at-18.mp4` | selfie + height table (C-SELF) | If you're 13: height at 18 | `selfie/a13` |
+| `3_selfie/a14_if-youre-14-height-at-18.mp4` | selfie + height table (C-SELF) | If you're 14: height at 18 | `selfie/a14` |
+| `3_selfie/a15_if-youre-15-height-at-18.mp4` | selfie + height table (C-SELF) | If you're 15: height at 18 | `selfie/a15` |
+| `2_ugc/u01_wait-ill-be-6-3.mp4` | UGC reaction + app screens (C-UGC-1) | Wait… I'll be 6'3?! | `ugc/u01` |
+| `2_ugc/u02_dads-5-8-me.mp4` | UGC reaction + app screens (C-UGC-1) | Dad's 5'8. Me?! | `ugc/u02` |
+| `2_ugc/u03_still-growing-at-19.mp4` | UGC reaction + app screens (C-UGC-1) | Still growing at 19?! | `ugc/u03` |
+| `2_ugc/u04_top-7-for-my-age.mp4` | UGC reaction + app screens (C-UGC-1) | Top 7 0.000000or my age?! | `ugc/u04` |
+| `2_ugc/u05_4-more-inches-xmas.mp4` | UGC reaction + app screens (C-UGC-1) | 4 more inches?! (T-XMAS) | `ugc/u05` |
+| `2_ugc/u06_wait-sleep-matters.mp4` | UGC reaction + app screens (C-UGC-1) | Wait, sleep matters?! | `ugc/u06` |
 | `_archive/mascot/char01_unlock-your-full-height-with-rulo.mp4` | mascot cut-out | Unlock Your Full Height with Rulo | `slides/char1` |
 | `_archive/mascot/char02_shrimpy-s-guide-to-standing-taller.mp4` | mascot cut-out | Shrimpy's Guide to Standing Taller | `slides/char2` |
 | `_archive/mascot/char03_can-you-actually-grow-taller.mp4` | mascot cut-out | Can You Actually Grow Taller? | `slides/char3` |
@@ -101,16 +101,16 @@
 | `_archive/facts/facts02_how-human-height-changed-around-the-world.mp4` | facts explainer | How Human Height Changed Around the World | `slides/facts2` |
 | `_archive/facts/facts03_why-your-height-changes-every-day.mp4` | facts explainer | Why Your Height Changes Every Day | `slides/facts3` |
 | `_archive/facts/facts04_how-fast-do-humans-actually-grow.mp4` | facts explainer | How Fast Do Humans Actually Grow? | `slides/facts4` |
-| `yt_tallplan/facts05_sleep-and-height-why-teens-need-more-rest.mp4` | facts explainer (YouTube) | Sleep and Height: Why Teens Need More Rest | `slides/facts5` |
-| `yt_tallplan/facts06_posture-how-many-inches-slouching-hides.mp4` | facts explainer (YouTube) | Posture: How Many Inches Slouching Hides | `slides/facts6` |
-| `yt_tallplan/facts07_how-tall-will-you-be-the-science-of-height-prediction.mp4` | facts explainer (YouTube) | How Tall Will You Be? The Science of Height Prediction | `slides/facts7` |
-| `yt_tallplan/facts08_will-you-be-taller-by-next-christmas.mp4` | facts explainer (YouTube) | Will You Be Taller By Next Christmas? | `slides/facts8` |
-| `yt_tallplan/facts09_hands-and-feet-grow-first-early-signs-of-a-growth-spurt.mp4` | facts explainer (YouTube) | Hands and Feet Grow First: Early Signs of a Growth Spurt | `slides/facts9` |
-| `yt_tallplan/facts10_does-basketball-make-you-taller.mp4` | facts explainer (YouTube) | Does Basketball Make You Taller? | `slides/facts10` |
-| `yt_tallplan/facts11_what-to-eat-to-reach-your-natural-height.mp4` | facts explainer (YouTube) | What to Eat to Reach Your Natural Height | `slides/facts11` |
-| `yt_tallplan/facts12_why-some-teens-grow-later.mp4` | facts explainer (YouTube) | Why Some Teens Grow Later | `slides/facts12` |
-| `yt_tallplan/facts13_does-coffee-stunt-your-growth.mp4` | facts explainer (YouTube) | Does Coffee Stunt Your Growth? | `slides/facts13` |
-| `yt_tallplan/facts14_growth-charts-are-you-on-track.mp4` | facts explainer (YouTube) | Growth charts: are you on track? | `slides/facts14` |
+| `1_facts/facts05_sleep-and-height-why-teens-need-more-rest.mp4` | facts explainer (YouTube) | Sleep and Height: Why Teens Need More Rest | `slides/facts5` |
+| `1_facts/facts06_posture-how-many-inches-slouching-hides.mp4` | facts explainer (YouTube) | Posture: How Many Inches Slouching Hides | `slides/facts6` |
+| `1_facts/facts07_how-tall-will-you-be-the-science-of-height-prediction.mp4` | facts explainer (YouTube) | How Tall Will You Be? The Science of Height Prediction | `slides/facts7` |
+| `1_facts/facts08_will-you-be-taller-by-next-christmas.mp4` | facts explainer (YouTube) | Will You Be Taller By Next Christmas? | `slides/facts8` |
+| `1_facts/facts09_hands-and-feet-grow-first-early-signs-of-a-growth-spurt.mp4` | facts explainer (YouTube) | Hands and Feet Grow First: Early Signs of a Growth Spurt | `slides/facts9` |
+| `1_facts/facts10_does-basketball-make-you-taller.mp4` | facts explainer (YouTube) | Does Basketball Make You Taller? | `slides/facts10` |
+| `1_facts/facts11_what-to-eat-to-reach-your-natural-height.mp4` | facts explainer (YouTube) | What to Eat to Reach Your Natural Height | `slides/facts11` |
+| `1_facts/facts12_why-some-teens-grow-later.mp4` | facts explainer (YouTube) | Why Some Teens Grow Later | `slides/facts12` |
+| `1_facts/facts13_does-coffee-stunt-your-growth.mp4` | facts explainer (YouTube) | Does Coffee Stunt Your Growth? | `slides/facts13` |
+| `1_facts/facts14_growth-charts-are-you-on-track.mp4` | facts explainer (YouTube) | Growth charts: are you on track? | `slides/facts14` |
 | `_archive/form-fixes/fx01_plank-fix-dead-bug.mp4` | wrong vs right form | Plank Fix + Dead Bug | `slides/fx1` |
 | `_archive/form-fixes/fx10_hamstring-stretch-mistake-fix.mp4` | wrong vs right form | Hamstring Stretch Mistake Fix | `slides/fx10` |
 | `_archive/form-fixes/fx02_dead-hang-fix-for-taller-posture.mp4` | wrong vs right form | Dead Hang Fix for Taller Posture | `slides/fx2` |
