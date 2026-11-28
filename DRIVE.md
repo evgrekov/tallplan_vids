@@ -2,7 +2,7 @@
 
 `My Drive/Projects/TT30/tallplan`:
 - `04_assets/` — официальные материалы TallPlan от команды (не генерим, только берём): `Screenshots/iOS/promo/{ft,cm}/` (18 экранов, locked-версии, `video/` — 7 записей экрана), `ASO/` (App Store, Google Play, us/metric), `Logo/`. Каталог и правила — вкладки `Assets` и `RulesGlobal` (G24–G29)
-- `01_ready/<tt№>_<handle>/` — финалы в работе, разложены по аккаунтам фермы (`tt31_tallmcpyvts/`, `tt2_heightguide0/`, `tt1_heightexpert7/`, `tt4_heightquest2/`, `tt7_user9813356728773/`, `tt33_kateabsz3ot/`, `ugc_no-handle-yet/` — новый UGC-аккаунт, хэндла пока нет (переименовать в `<tt№>_<handle>/`, когда появится), `yt_tallplan/` — YouTube-канал Tallplan, не ферма, в `Vids` не ставим): `<папка>_<тема>[_вариант].mp4`; каждый стоит в очереди `Vids`
+- `01_ready/` — финалы прошлых партий по аккаунтам фермы (до 2026-11-28), архив: новые туда не кладём
 - `01_ready/_archive/<формат>/` — старые финалы прошлых партий (до 2026-11-25), не в очереди
 - `02_sources/` — `brand/` (киты, мокапы), `references/` (`<формат>_<папка>.mp4` + `.info.json` с исходной ссылкой, `youtube/`), `our-top10-posts/`
 - `03_work/` — кадры, клипы, голос, музыка, черновики; раскладка как в репо (`3d/ad4/` ↔ `03_work/3d/ad4/`)
@@ -13,9 +13,9 @@
 
 `My Drive/Projects/TT30/supaintent` — отдельный проект SupaIntent (код в `supaintent/`): `01_ready/<папка>.mp4` (финал `out/final.mp4`; `stage3d_<id>.mp4` из `stage3d/videos/<id>`), `03_work/` — раскладка как в `supaintent/`; `hotleads/` (LinkedIn-сборщик лидов через Bright Data: скрипты, `data/hotleads.sqlite`, `runs/`, запуск — его `README.md`, ключ `BRIGHTDATA_API` из `.env`) и `агентства/` (данные по агентствам) — перенесены из `~/Desktop/SI` как есть.
 
-Новый ролик: генерируем в папке репо → финал в `01_ready/<tt№>_<handle>/` + строка в `Vids`, референс в `02_sources/references/`, остальное в `03_work/<та же папка>`.
+Новый ролик (с 2026-11-28): генерируем в папке репо → финал в `My Drive/Projects/TT/<формат>/tallplan_<формат>_N.mp4`, референс в `02_sources/references/`, остальное в `03_work/<та же папка>`. Никакого учёта: ни строк в `Vids`, ни строк в таблице ниже, ни текстов постов, ни привязки к аккаунтам.
 
-## Готовые ролики
+## Готовые ролики (архив до 2026-11-28, больше не пополняем)
 | Файл | Формат | Тема | Рабочая папка |
 |---|---|---|---|
 | `_archive/3d-remakes/ad02.mp4` | 3d remake | ad02 | `3d/ad2` |

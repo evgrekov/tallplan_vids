@@ -10,14 +10,14 @@
 | Статистика | `stats/` (старый аккаунт @go_.tall: `tiktok_go_tall.md`; наши аккаунты: `stats/ours/`; чужие каналы: `stats/refs/<handle>/`) + `top10/` (разбор слайдов топ-10 постов) |
 | Общая таблица фермы | Google Sheet «TT farm accounts», id `1XfssHqNvfstrUMoLvSEWP0U-q4wvFnnTapwADjAJu-M` (см. ниже) |
 | Выводы по референсам | `research/INSIGHTS.md` |
-| Медиа | Google Drive `My Drive/Projects/TT30/tallplan` ([TT30](https://drive.google.com/drive/folders/1l4HFp1fJXSZIwr82rDOz29jwjxJiGLRE), [tallplan](https://drive.google.com/drive/folders/1C7IKWNLZWZpoxw-gmmiZOg7-sk8jsMNu)): `01_ready/<tt№>_<handle>/` (по аккаунтам; старое в `01_ready/_archive/`), `02_sources/` (бренд, референсы, топ-10), `03_work/` (раскладка как в репо), `04_assets/` (официальные материалы TallPlan: экраны и записи экрана в `Screenshots/iOS/promo/{ft,cm}`, ASO для App Store и Google Play, логотипы; каталог — вкладка `Assets`). Индекс роликов — `DRIVE.md` |
+| Медиа | Google Drive `My Drive/Projects/TT30/tallplan` ([TT30](https://drive.google.com/drive/folders/1l4HFp1fJXSZIwr82rDOz29jwjxJiGLRE), [tallplan](https://drive.google.com/drive/folders/1C7IKWNLZWZpoxw-gmmiZOg7-sk8jsMNu)): `01_ready/` (архив прежних финалов, новые туда не кладём), `02_sources/` (бренд, референсы, топ-10), `03_work/` (раскладка как в репо), `04_assets/` (официальные материалы TallPlan: экраны и записи экрана в `Screenshots/iOS/promo/{ft,cm}`, ASO для App Store и Google Play, логотипы; каталог — вкладка `Assets`). Раскладка — `DRIVE.md` |
 | brand-ассеты, которые читают скрипты (лого, скриншоты, `man.png`, `packshot.png`, шрифты) | и в репо, и на Drive |
 | Real-ESRGAN (`3d/tools/realesrgan`, 70 МБ) | только локально в репо (gitignored); при потере — скачать ncnn-vulkan сборку с github.com/xinntao/Real-ESRGAN |
 
-Новые генерации пишутся в папки репо (медиа там игнорируется git), дальше раскладываем на Drive по правилу из `DRIVE.md`.
+Новые генерации пишутся в папки репо (медиа там игнорируется git). Готовый ролик кладём в папку формата `My Drive/Projects/TT/<формат>/tallplan_<формат>_N.mp4` (нумерация продолжается, не перезаписываем) — и всё: без учёта в таблицах и `DRIVE.md`, без текстов постов, без привязки к аккаунтам.
 
 ## Общие правила (для всех форматов)
-- **Перед любой новой генерацией сверяемся с вкладками `Rules*` общей таблицы** (шаблон канала → общие правила → активные тренды), ID применённых правил пишем в спеку и в `Vids.notes`. Новые выводы из `research/INSIGHTS.md` переносим туда же.
+- **Перед любой новой генерацией сверяемся с вкладками `Rules*` общей таблицы** (шаблон канала → общие правила → активные тренды) — только читаем; ID применённых правил пишем в спеку. Новые выводы из `research/INSIGHTS.md` переносим туда же.
 - **Нейросети только свои ключи:** Google (Gemini — анализ, планы, QA, TTS, видео omni, музыка Lyria) и OpenAI (картинки gpt-image, озвучка). Озвучка OpenAI — только `slides/oai.speech` → `slides/say_rt.py` на `gpt-realtime-2.1-mini` (Realtime API; Speech API модели `gpt-4o-mini-tts`/`tts-1` отключают 6.01.2027). Голос по умолчанию `cedar`, бодрость задаёт текст стиля, а не speed (speed ≠ 1 — ffmpeg atempo); модель сверяет транскрипт с текстом и переделывает перефраз. fal — только `gen/`. Higgsfield/ElevenLabs не используем.
 - **Видео-генерация — самый дорогой шаг.** Сначала собираем из уже сгенерированного футажа (Drive `03_work`): новый голос, картинки, подписи дешёвые.
 - **Всегда считаем и пишем итоговую стоимость** (с разбивкой Google / OpenAI). Бюджет-кэп на ролик в `3d/auto.py` — $2.
@@ -55,14 +55,14 @@
 | `supaintent/` | **Другой проект — SupaIntent:** TikTok 30 с про видимость брендов в ChatGPT (скриншоты, персонаж Dana, 3D-сцена `stage3d`). Медиа — Drive `TT30/supaintent` | см. README | — | `supaintent/README.md` |
 
 ## TikTok-ферма: кто что делает
-- **Мы (этот репо):** генерируем ролики, собираем статистику своих и чужих аккаунтов, исследуем референсы.
+- **Мы (этот репо):** только производим ролики и кладём их в папки (см. «Где что хранится»), по просьбе собираем статистику и исследуем референсы. В `Vids` не пишем, описания/подписи постов не делаем, ролики с аккаунтами не соотносим.
 - **Агент друга (вне репо, со своими доступами):** постит ролики по аккаунтам и сам выбирает время.
 - Связь — общая таблица. Вкладки:
 
 | Вкладка | Чья | Что |
 |---|---|---|
 | `README` | общая | инструкция по ролям: что делает генерация, что публикация, статусы |
-| `Vids` | общая | очередь и опубликованные ролики. Мы: handle, duration_s, description, sound, notes, статистика, `status=queue`. Публикация: url, post_id, posted, `status` (posted / problem / skipped / removed), `publisher_notes` (сбои, наблюдения). При сборе статистики читаем `publisher_notes` |
+| `Vids` | публикация | очередь и опубликованные ролики (ведёт публикация, мы не пишем): url, post_id, posted, `status` (posted / problem / skipped / removed), `publisher_notes` (сбои, наблюдения). При сборе статистики читаем `publisher_notes` |
 | `Stats` | наша | журнал снимков статистики по роликам (дата снимка, `kind`: `ref` — чужие); формулы ER и возраста |
 | `ChannelStats` | наша | снимки по каналам: подписчики, видео, медиана/максимум просмотров |
 | `Accounts` | друга | аккаунты фермы. **Колонку паролей не читаем и не используем** |
