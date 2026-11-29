@@ -1,7 +1,6 @@
 {
  "rules": "C-STAT-1..3, G01 G02 G03 G04 G07 G08 G10 G11 G12 G15 G19 G30 G31",
  "final_cm": 168,
- "openai_voice": "cedar",
  "voice": "Confident male narrator for a TikTok infographic: brisk steady pace, clear punchy numbers, very short pauses.",
  "music": "7660885098547497750_original-sound_.mp3",
  "addon": {
@@ -25,5 +24,6 @@
   "say": "Dad one seventy? Most sons land within a few centimeters of their dad. Genes run in families."
  },
  "speed": 1.08,
- "app": false
+ "app": false,
+ "tts_voice": "Orus"
 }

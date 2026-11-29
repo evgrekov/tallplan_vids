@@ -4,7 +4,9 @@ import pathlib, random, subprocess, sys, wave
 from PIL import Image, ImageDraw, ImageFont
 ROOT = pathlib.Path(__file__).parent.parent
 sys.path[:0] = [str(ROOT / "slides"), str(ROOT / "muscle")]
-import oai
+sys.path.append(str(ROOT / "3d"))
+import oai, api
+from voice import heard
 from assemble import packshot
 
 W, H, LIME = 1080, 1920, "#c8f03c"
@@ -17,15 +19,29 @@ def font(size, wght=800):
 
 def ftin(i): return f"{i // 12}'{i % 12}\""
 
+def gspeech(text, style, voice, speed=1.0):
+    """Gemini TTS (spec "tts_voice", see 3d/pipeline/prompts/voices.txt) → raw PCM s16le 24 kHz mono, silence trimmed, `speed` via atempo."""
+    prompt = f"# AUDIO PROFILE\n{style}\n# DIRECTOR'S NOTES\nRead ONLY the transcript, numbers exactly as written.\n# TRANSCRIPT\n{text}"
+    trim, n = "silenceremove=start_periods=1:start_threshold=-45dB", len(text.split())
+    for _ in range(3):
+        wav = api.data(api.gemini("gemini-3.8-flash-tts", [{"text": prompt}], responseModalities=["AUDIO"],
+                                  speechConfig={"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}))
+        if n // 2 <= heard(wav) <= n + 1:  # far fewer words = empty/cut audio (hangs the amix; numbers like 6'5 count as one), more = it read the profile aloud
+            return subprocess.run(["ffmpeg", "-v", "error", "-i", "-", "-af", f"{trim},areverse,{trim},areverse,atempo={speed}", "-f", "s16le", "-ar", "24000", "-ac", "1", "-"],
+                                  input=wav, capture_output=True, check=True).stdout
+        print(f"🔁 TTS said the wrong number of words for \"{text[:40]}…\", retrying")
+    raise SystemExit(f"❌ TTS failed 3× on \"{text}\"")
+
 def say(d, spec, name, text):
     """One TTS line → <d>/vo/<name>.wav (cached), returns (path, seconds)."""
     out = d / f"vo/{name}.wav"
     out.parent.mkdir(exist_ok=True)
     if not out.exists():
         print(f"🎙️  {name}: {text}")
+        pcm = (gspeech(text, spec["voice"], spec["tts_voice"], spec.get("speed", 1.0)) if "tts_voice" in spec
+               else oai.speech(text, spec["voice"], spec["openai_voice"], spec.get("speed", 1.0)))  # before opening: a failed call leaves no empty cache
         with wave.open(str(out), "wb") as w:
-            w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000)
-            w.writeframes(oai.speech(text, spec["voice"], spec["openai_voice"], spec.get("speed", 1.0)))
+            w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm)
     with wave.open(str(out)) as w: return out, w.getnframes() / w.getframerate()
 
 def timeline(lines, gap=0.15):
@@ -103,4 +119,4 @@ def render(d, states, starts, cues, end, app_t, card, music=None, music_db=-22):
                     "-map", "[v]", "-map", "[aout]", "-t", f"{T:.2f}", "-c:v", "libx264", "-crf", "18", "-c:a", "aac", "-b:a", "192k", cut], check=True)
     if card: packshot(cut, ps, str(d / "final.mp4"))
     else: pathlib.Path(cut).replace(d / "final.mp4")
-    print(f"✅ {d / 'final.mp4'} · {T:.1f}s · 💰 OpenAI TTS ~${oai.spent:.3f}")
+    print(f"✅ {d / 'final.mp4'} · {T:.1f}s · 💰 OpenAI TTS ~${oai.spent:.3f} · Google TTS ~${api.spent:.3f}")

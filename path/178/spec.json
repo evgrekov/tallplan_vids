@@ -1,7 +1,6 @@
 {
  "rules": "C-STAT-1..3, G01 G02 G03 G04 G07 G08 G10 G11 G12 G15 G19 G30 G31",
  "final_cm": 178,
- "openai_voice": "cedar",
  "voice": "Confident male narrator for a TikTok infographic: brisk steady pace, clear punchy numbers, very short pauses.",
  "music": "7686277685429652232_original-sound_x.mp3",
  "addon": {
@@ -34,5 +33,6 @@
  },
  "speed": 1.08,
  "app": false,
- "source": "Country averages: NCD-RisC men, rounded"
+ "source": "Country averages: NCD-RisC men, rounded",
+ "tts_voice": "Orus"
 }

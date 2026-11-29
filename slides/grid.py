@@ -3,14 +3,14 @@
 # ///
 """2x2 photo-grid slideshow: per slide a title and 4 labeled photos (OpenAI), cut on the beat of a saved ref sound (G11), packshot.
 Spec: "music" = file in 02_sources/music, "bpm" (halve/double into ~75–130 so a slide lasts 4–6 s), optional "music_start" = first beat (s).
-"app": false (G31): no packshot; the last frame asks "comment your age + height" instead (G07).
+"app": false (G31): no packshot; the last frame asks "comment your age + height" instead (G07). "images": "google" = Gemini flash image instead of OpenAI.
 Usage: uv run grid.py grid/<spec>.json  (outputs next to the spec in a folder of its name; idempotent)
 """
 import json, pathlib, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont
 HERE = pathlib.Path(__file__).parent
 import oai
-from kit import MUSIC
+from kit import MUSIC, api
 
 W, H = 1080, 1920
 BEATS, END = 8, 2.2
@@ -52,7 +52,10 @@ for i, s in enumerate(spec["slides"]):
         t = d / f"t{i}_{j}.png"
         if not t.exists():
             print(f"🖼️  slide {i + 1} tile {j + 1}: {label}...")
-            oai.image(f"{spec['style']} {prompt} Absolutely no text, letters or numbers.", t, quality="low", size="1024x1024")
+            p = f"{spec['style']} {prompt} Absolutely no text, letters or numbers."
+            if spec.get("images") == "google":
+                t.write_bytes(api.data(api.gemini("gemini-3.1-flash-image", [{"text": p}], responseModalities=["IMAGE"], imageConfig={"aspectRatio": "1:1"})))
+            else: oai.image(p, t, quality="low", size="1024x1024")
     slide(i, s, d / f"frame{i}.png", s["title"])
     frames.append(d / f"frame{i}.png")
 last = spec["slides"][-1]  # under the packshot: no old captions; without the app: the comment ask in the title slot
@@ -77,4 +80,4 @@ if app:
                     f"[0][1]overlay=enable='gte(t,{total - END + 0.25:.2f})'", "-c:v", "libx264", "-crf", "18", "-c:a", "copy", d / "final.mp4"], check=True)
     (d / "cut_final.mp4").unlink()
 else: cut.replace(d / "final.mp4")
-print(f"🏁 {d / 'final.mp4'}\n💰 OpenAI (images) ~${oai.spent:.3f}")
+print(f"🏁 {d / 'final.mp4'}\n💰 OpenAI (images) ~${oai.spent:.3f} · Google (images) ~${api.spent:.3f}")
