@@ -1,0 +1,30 @@
+{
+ "rules": "C-STAT-1..3, G01 G02 G03 G04 G07 G08 G10 G11 G12 G15 G19 G30 G31",
+ "final_cm": 201,
+ "openai_voice": "cedar",
+ "voice": "Confident male narrator for a TikTok infographic: brisk steady pace, clear punchy numbers, very short pauses.",
+ "music": "6705026487168272386_tuesday_burak-yeter-danelle-sandoval.m4a",
+ "addon": {
+  "label": "PARENTS FORMULA",
+  "title": "BOYS",
+  "rows": [
+   [
+    "DAD",
+    196
+   ],
+   [
+    "MOM",
+    180
+   ],
+   [
+    "+13, ÷ 2",
+    195
+   ]
+  ],
+  "hl": 2,
+  "say": "Six seven is rare. Even a six five dad and a five eleven mom predict about one ninety-five. You would beat the formula."
+ },
+ "speed": 1.08,
+ "app": false,
+ "source": "Mid-parental height for boys: (dad + mom + 13 cm) / 2"
+}

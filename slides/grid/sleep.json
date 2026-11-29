@@ -1,0 +1,53 @@
+{
+ "rules": "G01 G02 G03 G05 G07 G08 G09 G10 G11 G15 G19 G20 G30 G31",
+ "style": "Photorealistic candid smartphone photo, natural light, an athletic good-looking young man around 20, fully clothed, square crop, aesthetic mood board look.",
+ "bg": "#0b0c12",
+ "music": "7408995708245265157_original-sound_atlantics.mp3",
+ "bpm": 120,
+ "music_start": 0.12,
+ "app": false,
+ "slides": [
+  {
+   "title": "SLEEP HABITS OF\nGUYS WHO STAND TALL",
+   "tiles": [
+    [
+     "Dark room",
+     "Him asleep in a pitch-dark tidy bedroom, blackout curtains."
+    ],
+    [
+     "Phone away",
+     "A phone charging face down on a desk across a dim bedroom."
+    ],
+    [
+     "Same bedtime",
+     "Him turning off a bedside lamp at night, alarm clock showing evening."
+    ],
+    [
+     "8–10 hours",
+     "Him waking up refreshed, stretching in bed, soft morning sun."
+    ]
+   ]
+  },
+  {
+   "title": "WHAT RUINS\nYOUR SLEEP",
+   "tiles": [
+    [
+     "Late energy drinks",
+     "An energy drink can on a desk next to a gaming keyboard at night."
+    ],
+    [
+     "Scrolling in bed",
+     "Him lying in bed lit only by a phone screen at night."
+    ],
+    [
+     "Gaming till 3am",
+     "Him at a gaming desk with RGB lights in a dark room."
+    ],
+    [
+     "Hot stuffy room",
+     "A closed bedroom window and rumpled sheets on a warm night."
+    ]
+   ]
+  }
+ ]
+}

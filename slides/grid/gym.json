@@ -1,0 +1,53 @@
+{
+ "rules": "G01 G02 G03 G05 G07 G08 G09 G10 G11 G15 G19 G20 G30 G31",
+ "style": "Photorealistic candid smartphone photo, natural light, an athletic good-looking young man around 20, fully clothed, square crop, aesthetic mood board look.",
+ "bg": "#0b0d0c",
+ "music": "7660885098547497750_original-sound_.mp3",
+ "bpm": 129.2,
+ "music_start": 0.07,
+ "app": false,
+ "slides": [
+  {
+   "title": "GYM MOVES FOR\nBETTER POSTURE",
+   "tiles": [
+    [
+     "Face pulls",
+     "Him doing cable face pulls in a gym."
+    ],
+    [
+     "Rows",
+     "Him doing a seated cable row with a straight back."
+    ],
+    [
+     "Deadlifts",
+     "Him at the top of a deadlift, standing tall, gym."
+    ],
+    [
+     "Planks",
+     "Him holding a side plank on a gym floor."
+    ]
+   ]
+  },
+  {
+   "title": "SKIP THESE\nMISTAKES",
+   "tiles": [
+    [
+     "Rounded back lifts",
+     "Him lifting a light barbell with a rounded back, side view."
+    ],
+    [
+     "Ego lifting",
+     "Him straining under a heavy barbell on a bench."
+    ],
+    [
+     "No warm-up",
+     "Him walking into a gym straight to the heavy weights."
+    ],
+    [
+     "Skipping legs",
+     "An empty squat rack in a busy gym."
+    ]
+   ]
+  }
+ ]
+}

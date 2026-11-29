@@ -1,0 +1,11 @@
+{
+ "rules": "C-UGC-1, G01 G02 G06 G07 G08 G10 G11 G14 G19 G20 G30 G31",
+ "face": "frame.png = bframe_1 (Nano Banana Pro from u01/avatar.png, prompt frame.txt), channel face",
+ "pose": "evening gym bench, black tee, towel on shoulder, straightens his back + small nod",
+ "sound_from": "ZAKHELO (Slowed) 350K",
+ "hook": "Wait, posture = inches?!",
+ "react": {"file": "react.mp4", "ss": 1.0, "dur": 2.8},
+ "music": "7615235308002936848_zakhelo-slowed_rushex.mp3",
+ "card": {"lines": ["Growth plates close", "around 16–21", "After that, posture", "can add 1–2\" to", "how tall you stand"],
+          "cta": "Comment your\nage + height", "dur": 5.0}
+}

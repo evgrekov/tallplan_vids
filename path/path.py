@@ -5,6 +5,7 @@
 (12 → 18, % of adult height from CDC boys' medians), grey ghosts of past years, finish line at the final height, one add-on card
 (countries / parents...), "genes set your range", TallPlan-style prediction card last, CTA, packshot. Slowed phonk from a ref under the voice.
 The script is the same for every video: the spec only sets the final height and the add-on (C-STAT-1). Only TTS (~$0.02).
+"app": false drops the TallPlan line, card and packshot (G31) and ends on a comment CTA state instead.
 
   uv run path.py <work>/spec.json   -> <work>/final.mp4   (idempotent: delete a wav to redo that line)
 """
@@ -18,7 +19,7 @@ TAGS = {12: "BEFORE THE SPURT", 13: "THE SPURT STARTS", 14: "TURBO MODE · UP TO
         17: "ALMOST DONE", 18: "FINAL HEIGHT"}
 spec_f = pathlib.Path(sys.argv[1]).resolve()
 spec, d = json.loads(spec_f.read_text()), spec_f.parent
-final = spec["final_cm"]
+final, app = spec["final_cm"], spec.get("app", True)
 fin = round(final / 2.54)
 cm = {a: round(final * p / 100) for a, p in PCT.items()}
 assert all(cm[a] < cm[a + 1] for a in range(12, 18)), "heights must grow every year"
@@ -43,6 +44,7 @@ texts = {"intro": f"Final height {ftw(fin)}. {cmw(final).capitalize()} centimete
          "genes": "Genes set your range. Sleep, protein and movement get you to the top of it.",
          "app": "TallPlan predicts your own path.",
          "outro": "How tall are you? Comment your age and height."}
+if not app: del texts["app"]
 cues, end = timeline([say(d, spec, n, t) for n, t in texts.items()])
 
 # 2) states: one full frame per line
@@ -103,6 +105,10 @@ for w, pw in pills:
     dr.text((x + pw / 2, 1385), w, font=f, fill="#111", anchor="mm"); x += pw + 30
 states.append(im)
 
+if not app:  # G07: the comment ask on screen while the outro line plays
+    im, dr = stage("YOUR TURN", "COMMENT", "YOUR AGE + HEIGHT")
+    finish(dr); figure(im, 600, GROUND, final * PXC, LIME, 0, face="#111"); states.append(im)
+
 # 3) TallPlan card last (C-STAT-3), slowed phonk from the ref under the voice
-tallcard(d / "app.png", fin)
-render(d, states, [cues[k][1] for k in range(1, len(states))], cues, end, cues[-2][1], d / "app.png", MUSIC / spec["music"])
+if app: tallcard(d / "app.png", fin)
+render(d, states, [cues[k][1] for k in range(1, len(states))], cues, end, cues[-2][1], d / "app.png" if app else None, MUSIC / spec["music"])

@@ -1,0 +1,10 @@
+{
+ "rules": "C-SELF-1 C-SELF-2, G01 G02 G03 G06 G07 G10 G11 G14 G19 G20 G30 G31, T-XMAS",
+ "photo_from": "selfie/b17/nb_2.png (Nano Banana Pro one-shot edit of 02_sources/characters/selfie-curly/01_base_bedroom.png, prompt photo.txt)",
+ "pose": "Christmas living room evening, tree lights, green knit sweater, head tilt",
+ "sound_from": "TITAN! (Ultra Slowed) 257K",
+ "age": 17,
+ "rows": [66, 69, 72],
+ "music": "7457203853475235857_titan-ultra-slowed_gxmz.mp3",
+ "app": false
+}

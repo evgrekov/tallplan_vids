@@ -1,0 +1,53 @@
+{
+ "rules": "G01 G02 G03 G05 G07 G08 G09 G10 G11 G15 G19 G20 G30 G31",
+ "style": "Photorealistic candid smartphone photo, natural light, an athletic good-looking young man around 20, fully clothed, square crop, aesthetic mood board look.",
+ "bg": "#0c0d0b",
+ "music": "7457203853475235857_titan-ultra-slowed_gxmz.mp3",
+ "bpm": 95.7,
+ "music_start": 1.28,
+ "app": false,
+ "slides": [
+  {
+   "title": "5 MIN STRETCHES\nTO STAND TALLER",
+   "tiles": [
+    [
+     "Cobra stretch",
+     "Him doing a cobra stretch on a yoga mat in a bright room."
+    ],
+    [
+     "Cat-cow",
+     "Him on all fours doing cat-cow on a mat, side view."
+    ],
+    [
+     "Dead hang",
+     "Him hanging from a pull-up bar in a park, arms straight."
+    ],
+    [
+     "Wall angels",
+     "Him standing with his back flat against a white wall, arms up in a W."
+    ]
+   ]
+  },
+  {
+   "title": "DO THEM\nEVERY MORNING",
+   "tiles": [
+    [
+     "Hamstring stretch",
+     "Him seated on a mat reaching for his toes, morning light."
+    ],
+    [
+     "Hip flexor",
+     "Him in a kneeling lunge hip flexor stretch on a mat."
+    ],
+    [
+     "Doorway chest",
+     "Him stretching his chest with forearms on a door frame."
+    ],
+    [
+     "Chin tucks",
+     "Him sitting upright on a chair, tall neck, side profile."
+    ]
+   ]
+  }
+ ]
+}

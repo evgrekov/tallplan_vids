@@ -84,22 +84,23 @@ def tallcard(out, adult, now=None):
 
 def render(d, states, starts, cues, end, app_t, card, music=None, music_db=-22):
     """states[0] from 0 s, states[k] from starts[k-1]; `card` slides up at app_t and stays; voice lines at their cues,
-    optional music bed under the voice; packshot after the last line → <d>/final.mp4."""
-    ps, T = end + 0.5, end + 2.3
+    optional music bed under the voice; packshot after the last line → <d>/final.mp4. card=None: no app at all (G31), no packshot."""
+    ps, T = end + 0.5, end + (2.3 if card else 0.8)
     for k, s in enumerate(states): s.save(d / f"s{k}.png")
-    n = len(states)
+    n, c = len(states), int(bool(card))  # c = 1 input slot taken by the card
     ov = "".join(f"[v{k}][{k + 1}]overlay=enable='gte(t,{s:.2f})'[v{k + 1}];" for k, s in enumerate(starts))
-    mix = ";".join(f"[{n + 1 + i}:a]adelay={int(s * 1000)}|{int(s * 1000)},apad[a{i}]" for i, (_, s) in enumerate(cues))
+    mix = ";".join(f"[{n + c + i}:a]adelay={int(s * 1000)}|{int(s * 1000)},apad[a{i}]" for i, (_, s) in enumerate(cues))
     ins = [f"[a{i}]" for i in range(len(cues))]
     if music:
-        mix += f";[{n + 1 + len(cues)}:a]volume={music_db}dB,afade=t=out:st={T - 1:.2f}:d=1[mb]"; ins.append("[mb]")
+        mix += f";[{n + c + len(cues)}:a]volume={music_db}dB,afade=t=out:st={T - 1:.2f}:d=1[mb]"; ins.append("[mb]")
     mix += ";" + "".join(ins) + f"amix=inputs={len(ins)}:normalize=0,atrim=0:{T:.2f},loudnorm=I=-14:TP=-1.5,aresample=48000[aout]"
+    slide_card = f"[{n}]overlay=x=(W-w)/2:y='560+1400*(1-clip((t-{app_t:.2f})/0.35,0,1))':enable='gte(t,{app_t:.2f})'," if card else "null,"
     cut = str(d / "cut.mp4")
     subprocess.run(["ffmpeg", "-v", "error", "-y", *[x for k in range(n) for x in ("-loop", "1", "-framerate", "30", "-t", f"{T:.2f}", "-i", d / f"s{k}.png")],
-                    "-loop", "1", "-framerate", "30", "-t", f"{T:.2f}", "-i", card, *[x for f, _ in cues for x in ("-i", f)],
+                    *(["-loop", "1", "-framerate", "30", "-t", f"{T:.2f}", "-i", card] if card else []), *[x for f, _ in cues for x in ("-i", f)],
                     *(["-stream_loop", "-1", "-i", music] if music else []),
-                    "-filter_complex", f"[0]null[v0];{ov}[v{n - 1}][{n}]overlay=x=(W-w)/2:y='560+1400*(1-clip((t-{app_t:.2f})/0.35,0,1))':enable='gte(t,{app_t:.2f})',"
-                    f"fade=t=out:st={ps - 0.5:.2f}:d=0.5,format=yuv420p[v];{mix}",
+                    "-filter_complex", f"[0]null[v0];{ov}[v{n - 1}]{slide_card}fade=t=out:st={(ps if card else T) - 0.5:.2f}:d=0.5,format=yuv420p[v];{mix}",
                     "-map", "[v]", "-map", "[aout]", "-t", f"{T:.2f}", "-c:v", "libx264", "-crf", "18", "-c:a", "aac", "-b:a", "192k", cut], check=True)
-    packshot(cut, ps, str(d / "final.mp4"))
+    if card: packshot(cut, ps, str(d / "final.mp4"))
+    else: pathlib.Path(cut).replace(d / "final.mp4")
     print(f"✅ {d / 'final.mp4'} · {T:.1f}s · 💰 OpenAI TTS ~${oai.spent:.3f}")

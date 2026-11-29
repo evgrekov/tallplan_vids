@@ -1,0 +1,53 @@
+{
+ "rules": "G01 G02 G03 G05 G07 G08 G09 G10 G11 G15 G19 G20 G30 G31",
+ "style": "Photorealistic candid smartphone photo, natural light, an athletic good-looking young man around 20, fully clothed, square crop, aesthetic mood board look.",
+ "bg": "#0a0c0e",
+ "music": "7604889772407719952_alter-ego-slowed_kosu.mp3",
+ "bpm": 80.75,
+ "music_start": 5.76,
+ "app": false,
+ "slides": [
+  {
+   "title": "SPORTS THAT\nSTRETCH YOU OUT",
+   "tiles": [
+    [
+     "Swimming",
+     "Him swimming backstroke in a pool, long body line."
+    ],
+    [
+     "Basketball",
+     "Him jumping for a layup on an outdoor court."
+    ],
+    [
+     "Volleyball",
+     "Him spiking a volleyball on a beach court."
+    ],
+    [
+     "Climbing",
+     "Him reaching for a hold on an indoor climbing wall."
+    ]
+   ]
+  },
+  {
+   "title": "AND AT HOME",
+   "tiles": [
+    [
+     "Jump rope",
+     "Him skipping rope on a driveway."
+    ],
+    [
+     "Planks",
+     "Him holding a forearm plank on a living room floor."
+    ],
+    [
+     "Pull-up bar",
+     "Him hanging from a doorway pull-up bar."
+    ],
+    [
+     "Yoga",
+     "Him in a standing yoga pose, arms overhead, bright room."
+    ]
+   ]
+  }
+ ]
+}

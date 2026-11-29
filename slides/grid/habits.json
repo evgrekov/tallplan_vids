@@ -1,0 +1,53 @@
+{
+ "rules": "G01 G02 G03 G05 G07 G08 G09 G10 G11 G15 G19 G20 G30 G31",
+ "style": "Photorealistic candid smartphone photo, natural light, an athletic good-looking young man around 20, fully clothed, square crop, aesthetic mood board look.",
+ "bg": "#0b0b0d",
+ "music": "7593401998129776656_unknown-signal_k-de-raw.mp3",
+ "bpm": 86.15,
+ "music_start": 0.39,
+ "app": false,
+ "slides": [
+  {
+   "title": "HABITS THAT MAKE\nYOU LOOK SHORTER",
+   "tiles": [
+    [
+     "Phone neck",
+     "Him hunched over his phone on a bench, head forward, side view."
+    ],
+    [
+     "Slouching",
+     "Him slumped low on a couch."
+    ],
+    [
+     "One-strap bag",
+     "Him walking with a heavy backpack on one shoulder."
+    ],
+    [
+     "Sitting all day",
+     "Him slouched at a desk in front of a laptop."
+    ]
+   ]
+  },
+  {
+   "title": "HABITS THAT MAKE\nYOU STAND TALLER",
+   "tiles": [
+    [
+     "Shoulders back",
+     "Him standing tall on a street, shoulders back, chest open."
+    ],
+    [
+     "Core work",
+     "Him holding a plank in a gym."
+    ],
+    [
+     "Daily walks",
+     "Him walking upright in a park, golden hour."
+    ],
+    [
+     "Swimming",
+     "Him swimming freestyle in an outdoor pool."
+    ]
+   ]
+  }
+ ]
+}

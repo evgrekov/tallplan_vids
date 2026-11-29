@@ -1,0 +1,53 @@
+{
+ "rules": "G01 G02 G03 G05 G07 G08 G09 G10 G11 G15 G19 G20 G30 G31",
+ "style": "Photorealistic candid smartphone photo, natural light, an athletic good-looking young man around 20, fully clothed, square crop, aesthetic mood board look.",
+ "bg": "#0c0b0a",
+ "music": "7651356477426109197_original-sound_arcane.mp3",
+ "bpm": 76,
+ "music_start": 0.12,
+ "app": false,
+ "slides": [
+  {
+   "title": "MORNING ROUTINE\nTO STAND TALLER",
+   "tiles": [
+    [
+     "Water first",
+     "Him drinking a glass of water in a sunny kitchen."
+    ],
+    [
+     "2 min stretch",
+     "Him stretching arms overhead by a bedroom window."
+    ],
+    [
+     "Protein breakfast",
+     "Eggs, yogurt and fruit on a breakfast table with his hands reaching in."
+    ],
+    [
+     "Morning sun",
+     "Him walking outside in early morning sunlight."
+    ]
+   ]
+  },
+  {
+   "title": "NIGHT ROUTINE",
+   "tiles": [
+    [
+     "Screens off",
+     "A phone on a nightstand face down, dim warm lamp."
+    ],
+    [
+     "Light dinner",
+     "A simple plate of chicken and vegetables at a dinner table."
+    ],
+    [
+     "Stretch",
+     "Him doing a gentle forward fold on a mat in a dim room."
+    ],
+    [
+     "Lights out 10:30",
+     "A dark bedroom with only a small night light."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "rules": "C-UGC-1, G01 G02 G06 G07 G08 G10 G11 G14 G19 G20 G30 G31",
+ "face": "frame.png = bframe_2 (Nano Banana Pro from u01/avatar.png, prompt frame.txt), channel face",
+ "pose": "daytime library table, beige hoodie, worried frown → relieved half-smile",
+ "sound_from": "ILUSÃO (Slowed) 358K",
+ "hook": "Short parents. Me?!",
+ "react": {
+  "file": "react.mp4",
+  "ss": 1.0,
+  "dur": 3.0
+ },
+ "music": "7678389289608136705_ilusa-o-slowed_nashi-mxrciz-mc-jamil-phonk-king.mp3",
+ "card": {
+  "lines": [
+   "(Dad + Mom + 5\") ÷ 2",
+   "= your middle",
+   "Range: ± 2–4\"",
+   "Genes set the range,",
+   "sleep + food help",
+   "you reach the top"
+  ],
+  "cta": "Comment your\nparents' heights",
+  "dur": 5.0
+ }
+}

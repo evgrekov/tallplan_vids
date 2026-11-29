@@ -1,0 +1,53 @@
+{
+ "rules": "G01 G02 G03 G05 G07 G08 G09 G10 G11 G15 G19 G20 G30 G31",
+ "style": "Photorealistic candid smartphone photo, natural light, square crop, aesthetic food mood board look.",
+ "bg": "#0d0b0b",
+ "music": "7478723169449658369_eu-e-o-diabo-eu-e-os-anjos_brandofc.mp3",
+ "bpm": 86.15,
+ "music_start": 0.07,
+ "app": false,
+ "slides": [
+  {
+   "title": "EAT THIS\nWHILE GROWING",
+   "tiles": [
+    [
+     "Eggs",
+     "A plate of scrambled eggs on toast on a wooden table."
+    ],
+    [
+     "Milk",
+     "A tall glass of milk on a kitchen counter, morning light."
+    ],
+    [
+     "Greek yogurt",
+     "A bowl of greek yogurt with berries."
+    ],
+    [
+     "Salmon + rice",
+     "A plate of grilled salmon with rice and broccoli."
+    ]
+   ]
+  },
+  {
+   "title": "SKIP THIS\nLATE AT NIGHT",
+   "tiles": [
+    [
+     "Energy drinks",
+     "Several energy drink cans on a desk at night."
+    ],
+    [
+     "Sugary soda",
+     "A cold soda bottle with condensation on a table."
+    ],
+    [
+     "Junk food at 1am",
+     "A greasy fast food burger and fries under a desk lamp at night."
+    ],
+    [
+     "Coffee after 4pm",
+     "A takeaway coffee cup on a desk with evening light."
+    ]
+   ]
+  }
+ ]
+}
