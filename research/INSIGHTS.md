@@ -243,3 +243,29 @@ Ideas for TallPlan:
 - 🟢 Meme stack: a funny animal "trying to be taller" (dachshund, corgi on tiptoes, cat reaching a shelf) on top + a plain height table or a real TallPlan result screen below, no voice, trending sad/slow sound, ~9 s. Cheap: stock or our own footage, no generation.
 - 🟡 Series by the same template: "me at 5'7 looking at 6'2 guys", "my growth plates at 18" — the same animal, a different table/row each time.
 - 🟡 The lookism "genetic lottery" edit (coin/dice → faces) also lands (244K) but needs other people's celebrity footage — not for us.
+
+## @shon.taller (2026-11-29, user link)
+
+Promo face of the "Taller" app (same network as @jonathan.taller). 3.6K followers, 310 videos, median 14.5K.
+
+| Post | Views | x median | Comments | Format |
+|---|---|---|---|---|
+| "If you are 160cm at 13…" odds list | 663K | 46x | 4.2K | silent 6 s selfie, finger to temple, 5 lines "You will be 190cm at 18 (5%)" … "175cm (84%)" |
+| "If you are 155cm at 14…" | 663K | 46x | 4.8K | same, new start height, new tee, purple room |
+| "If your mom is 160cm… You will be:" | 537K | 37x | 2.1K | parent's height instead of yours |
+| "If your mom is 155cm" (same day, same shot as the 663K) | 39K | 2.7x | 61 | weakest odds clip |
+| "CRUCIAL sign" talking head: big feet before 16 | 232K | 16x | 183 | 38 s, body-sign hook, real Taller app screen |
+| "CRUCIAL sign": happy trail, 3 ways you're done growing | 2.2K | 0.15x | 0 | 62 s fake-out hook — FLOP |
+
+The turn: ~40 talking heads "CRUCIAL sign…" (40–70 s) at 3–15K. On 2026-10-29 the account switched to silent 6 s odds selfies: 8 clips in 5 days, 6 of them 120–663K. One sound for all of them (magneto, original).
+
+What works:
+- **@jonathan.taller's odds format confirmed on a second account**: face + 5 lines of odds + 6 s loop, no voice. It repeats on demand (two 663K with different numbers).
+- **cm instead of feet** and a **starting point** ("160cm at 13", "mom is 160cm") — the viewer plugs in his own numbers and comments his own.
+- **Variety matters even in a template:** the 39K clip is the same shot, same outfit, posted the same day as the 663K; new tee/room/start number → hit again.
+- App only in the caption ("check @Taller", "lock in w @Taller to be that 44%"), not in the video.
+- Long talking heads work only with a self-check body sign (foot vs forearm, 232K); generic "3 signs" lists die.
+
+Ideas for TallPlan:
+- 🟢 Odds selfie series on a human-face channel (one face per channel): "If you are 160cm at 13…" / "If your dad is 175cm…" in cm and feet, 6 s, one trending sound, TallPlan only in the caption. Each clip: new start number + new outfit/place.
+- 🟡 Body self-check hook ("foot bigger than forearm?") + real TallPlan prediction screen as the answer.
