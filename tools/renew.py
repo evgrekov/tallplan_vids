@@ -2,7 +2,7 @@
 (different encode, crop/scale, color, gop, audio, metadata) while content stays the same.
 
 usage: python3 tools/renew.py <folder>   e.g. 7_muscle, "7 muscle" or muscle
-in place: <name>.mp4 -> banned_<name>.mp4 (old) + new_<name>.mp4 (renewed); banned_* are skipped
+in place: old <name>.mp4 -> _banned/<name>.mp4, renewed -> new_<name>.mp4
 """
 import json, random, subprocess, sys
 from datetime import datetime, timezone
@@ -45,14 +45,14 @@ def main():
     hits = [d for d in READY.iterdir() if d.is_dir() and (d.name == name or d.name.split("_", 1)[-1] == name)]
     assert len(hits) == 1, f"❌ folder '{name}' not found or ambiguous in 01_ready: {hits}"
     folder = hits[0]
-    files = sorted(p for p in folder.iterdir()
-                   if p.suffix.lower() in (".mp4", ".mov") and not p.name.startswith("banned_"))
+    files = sorted(p for p in folder.iterdir() if p.suffix.lower() in (".mp4", ".mov"))
     assert files, f"❌ no videos in {folder.name}"
     print(f"🎬 {folder.name}: {len(files)} videos")
+    (folder / "_banned").mkdir(exist_ok=True)
     for i, f in enumerate(files, 1):
-        old = f.with_name(f"banned_{f.name}")
+        old = folder / "_banned" / f.name
         assert not old.exists(), f"❌ {old.name} already exists"
-        f.rename(old)  # rename first: a new_* source would be overwritten by its own output
+        f.rename(old)  # move first: a new_* source would be overwritten by its own output
         renew(old, folder / f"new_{f.stem.removeprefix('new_')}.mp4")
         print(f"✅ [{i}/{len(files)}] {f.name}")
     print(f"🏁 done: {folder}")
