@@ -1,8 +1,8 @@
 """Re-encode every final in a 01_ready format folder so files are technically new
 (different encode, crop/scale, color, gop, audio, metadata) while content stays the same.
 
-usage: python3 tools/renew.py <folder>   e.g. 7_muscle or muscle
-output: 01_ready/<N>_<format>/renew_<YYYYMMDD-HHMM>/<same name>.mp4
+usage: python3 tools/renew.py <folder>   e.g. 7_muscle, "7 muscle" or muscle
+in place: <name>.mp4 -> banned_<name>.mp4 (old) + new_<name>.mp4 (renewed); banned_* are skipped
 """
 import json, random, subprocess, sys
 from datetime import datetime, timezone
@@ -41,19 +41,21 @@ def renew(src, dst):
 
 
 def main():
-    name = sys.argv[1].strip("/")
+    name = "_".join(sys.argv[1:]).strip("/")  # "3 selfie" -> 3_selfie
     hits = [d for d in READY.iterdir() if d.is_dir() and (d.name == name or d.name.split("_", 1)[-1] == name)]
     assert len(hits) == 1, f"❌ folder '{name}' not found or ambiguous in 01_ready: {hits}"
     folder = hits[0]
-    files = sorted(p for p in folder.iterdir() if p.suffix.lower() in (".mp4", ".mov"))
+    files = sorted(p for p in folder.iterdir()
+                   if p.suffix.lower() in (".mp4", ".mov") and not p.name.startswith("banned_"))
     assert files, f"❌ no videos in {folder.name}"
-    out = folder / f"renew_{datetime.now():%Y%m%d-%H%M}"
-    out.mkdir()
-    print(f"🎬 {folder.name}: {len(files)} videos → {out.name}/")
+    print(f"🎬 {folder.name}: {len(files)} videos")
     for i, f in enumerate(files, 1):
-        renew(f, out / f"{f.stem}.mp4")
+        old = f.with_name(f"banned_{f.name}")
+        assert not old.exists(), f"❌ {old.name} already exists"
+        f.rename(old)  # rename first: a new_* source would be overwritten by its own output
+        renew(old, folder / f"new_{f.stem.removeprefix('new_')}.mp4")
         print(f"✅ [{i}/{len(files)}] {f.name}")
-    print(f"🏁 done: {out}")
+    print(f"🏁 done: {folder}")
 
 
 if __name__ == "__main__":
