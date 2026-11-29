@@ -269,3 +269,7 @@ What works:
 Ideas for TallPlan:
 - 🟢 Odds selfie series on a human-face channel (one face per channel): "If you are 160cm at 13…" / "If your dad is 175cm…" in cm and feet, 6 s, one trending sound, TallPlan only in the caption. Each clip: new start number + new outfit/place.
 - 🟡 Body self-check hook ("foot bigger than forearm?") + real TallPlan prediction screen as the answer.
+
+## Rule from the user (2026-11-29): a strange object in the first frame
+
+Every new video gets one wild, unexpected thing visible from the first frame: in the character's hands, on him, or in the background (giant foam hand, huge ruler, a live chicken, an inflatable flamingo, a neon sign, a weird hat). It catches the eye before the viewer reads anything. Saved as **G32** in `RulesGlobal`; the object goes into the spec and `Vids.notes` as "hook object: …", a new one every video (G30). In RefVids it is the `standout_object` column.
