@@ -1,0 +1,9 @@
+{
+ "rules": "C-SELF-1 C-SELF-2, G01 G02 G03 G06 G10 G11 G14 G19 G20 G30",
+ "photo_from": "02_sources/characters/selfie-curly/01_base_bedroom.png",
+ "pose": "bedroom desk lamp, grey tee",
+ "sound_from": "iluxha.aep 401K",
+ "age": 14,
+ "rows": [60, 63, 66],
+ "music": "7554397301810006806_iluxha-aep_iluxha-aep.mp3"
+}

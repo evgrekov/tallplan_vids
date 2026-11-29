@@ -1,0 +1,9 @@
+{
+ "rules": "C-SELF-1 C-SELF-2, G01 G02 G03 G06 G10 G11 G14 G19 G20 G30",
+ "photo_from": "02_sources/characters/selfie-curly/03_living_plants.png",
+ "pose": "living room with plants, navy polo",
+ "sound_from": "FONIX 318K",
+ "age": 16,
+ "rows": [66, 69, 72],
+ "music": "7521954168173513503__.mp3"
+}

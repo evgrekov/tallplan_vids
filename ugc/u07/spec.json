@@ -1,0 +1,10 @@
+{
+ "rules": "C-UGC-1, G01 G02 G06 G10 G11 G16 G19 G20 G24 G25 G26 G27 G28 G29 G30",
+ "face": "channel face, u01 room; spare Omni clip B from u01 test (skeptical squint)",
+ "pose": "evening room, phone at eye level, slow skeptical squint",
+ "sound_from": "arcane. 292K",
+ "hook": "6'3? Prove it.",
+ "react": {"file": "react.mp4", "ss": 1.5, "dur": 2.5},
+ "music": "7651356477426109197_original-sound_arcane.mp3",
+ "screens": [{"file": "ft/video/v04-sources-share.mp4", "ss": 0, "dur": 6.0}]
+}

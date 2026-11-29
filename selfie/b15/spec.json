@@ -1,0 +1,9 @@
+{
+ "rules": "C-SELF-1 C-SELF-2, G01 G02 G03 G06 G10 G11 G14 G19 G20 G30",
+ "photo_from": "02_sources/characters/selfie-curly/02_gaming_led.png",
+ "pose": "purple LED gaming room, black hoodie",
+ "sound_from": "blush 344K",
+ "age": 15,
+ "rows": [63, 66, 69],
+ "music": "7650862863715715873_oryginalny-d-wi-k_blush.mp3"
+}

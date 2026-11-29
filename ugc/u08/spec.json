@@ -1,0 +1,30 @@
+{
+  "rules": "C-UGC-1, G01 G02 G06 G10 G11 G16 G19 G20 G24 G25 G26 G27 G28 G29 G30",
+  "face": "channel face, u01 room; spare Omni clip A from u01 test (stone face, eyes widen)",
+  "pose": "evening room, phone at eye level, flat face then eyes widen",
+  "sound_from": "Killer - Slowed 273K",
+  "hook": "It reads my parents?!",
+  "react": {
+    "file": "react.mp4",
+    "ss": 1.0,
+    "dur": 2.5
+  },
+  "music": "7385867997761865744_killer-slowed_fam0uz.mp3",
+  "screens": [
+    {
+      "file": "ft/video/v06-onboarding.mp4",
+      "ss": 12,
+      "dur": 2.2
+    },
+    {
+      "file": "ft/video/v06-onboarding.mp4",
+      "ss": 42,
+      "dur": 2.0
+    },
+    {
+      "file": "ft/video/v01-reveal.mp4",
+      "ss": 0.5,
+      "dur": 4.5
+    }
+  ]
+}
