@@ -186,6 +186,11 @@ Ideas for TallPlan:
 - 🟢 Same reveal on other height tables: growth left by age, growth plates closing by age, sleep hours for growth by age.
 - 🟡 Plain worksheet look, no cute decoration; the physical prop (foam hand + paper) can be faked in 2D, but the real-prop look is part of the charm.
 
+Update 2026-11-30 (user note: "drawn reference"):
+- The whole video is 2D: a printed worksheet, a beige paper and a red foam hand. No filming, so we can rebuild it 1:1 in the slides pipeline (table PNG + paper mask sliding down + hand sprite + AI voice).
+- Refresh: 57 posts 09-08..11-06, median 10.8K. Five posts over 590K: savings 1.3M, bedtime 754K and 598K, allowance 640K, girls height 590K. All of them are the same reveal table. The channel went quiet after 10-08.
+- 🟢 Priority format for a faceless account: "Your age → average height (boys / girls)", "your age → growth left", "your age → bedtime for growth".
+
 ## Format: UGC reaction + app demo (X @cesaralvarezll, 2026-11-24)
 
 Source: https://x.com/cesaralvarezll/status/2124948534596403455 — a marketer's post selling AI UGC clones: original UGC video (claimed 8M+ views, creator and app not named) side by side with its AI clone. Not a TikTok channel, so no sheet rows. Video: Drive `02_sources/references/x/cesaralvarezll/`.
