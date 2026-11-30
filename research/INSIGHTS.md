@@ -273,3 +273,50 @@ Ideas for TallPlan:
 ## Rule from the user (2026-11-29): a strange object in the first frame
 
 Every new video gets one wild, unexpected thing visible from the first frame: in the character's hands, on him, or in the background (giant foam hand, huge ruler, a live chicken, an inflatable flamingo, a neon sign, a weird hat). It catches the eye before the viewer reads anything. Saved as **G32** in `RulesGlobal`; the object goes into the spec and `Vids.notes` as "hook object: …", a new one every video (G30). In RefVids it is the `standout_object` column.
+
+## @dr.kaizenyt (2026-11-30, user note: "good hook: some old guy's head and a funny voice narrating, then you can hang anything on it")
+
+4-month-old channel, 73.7K followers, 175 videos, 60 scraped (10-09..11-29), median 36.2K, max 2.8M.
+Rows: RefVids 70–72, Stats 75–77, Refs 18, ChannelStats 23. Style: characters/dr-kaizen.
+
+| Post | Views | ER | Saves | Format |
+|---|---|---|---|---|
+| Height as a woman 5'6–5'7 | 2.8M | 5.7% | 0.6% | celebrity lineup hook → photo-head doctor at the whiteboard, 90 s |
+| Blood type B+ / O- | 1.2M / 1.0M | 2.1% | 0.3–0.5% | same host |
+| Body type as a man (ectomorph) | 670K | 5.7% | 0.8% | same, an insult flipped into an advantage |
+| Eye color Part 2 (amber) | 2.7K | 2.7% | 0.4% | FLOP: a trait you can't measure + "Part 2" |
+
+What works:
+- **A weird host carries any topic.** A real old man's photo head on a stick body with a pointer, plus a funny old-man AI voice. Height, weight, blood and body all land on the same host.
+- **Buckets.** Each episode covers one range ("5'6 to 5'7", "130–150 lb", "O-"). The viewer looks for their own episode and comments their own number.
+- **Flattery, not fear.** "Your unfair advantage" plus pseudo-medical words ("hybrid kinetic lever"), with a 3D organ shot every 1–2 s.
+- **Hook in 1 s:** a celebrity lineup on colored strips with heights; the other strips fade and the viewer's height stays.
+
+Ideas for TallPlan:
+- 🟢 Our own weird host (a photo head on a stick body, a cartoon professor with a pointer) with a funny voice. Series: "The unfair advantage of your height as a guy (5'8–5'9)" with one bucket per episode, then the TallPlan prediction at the end. Build it on our 3D and slides pipelines, no actor needed.
+- 🟢 Same host, other hooks: "worst heights", "signs you'll grow"; the host is the brand of the account.
+- 🟡 The host's face must be our own (AI/stock), never his; 60–90 s is long for our accounts, test a 30 s cut.
+
+## @mmtin18 (2026-11-30, user link: "Signs your growth spurt is coming", 24.7K)
+
+Teen account, 2.1K followers, 36 posts (08-26..11-29), median 60.5K, max 394K. The profile scrape failed; data comes from the posts feed.
+Rows: RefVids 73–75, Stats 78–80, Refs 19, ChannelStats 24, Music 62–64.
+
+| Post | Views | ER | Saves | Format |
+|---|---|---|---|---|
+| Signs you're secretly a late bloomer | 394K | 7.9% | 0.7% | dark night selfie, 3-line list, meme sound, 8 s |
+| High testosterone signs | 247K | 14.1% | 1.7% | same, slowed phonk |
+| Growth spurt coming very soon (user link) | 24.7K | 10.5% | 1.1% | same, meme voice "God, what are you planning?" |
+
+What works:
+- **A zero-production template on repeat:** 30+ copies of the same 6–8 s dark selfie with a "signs" list over the face. Median 60K, ER 8–14%.
+- **Body signs you check on the spot** (wrists, fingers, Adam's apple) loop better than feelings (hunger, tiredness): 394K vs 24.7K.
+- The meme sound does the emotion; the person only stands there.
+
+Ideas for TallPlan:
+- 🟢 An 8 s "Signs you're a late bloomer" selfie on a human-face channel (G30 variety: new place and sound each time), with checkable body signs only.
+- 🟢 Fits under G32: add a hook object to the dark selfie.
+
+## @gotallapp "3 worst heights" (user, 2026-11-30: "powerful")
+
+Already in the base since 2026-11-23 (221K, 580 comments, RefVids 43–48). The user marks it as strong: a talking-head roast ranking with the app in the middle. Moves the 🟡 roast idea up to 🟢.
