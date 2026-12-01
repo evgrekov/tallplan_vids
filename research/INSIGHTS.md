@@ -325,3 +325,30 @@ Ideas for TallPlan:
 ## @gotallapp "3 worst heights" (user, 2026-11-30: "powerful")
 
 Already in the base since 2026-11-23 (221K, 580 comments, RefVids 43–48). The user marks it as strong: a talking-head roast ranking with the app in the middle. Moves the 🟡 roast idea up to 🟢.
+
+## @mekafinds (2026-12-01, colleague: "again a similar video, they work")
+
+A UK TikTok Shop deals account (median ~560 views) posted a 1:1 clone of the @todd.f.moir "Your age → average height, girls" reveal table. The changes: hot-pink paper, a real hand with a green pointing-hand stick, and an AI female voice. Result: **51K (90x the channel median), 376 comments**. Rows: RefVids 76, Stats 81, Refs 20, ChannelStats 26.
+- 🟢 The reveal table carries itself even on an account with no audience. The template is proven 3 times: todd 584K, todd boys 158K, mekafinds 51K. It stays our top-priority faceless format.
+
+## @heightgrowthtips0 (2026-12-01, colleague: "wow, so many followers on GoTall slides")
+
+GoTall promo carousel account: 2.2K followers, 132.6K likes; the 60 latest posts (09..10-26) have a median of 5.8K. Bright Data was down, so data comes from yt-dlp and the TikTok page. Every post uses the same sound, "original sound - FinnYesXD".
+Rows: RefVids 77–79, Stats 82–84, Refs 21, ChannelStats 27. Slides are on Drive `references/tiktok/heightgrowthtips0/`.
+
+| Post | Views | Saves | Format |
+|---|---|---|---|
+| Signs you are a true late bloomer | 354K | n/a | x-ray body + 4 line-art signs + App Store slide |
+| Your forearm already determined your height | 340K | 1.2% (4.1K) | x-ray forearm, radius cm → height, 4 color groups |
+| Still 5'7 at 19? (colleague's link) | 2.5K | 0.8% | FLOP: AI magazine photos of a model, 5 sports |
+
+What works:
+- **Clean medical infographic, not pretty photos:** an x-ray body or limb, blue line-art icons, a white background, bold condensed titles. A pretty AI model in "magazine" photos got 140x less on the same account and sound.
+- **Something to check or measure on yourself right now:** the forearm length with a ruler, or signs on your own body. That drives the saves (1.2%).
+- **The app slide is a screenshot of the App Store search for "GoTall - height predictor"**, placed 5th of 6 before the last group. It reads as a tip, not an ad.
+- Late bloomer signs win on every format: @mmtin18 selfie 394K, this carousel 354K.
+
+Ideas for TallPlan:
+- 🟢 Carousel "Your forearm / hand span / arm span already determined your height": an x-ray limb plus a cm → height lookup in 4 color groups, with a TallPlan App Store search slide before the last group.
+- 🟢 Carousel "Signs you are a true late bloomer": one sign per slide, line-art, ending with "discover more with TallPlan".
+- 🟡 Bright Data account is inactive ("Customer is not active"); until it is topped up, research runs on yt-dlp and the browser (no saves/shares for photo posts, no sound files).
