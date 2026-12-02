@@ -379,3 +379,21 @@ Ideas for TallPlan (boys only, G33):
 - 🟢 "POV: your height at 14/15/16" rating table with meme faces and provocative x/10 (comment bait), TallPlan banner under the table.
 - 🟢 One-slide meme poster "Male height chart" with 3 bands (chad / cope / thumbs down); a shareable without the app, alternating with the app posts (G31: the app in every 4th).
 - 🟡 Carousels carry no G32 hook object; the meme faces and statues play that role.
+
+## @country.compariso75 (2026-12-02, user note: "approach: height on the left, anything on the right")
+
+Channel created 2026-08-24: 33.6K followers, 88 posts, 60 scraped (09-30..12-02), median 41.9K, max 903K.
+Rows: RefVids 85–87, Stats 90–92, Refs 23, ChannelStats 29.
+
+| Post | Views | Comments | Saves | Format |
+|---|---|---|---|---|
+| Malaysia vs Singapore | 903K | 376 | 0.3% | country stats filled in by hand |
+| Your shower time exposes you | 677K | 8.2K (1.2%) | 0.78% | minutes → roast verdict |
+| Your height reveals your attitude (user link) | 8.7K | 20 | 0.36% | height → roast trait |
+
+Mechanic: the @todd.f.moir reveal table, but a real hand with a pen writes the right column one row per AI voice line (~180 wpm, ~60 s, no music, 0 cuts). The left column is something the viewer knows about himself (height, shower minutes, wake-up time, battery %); the right is a funny verdict. It ends with "And you? Tell us in the comments, follow for part 2", plus "send this to your shortest friend" in the middle.
+
+- 🟢 **"Height on the left, anything on the right"** is one template for endless videos: height → attitude, height → what girls think, height → sport you should play, height → future job, height at 14 → final height. The left column never changes.
+- 🟡 The height version itself got only 8.7K on this channel, because its audience came for countries and habits. On a height channel the same table should do better (todd boys 158K, girls 584K; mekafinds 51K).
+- 🟢 Roast verdicts get comments: the shower table got 8.2K comments (1.2%), against 0.2–0.9% for neutral data tables.
+- For us: the hand writing (or the paper sliding down) fits the slides pipeline; boys only (G33); one hook object on the table (G32).
