@@ -13,7 +13,7 @@ Photos / 3D renders:
 {photos}
 
 Rules:
-- English voiceover, 9–11 scenes, 28–32 s: 85–95 words in total, max 10 words per line. Scene 1 = curiosity question hook ("Have you ever wondered..."). The second-to-last scene turns it to the viewer.
+- English voiceover, 9–11 scenes, 28–32 s: 85–95 words in total, max 10 words per line, numbers in "vo" written as words ("one hundred", "five foot eight") so the TTS check counts them right. Scene 1 = curiosity question hook ("Have you ever wondered..."). The second-to-last scene turns it to the viewer.
 - Last scene: {ending}
 - Every image must fit its line: pick the pool item whose content matches what is said. Never use a figure or icon that contradicts the line (wrong object in hand, wrong mood); if nothing fits, use a neutral standing/pointing figure and no icon. A figure id may repeat at most twice; photos are used once each; 2–3 photo scenes in total.
 - Never use an image showing a phone or app screen unless the line is about phones (or it is the app ending).
