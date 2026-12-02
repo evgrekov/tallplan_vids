@@ -108,7 +108,7 @@ def video(url):
 def post_of(handle, pid):
     for f in sorted((ROOT / "stats/refs" / handle).glob("*post*.json"), reverse=True):
         for p in json.loads(f.read_text()):
-            if pid in (p.get("url") or ""):
+            if pid in (p.get("url") or "") and p.get("play_count") is not None:  # skip Bright Data error stubs
                 return p
     sys.exit(f"❌ {pid} not in saved posts of @{handle}: run `ref.py posts {handle}` first")
 

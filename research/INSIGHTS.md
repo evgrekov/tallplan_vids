@@ -352,3 +352,30 @@ Ideas for TallPlan:
 - 🟢 Carousel "Your forearm / hand span / arm span already determined your height": an x-ray limb plus a cm → height lookup in 4 color groups, with a TallPlan App Store search slide before the last group.
 - 🟢 Carousel "Signs you are a true late bloomer": one sign per slide, line-art, ending with "discover more with TallPlan".
 - 🟡 Bright Data account is inactive ("Customer is not active"); until it is topped up, research runs on yt-dlp and the browser (no saves/shares for photo posts, no sound files).
+
+## @tallmax_app (2026-12-02, user note: "consistently get over 5K")
+
+Tallmax AI app account (competitor). 10.1K followers, 371 posts, 80 scraped (08-09..10-30). Median 9.0K, **55 of 80 posts over 5K**, max 308K.
+Rows: RefVids 80–84, Stats 85–89, Music 66–70, Refs 22, ChannelStats 28. Slides are on Drive `references/tiktok/tallmax_app/`.
+
+| Post | Views | Comments | Saves | Format |
+|---|---|---|---|---|
+| Male height chart | 308K | 540 | 0.47% | 1 slide, red meme poster: chad statue / crying "I am six foot!!!" / emperor thumbs down, no app |
+| POV: your height at 16 | 247K | 569 | 0.16% | 2 slides: cartoon boy at a ruler → table of ranges with troll faces and absurd x/10 + app banner |
+| Are you on track for 5ft 9? | 202K | 751 | 0.19% | 2 slides: title → age 12–18 → height table + app banner |
+| 5'8 is your final height | 141K | 713 | 0.17% | same target-height table |
+| Ideal height at 16 (5 slides) | 974 | 4 | 0% | FLOP: same topic, one range per slide |
+
+What works:
+- **Volume on one template.** 1–2 carousels a day on the same few topics: height at 13/14/15/16, ideal height at N, "on track for 5'8 / 5'9 / 5'11 / 6'0", "X is your final height". Single posts land anywhere from 1K to 300K; the volume keeps the median at 9K. Slide count does not matter (2-slide median 9.3K, 5-slide 8.8K).
+- **Only 2 slides:** a hook (cartoon boy at a ruler, big title) and an answer table in ft + cm. The app banner (icon + phone + App Store badge) sits inside the answer slide, so every viewer sees it.
+- **Rage-bait ratings:** absurd x/10 (4'11 at 16 = 100/10) and meme troll faces drive comments (570–750 per hit).
+- **Target-height series:** one height per post ("on track for 5'9") is a new hook for the same table every day.
+- **Best post = pure meme, no app:** a lookism height chart with marble statues. Shares 0.45%: boys send it to friends.
+- A new trending sound on every post, no voice.
+
+Ideas for TallPlan (boys only, G33):
+- 🟢 2-slide carousel series "Are you on track for 5'9 / 5'11 / 6'0?": hook slide plus an age → height table in ft + cm with a TallPlan banner inside. Post daily, rotating the target height.
+- 🟢 "POV: your height at 14/15/16" rating table with meme faces and provocative x/10 (comment bait), TallPlan banner under the table.
+- 🟢 One-slide meme poster "Male height chart" with 3 bands (chad / cope / thumbs down); a shareable without the app, alternating with the app posts (G31: the app in every 4th).
+- 🟡 Carousels carry no G32 hook object; the meme faces and statues play that role.
