@@ -1,0 +1,34 @@
+{
+ "rules": "C-STAT-1..3, G01 G02 G03 G04 G07 G08 G10 G11 G12 G15 G19 G30 G31",
+ "final_cm": 163,
+ "voice": "Confident male narrator for a TikTok infographic: brisk steady pace, clear punchy numbers, very short pauses.",
+ "music": "7615235308002936848_zakhelo-slowed_rushex.mp3",
+ "addon": {
+  "label": "THE AVERAGE MAN",
+  "title": "BY COUNTRY",
+  "rows": [
+   [
+    "INDIA",
+    165
+   ],
+   [
+    "NIGERIA",
+    167
+   ],
+   [
+    "MEXICO",
+    170
+   ],
+   [
+    "JAPAN",
+    172
+   ]
+  ],
+  "hl": 0,
+  "say": "Five four is close to the average man in India. Average depends on where you live."
+ },
+ "speed": 1.08,
+ "app": false,
+ "source": "Country averages: NCD-RisC men, rounded",
+ "tts_voice": "Orus"
+}

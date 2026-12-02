@@ -1,0 +1,34 @@
+{
+ "rules": "C-STAT-1..3, G01 G02 G03 G04 G07 G08 G10 G11 G12 G15 G19 G30 G31",
+ "final_cm": 175,
+ "voice": "Confident male narrator for a TikTok infographic: brisk steady pace, clear punchy numbers, very short pauses.",
+ "music": "7593401998129776656_unknown-signal_k-de-raw.mp3",
+ "addon": {
+  "label": "THE AVERAGE MAN",
+  "title": "ASIA",
+  "rows": [
+   [
+    "S. KOREA",
+    175
+   ],
+   [
+    "JAPAN",
+    172
+   ],
+   [
+    "CHINA",
+    172
+   ],
+   [
+    "INDIA",
+    165
+   ]
+  ],
+  "hl": 0,
+  "say": "Five nine is the average man in South Korea. Taller than the average guy in Japan or China."
+ },
+ "speed": 1.08,
+ "app": false,
+ "source": "Country averages: NCD-RisC men, rounded",
+ "tts_voice": "Orus"
+}

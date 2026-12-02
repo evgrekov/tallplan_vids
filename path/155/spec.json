@@ -1,0 +1,34 @@
+{
+ "rules": "C-STAT-1..3, G01 G02 G03 G04 G07 G08 G10 G11 G12 G15 G19 G30 G31",
+ "final_cm": 155,
+ "voice": "Confident male narrator for a TikTok infographic: brisk steady pace, clear punchy numbers, very short pauses.",
+ "music": "7385867997761865744_killer-slowed_fam0uz.mp3",
+ "addon": {
+  "label": "THE AVERAGE MAN",
+  "title": "ASIA",
+  "rows": [
+   [
+    "INDIA",
+    165
+   ],
+   [
+    "CHINA",
+    172
+   ],
+   [
+    "JAPAN",
+    172
+   ],
+   [
+    "S. KOREA",
+    175
+   ]
+  ],
+  "hl": 0,
+  "say": "Five one is about ten centimeters under the average man in India."
+ },
+ "speed": 1.08,
+ "app": false,
+ "source": "Country averages: NCD-RisC men, rounded",
+ "tts_voice": "Orus"
+}

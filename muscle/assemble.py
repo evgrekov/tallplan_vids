@@ -37,10 +37,11 @@ def main():
             run(['-i', P(c['file']), '-vf', f'scale=1080:1920:flags=lanczos,fps={fps},setsar=1', '-frames:v', str(n),
                  '-an', '-c:v', 'libx264', '-preset', 'medium', '-crf', '15', '-pix_fmt', 'yuv420p', out])
             parts.append(out)
-    tail = os.path.join(work, 'tail.mp4')
-    run(['-f', 'lavfi', '-i', f'color=black:s=1080x1920:r={fps}', '-frames:v', str(int(round(tl['end_seconds'] * fps))),
-         '-c:v', 'libx264', '-preset', 'medium', '-crf', '15', '-pix_fmt', 'yuv420p', tail])
-    parts.append(tail)
+    if tl['end_seconds']:  # black tail under the packshot
+        tail = os.path.join(work, 'tail.mp4')
+        run(['-f', 'lavfi', '-i', f'color=black:s=1080x1920:r={fps}', '-frames:v', str(int(round(tl['end_seconds'] * fps))),
+             '-c:v', 'libx264', '-preset', 'medium', '-crf', '15', '-pix_fmt', 'yuv420p', tail])
+        parts.append(tail)
     with open(os.path.join(work, 'list.txt'), 'w') as f:
         f.writelines(f"file '{p}'\n" for p in parts)
     base_v = os.path.join(work, 'base.mp4')
@@ -79,7 +80,7 @@ def main():
     cut = os.path.join(work, 'cut.mp4')
     run(['-i', video, '-i', audio, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'copy', '-shortest', cut])
 
-    packshot(cut, tl['end_start'] - 0.3, out)
+    packshot(cut, tl['end_start'] - 0.3, out) if cfg.get('app', True) else os.replace(cut, out)
     print('done:', out, f'{T:.2f}s')
 
 

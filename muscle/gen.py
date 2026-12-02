@@ -2,14 +2,15 @@
 # dependencies = ["pillow"]
 # ///
 """Muscle reel assets on our accounts: stills (OpenAI images), clips (gemini-omni from each still),
-voice (OpenAI TTS), music (Lyria). Everything is read from reel.json.
+voice (kit.say: Gemini "tts_voice" or OpenAI), music (Lyria). Everything is read from reel.json.
 Usage: uv run gen.py <work>/reel.json  (idempotent: delete a file to redo it)
 """
-import json, pathlib, subprocess, sys, wave
+import json, pathlib, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 HERE = pathlib.Path(__file__).parent
 sys.path[:0] = [str(HERE.parent / "slides"), str(HERE.parent / "3d")]
 import api, oai
+from kit import say as kit_say
 oai.MODEL = "gpt-image-2.6-flare"  # 3D mannequin stills: gpt-image-2.5 not tested here
 from api import gemini, data
 
@@ -36,19 +37,13 @@ def clip(c):
                  "same mannequin, same lighting, same colors. No text, no logos, no extra people, no cuts.")
     subprocess.run([sys.executable, HERE.parent / "3d/omni.py", p, out, "--image", still(c), "--res", cfg["res"]], check=True)
 
-def say(path, text):
-    out = d / path
-    if out.exists(): return
-    print(f"🎙️  {out.name}...")
-    with wave.open(str(out), "wb") as w:
-        w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000)
-        w.writeframes(oai.speech(text, cfg["voice"], cfg["openai_voice"], cfg["speed"]))
+def say(path, text): kit_say(d, cfg, pathlib.Path(path).stem, text)
 
 todo = [c for c in clips if not (d / c["file"]).exists()]  # remix: existing clips need no still
 with ThreadPoolExecutor(4) as ex: list(ex.map(still, todo))
 with ThreadPoolExecutor(3) as ex: list(ex.map(clip, todo))
 a = cfg["audio"]
-for key in ("intro", "outro", "tagline"): say(a[key], cfg["script"][key])
+for key in ("intro", "outro", "tagline")[:2 + cfg.get("app", True)]: say(a[key], cfg["script"][key])
 for s in cfg["sections"]: say(s["vo"], s["say"])
 m = d / a["music"]
 if not m.exists():

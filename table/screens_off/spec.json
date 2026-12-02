@@ -1,0 +1,62 @@
+{
+ "source": "AASM sleep by age (sleep table) + screens off one hour before bed. Rules: C-TODD-1..4, G01 G03 G04 G05 G07 G08 G11 G19 G31",
+ "title": "SCREENS OFF BY",
+ "subtitle": "FOR A 7 AM WAKE-UP",
+ "header": [
+  "AGE",
+  "SCREENS OFF"
+ ],
+ "tts_voice": "Puck",
+ "voice": "High-energy TikTok creator talking straight to camera: upbeat, punchy, fast, big smile in the voice, stress the key words, short snappy pauses.",
+ "app": false,
+ "intro": "Still growing? Here's when your phone should go off.",
+ "rows": [
+  {
+   "age": 10,
+   "value": "7 PM · bed 8",
+   "say": "Ten. Screens off at seven."
+  },
+  {
+   "age": 11,
+   "value": "7 PM · bed 8",
+   "say": "Eleven. Screens off at seven."
+  },
+  {
+   "age": 12,
+   "value": "8 PM · bed 9",
+   "say": "Twelve. Screens off at eight. One hour before bed."
+  },
+  {
+   "age": 13,
+   "value": "8 PM · bed 9",
+   "say": "Thirteen. Screens off at eight."
+  },
+  {
+   "age": 14,
+   "value": "8 PM · bed 9",
+   "say": "Fourteen. Screens off at eight."
+  },
+  {
+   "age": 15,
+   "value": "9 PM · bed 10",
+   "say": "Fifteen. Screens off at nine."
+  },
+  {
+   "age": 16,
+   "value": "9 PM · bed 10",
+   "say": "Sixteen. Screens off at nine. Not face down. Off."
+  },
+  {
+   "age": 17,
+   "value": "9 PM · bed 10",
+   "say": "Seventeen. Screens off at nine."
+  },
+  {
+   "age": 18,
+   "value": "10 PM · bed 11",
+   "say": "Eighteen. Screens off at ten."
+  }
+ ],
+ "outro": "And you? Comment your age and bedtime.",
+ "tagline": "Predict your height in TallPlan."
+}

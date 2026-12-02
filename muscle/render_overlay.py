@@ -62,10 +62,13 @@ def load_config(path):
             d = w.getnframes() / w.getframerate()
         cues.append((f, t, d, text)); t += d + 0.15
     assert t < end_start, f'voice ({t:.1f}s) is longer than the clips ({end_start:.1f}s)'
-    with wave.open(os.path.join(base, a['tagline'])) as w:
-        d = w.getnframes() / w.getframerate()
-    cues.append((a['tagline'], end_start + 0.75, d, ''))
-    tl['end_seconds'] = max(tl['end_seconds'], 0.75 + d + 0.6)  # the packshot lasts until the tagline is fully said
+    if not cfg.get('app', True):  # no app (G31): no tagline, no packshot tail
+        tl['end_seconds'] = 0
+    else:
+        with wave.open(os.path.join(base, a['tagline'])) as w:
+            d = w.getnframes() / w.getframerate()
+        cues.append((a['tagline'], end_start + 0.75, d, ''))
+        tl['end_seconds'] = max(tl['end_seconds'], 0.75 + d + 0.6)  # the packshot lasts until the tagline is fully said
     tl['total'] = end_start + tl['end_seconds']
     tl['cues'] = cues
     return cfg, tl
@@ -136,7 +139,7 @@ def sub_font(size):
 def draw_subs(frame, t, tl):
     words = _A['words']
     cur = max((i for i, (a, _, _) in enumerate(words) if a <= t), default=None)
-    if cur is None or t >= tl['cues'][-2][1] + tl['cues'][-2][2] + 0.3: return
+    if cur is None or t >= max(st + d for _, st, d, x in tl['cues'] if x) + 0.3: return  # none under the tagline (its cue has no text)
     first = next(i for i, x in enumerate(words) if x[2] == words[cur][2])
     chunk = [w for _, w, c in words if c == words[cur][2]]
     f = sub_font(84)

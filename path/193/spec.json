@@ -1,0 +1,30 @@
+{
+ "rules": "C-STAT-1..3, G01 G02 G03 G04 G07 G08 G10 G11 G12 G15 G19 G30 G31",
+ "final_cm": 193,
+ "voice": "Confident male narrator for a TikTok infographic: brisk steady pace, clear punchy numbers, very short pauses.",
+ "music": "7023195722158491649_galaxy_hensonn.mp3",
+ "addon": {
+  "label": "WHO IS 6'4\"",
+  "title": "TALLER THAN",
+  "rows": [
+   [
+    "AVG MAN · USA",
+    177
+   ],
+   [
+    "AVG MAN · NL",
+    183
+   ],
+   [
+    "NBA AVERAGE",
+    198
+   ]
+  ],
+  "hl": 1,
+  "say": "Six four is ten centimeters over the average man in the Netherlands. Very few men get here."
+ },
+ "speed": 1.08,
+ "app": true,
+ "source": "Country averages: NCD-RisC men, rounded",
+ "tts_voice": "Orus"
+}

@@ -1,0 +1,62 @@
+{
+ "source": "CDC stature-for-age 50th percentile boys, % of the height at 20 (176.5 cm). Rules: C-TODD-1..4, G01 G03 G04 G05 G07 G08 G11 G19 G31",
+ "title": "HOW DONE ARE YOU?",
+ "subtitle": "BOYS · % OF ADULT HEIGHT",
+ "header": [
+  "AGE",
+  "DONE"
+ ],
+ "tts_voice": "Puck",
+ "voice": "High-energy TikTok creator talking straight to camera: upbeat, punchy, fast, big smile in the voice, stress the key words, short snappy pauses.",
+ "app": false,
+ "intro": "How much of your adult height do you already have? Boys, find your age.",
+ "rows": [
+  {
+   "age": 10,
+   "value": "78%",
+   "say": "Ten. Seventy-eight percent."
+  },
+  {
+   "age": 11,
+   "value": "82%",
+   "say": "Eleven. Eighty-two percent."
+  },
+  {
+   "age": 12,
+   "value": "84%",
+   "say": "Twelve. Eighty-four percent. The spurt often starts here."
+  },
+  {
+   "age": 13,
+   "value": "88%",
+   "say": "Thirteen. Eighty-eight percent. Peak growth for many."
+  },
+  {
+   "age": 14,
+   "value": "92%",
+   "say": "Fourteen. Ninety-two percent."
+  },
+  {
+   "age": 15,
+   "value": "96%",
+   "say": "Fifteen. Ninety-six percent."
+  },
+  {
+   "age": 16,
+   "value": "98%",
+   "say": "Sixteen. Ninety-eight percent. Slowing down."
+  },
+  {
+   "age": 17,
+   "value": "99%",
+   "say": "Seventeen. Ninety-nine percent."
+  },
+  {
+   "age": 18,
+   "value": "100%",
+   "say": "Eighteen. One hundred percent. Almost done."
+  }
+ ],
+ "outro": "And you? Comment your age and height.",
+ "tagline": "Predict your height in TallPlan."
+}

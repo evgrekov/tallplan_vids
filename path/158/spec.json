@@ -1,0 +1,30 @@
+{
+ "rules": "C-STAT-1..3, G01 G02 G03 G04 G07 G08 G10 G11 G12 G15 G19 G30 G31",
+ "final_cm": 158,
+ "voice": "Confident male narrator for a TikTok infographic: brisk steady pace, clear punchy numbers, very short pauses.",
+ "music": "7459875618131413009_fragment-slowed_slxughter.mp3",
+ "addon": {
+  "label": "THE FAMILY LINE",
+  "title": "SON VS DAD",
+  "rows": [
+   [
+    "GRANDPA",
+    160
+   ],
+   [
+    "DAD",
+    162
+   ],
+   [
+    "YOU",
+    158
+   ]
+  ],
+  "hl": 2,
+  "say": "Grandpa five three, dad five four. Height runs in families, give or take a few centimeters."
+ },
+ "speed": 1.08,
+ "app": false,
+ "source": "Mid-parental height formula (boys: (dad + mom + 13 cm) / 2)",
+ "tts_voice": "Orus"
+}

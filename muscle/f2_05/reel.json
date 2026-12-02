@@ -1,0 +1,64 @@
+{
+ "fps": 30,
+ "res": "360p",
+ "intro_seconds": 3.8,
+ "label_delay": 0.4,
+ "end_card_seconds": 3.0,
+ "voice": "High-energy TikTok fitness creator talking straight to camera: upbeat, punchy, fast, big smile in the voice, stress the key words, short snappy pauses.",
+ "music": "TikTok sound 7351285427516704770_nite-slowed_elven-dior from Drive 02_sources/music",
+ "script": {
+  "intro": "Tight lower back? Three stretches. Save this.",
+  "outro": "Stretch daily and stand up straighter. Comment your age.",
+  "tagline": "Predict your height in TallPlan."
+ },
+ "audio": {
+  "intro": "vo/intro.wav",
+  "outro": "vo/outro.wav",
+  "tagline": "vo/tagline.wav",
+  "music": "vo/music_nite-slowed.mp3",
+  "music_volume": 0.05
+ },
+ "out": "final.mp4",
+ "speed": 1.1,
+ "tts_voice": "Puck",
+ "app": false,
+ "sections": [
+  {
+   "name": "1 · Child's pose",
+   "say": "One. Child's pose. Let your back relax.",
+   "vo": "vo/s0.wav",
+   "clips": [
+    {
+     "file": "clips/c0.mp4",
+     "dur": 6.0,
+     "move": "child's pose breathing (from sleep/c1)"
+    }
+   ]
+  },
+  {
+   "name": "2 · Hip flexors",
+   "say": "Two. Loose hips take pressure off your lower back.",
+   "vo": "vo/s1.wav",
+   "clips": [
+    {
+     "file": "clips/c1.mp4",
+     "dur": 6.0,
+     "move": "kneeling hip flexor stretch (from hips/c0)"
+    }
+   ]
+  },
+  {
+   "name": "3 · Cobra",
+   "say": "Three. Cobra gently bends your spine back.",
+   "vo": "vo/s2.wav",
+   "clips": [
+    {
+     "file": "clips/c2.mp4",
+     "dur": 8.0,
+     "move": "cobra stretch (from dumb2/c0)"
+    }
+   ]
+  }
+ ],
+ "rules": "C-SKEL-1 G01 G02 G06 G08 G09 G19 G21 G24 G28 G29 G31"
+}

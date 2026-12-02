@@ -1,0 +1,64 @@
+{
+ "fps": 30,
+ "res": "360p",
+ "intro_seconds": 3.8,
+ "label_delay": 0.4,
+ "end_card_seconds": 3.0,
+ "voice": "High-energy TikTok fitness creator talking straight to camera: upbeat, punchy, fast, big smile in the voice, stress the key words, short snappy pauses.",
+ "music": "TikTok sound 7604889772407719952_alter-ego-slowed_kosu from Drive 02_sources/music",
+ "script": {
+  "intro": "Gamer posture? Three moves after every session. Save this.",
+  "outro": "Sit less, stretch more, stand taller. Comment your age and height.",
+  "tagline": "Predict your height in TallPlan."
+ },
+ "audio": {
+  "intro": "vo/intro.wav",
+  "outro": "vo/outro.wav",
+  "tagline": "vo/tagline.wav",
+  "music": "vo/music_alter-ego-slowed.mp3",
+  "music_volume": 0.05
+ },
+ "out": "final.mp4",
+ "speed": 1.1,
+ "tts_voice": "Puck",
+ "app": false,
+ "sections": [
+  {
+   "name": "1 · Chin tucks",
+   "say": "One. Chin tucks undo screen neck.",
+   "vo": "vo/s0.wav",
+   "clips": [
+    {
+     "file": "clips/c0.mp4",
+     "dur": 7.0,
+     "move": "chin tucks with a hold (from neck/c1)"
+    }
+   ]
+  },
+  {
+   "name": "2 · Lunge reach",
+   "say": "Two. Lunge and reach up to open your hips.",
+   "vo": "vo/s1.wav",
+   "clips": [
+    {
+     "file": "clips/c1.mp4",
+     "dur": 6.0,
+     "move": "kneeling lunge reach (from hips/c1)"
+    }
+   ]
+  },
+  {
+   "name": "3 · Cobra",
+   "say": "Three. Cobra opens your chest after sitting.",
+   "vo": "vo/s2.wav",
+   "clips": [
+    {
+     "file": "clips/c2.mp4",
+     "dur": 8.0,
+     "move": "cobra stretch (from dumb2/c0)"
+    }
+   ]
+  }
+ ],
+ "rules": "C-SKEL-1 G01 G02 G06 G08 G09 G19 G21 G24 G28 G29 G31"
+}

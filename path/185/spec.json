@@ -1,0 +1,30 @@
+{
+ "rules": "C-STAT-1..3, G01 G02 G03 G04 G07 G08 G10 G11 G12 G15 G19 G30 G31",
+ "final_cm": 185,
+ "voice": "Confident male narrator for a TikTok infographic: brisk steady pace, clear punchy numbers, very short pauses.",
+ "music": "7457203853475235857_titan-ultra-slowed_gxmz.mp3",
+ "addon": {
+  "label": "PARENTS FORMULA",
+  "title": "BOYS",
+  "rows": [
+   [
+    "DAD",
+    185
+   ],
+   [
+    "MOM",
+    170
+   ],
+   [
+    "+13, ÷ 2",
+    184
+   ]
+  ],
+  "hl": 2,
+  "say": "Dad six one, mom five seven. The formula lands right around one eighty-four."
+ },
+ "speed": 1.08,
+ "app": false,
+ "source": "Mid-parental height formula (boys: (dad + mom + 13 cm) / 2)",
+ "tts_voice": "Orus"
+}

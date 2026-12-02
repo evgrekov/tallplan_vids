@@ -1,0 +1,34 @@
+{
+ "rules": "C-STAT-1..3, G01 G02 G03 G04 G07 G08 G10 G11 G12 G15 G19 G30 G31",
+ "final_cm": 180,
+ "voice": "Confident male narrator for a TikTok infographic: brisk steady pace, clear punchy numbers, very short pauses.",
+ "music": "7678389289608136705_ilusa-o-slowed_nashi-mxrciz-mc-jamil-phonk-king.mp3",
+ "addon": {
+  "label": "THE AVERAGE MAN",
+  "title": "BY COUNTRY",
+  "rows": [
+   [
+    "GERMANY",
+    180
+   ],
+   [
+    "AUSTRALIA",
+    179
+   ],
+   [
+    "CANADA",
+    178
+   ],
+   [
+    "USA",
+    177
+   ]
+  ],
+  "hl": 0,
+  "say": "Five eleven is right on the average man in Germany. A little taller than the average American."
+ },
+ "speed": 1.08,
+ "app": true,
+ "source": "Country averages: NCD-RisC men, rounded",
+ "tts_voice": "Orus"
+}

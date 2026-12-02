@@ -1,0 +1,62 @@
+{
+ "source": "NCD-RisC 2019, men born 1996, rounded. Rules: C-TODD-1..4, G01 G03 G04 G05 G07 G08 G11 G19 G31",
+ "title": "THE AVERAGE MAN",
+ "subtitle": "BY COUNTRY",
+ "header": [
+  "COUNTRY",
+  "HEIGHT"
+ ],
+ "tts_voice": "Puck",
+ "voice": "High-energy TikTok creator talking straight to camera: upbeat, punchy, fast, big smile in the voice, stress the key words, short snappy pauses.",
+ "app": false,
+ "intro": "How tall is the average man around the world?",
+ "rows": [
+  {
+   "age": "USA",
+   "value": "5'10\" · 177 cm",
+   "say": "United States. Five ten."
+  },
+  {
+   "age": "UK",
+   "value": "5'10\" · 178 cm",
+   "say": "UK. Five ten."
+  },
+  {
+   "age": "SPAIN",
+   "value": "5'9\" · 176 cm",
+   "say": "Spain. Five nine."
+  },
+  {
+   "age": "BRAZIL",
+   "value": "5'9\" · 174 cm",
+   "say": "Brazil. Five nine."
+  },
+  {
+   "age": "KOREA",
+   "value": "5'9\" · 175 cm",
+   "say": "South Korea. Five nine."
+  },
+  {
+   "age": "JAPAN",
+   "value": "5'8\" · 172 cm",
+   "say": "Japan. Five eight."
+  },
+  {
+   "age": "CHINA",
+   "value": "5'8\" · 172 cm",
+   "say": "China. Five eight."
+  },
+  {
+   "age": "MEXICO",
+   "value": "5'7\" · 170 cm",
+   "say": "Mexico. Five seven."
+  },
+  {
+   "age": "INDIA",
+   "value": "5'5\" · 165 cm",
+   "say": "India. Five five."
+  }
+ ],
+ "outro": "And you? Comment your country and height.",
+ "tagline": "Predict your height in TallPlan."
+}

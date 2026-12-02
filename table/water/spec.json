@@ -1,0 +1,62 @@
+{
+ "source": "National Academies adequate intake, drinks: boys 9–13 1.8 L (~8 cups), 14–18 2.6 L (~11 cups). Rules: C-TODD-1..4, G01 G03 G04 G05 G07 G08 G11 G19 G31",
+ "title": "WATER PER DAY",
+ "subtitle": "BOYS · BY AGE",
+ "header": [
+  "AGE",
+  "DRINKS"
+ ],
+ "tts_voice": "Puck",
+ "voice": "High-energy TikTok creator talking straight to camera: upbeat, punchy, fast, big smile in the voice, stress the key words, short snappy pauses.",
+ "app": false,
+ "intro": "Still growing? Here's how much you should drink a day.",
+ "rows": [
+  {
+   "age": 10,
+   "value": "8 cups · 1.9 L",
+   "say": "Ten. About eight cups. Water, milk, all count."
+  },
+  {
+   "age": 11,
+   "value": "8 cups · 1.9 L",
+   "say": "Eleven. About eight cups."
+  },
+  {
+   "age": 12,
+   "value": "8 cups · 1.9 L",
+   "say": "Twelve. About eight cups."
+  },
+  {
+   "age": 13,
+   "value": "8 cups · 1.9 L",
+   "say": "Thirteen. About eight cups."
+  },
+  {
+   "age": 14,
+   "value": "11 cups · 2.6 L",
+   "say": "Fourteen. About eleven cups. More at fourteen."
+  },
+  {
+   "age": 15,
+   "value": "11 cups · 2.6 L",
+   "say": "Fifteen. About eleven cups."
+  },
+  {
+   "age": 16,
+   "value": "11 cups · 2.6 L",
+   "say": "Sixteen. About eleven cups. More if you train."
+  },
+  {
+   "age": 17,
+   "value": "11 cups · 2.6 L",
+   "say": "Seventeen. About eleven cups."
+  },
+  {
+   "age": 18,
+   "value": "11 cups · 2.6 L",
+   "say": "Eighteen. About eleven cups."
+  }
+ ],
+ "outro": "And you? Comment your age and how many cups.",
+ "tagline": "Predict your height in TallPlan."
+}

@@ -1,0 +1,62 @@
+{
+ "source": "NIH / National Academies protein RDA: boys 9–13 34 g, 14–18 52 g. Rules: C-TODD-1..4, G01 G03 G04 G05 G07 G08 G11 G19 G31",
+ "title": "PROTEIN PER DAY",
+ "subtitle": "BOYS · BY AGE",
+ "header": [
+  "AGE",
+  "PROTEIN"
+ ],
+ "tts_voice": "Puck",
+ "voice": "High-energy TikTok creator talking straight to camera: upbeat, punchy, fast, big smile in the voice, stress the key words, short snappy pauses.",
+ "app": false,
+ "intro": "Still growing? Here's how much protein you need a day.",
+ "rows": [
+  {
+   "age": 10,
+   "value": "34 g / day",
+   "say": "Ten. Thirty-four grams. About two eggs and a glass of milk, plus lunch."
+  },
+  {
+   "age": 11,
+   "value": "34 g / day",
+   "say": "Eleven. Thirty-four grams."
+  },
+  {
+   "age": 12,
+   "value": "34 g / day",
+   "say": "Twelve. Thirty-four grams."
+  },
+  {
+   "age": 13,
+   "value": "34 g / day",
+   "say": "Thirteen. Thirty-four grams."
+  },
+  {
+   "age": 14,
+   "value": "52 g / day",
+   "say": "Fourteen. Fifty-two grams. It jumps at fourteen."
+  },
+  {
+   "age": 15,
+   "value": "52 g / day",
+   "say": "Fifteen. Fifty-two grams."
+  },
+  {
+   "age": 16,
+   "value": "52 g / day",
+   "say": "Sixteen. Fifty-two grams."
+  },
+  {
+   "age": 17,
+   "value": "52 g / day",
+   "say": "Seventeen. Fifty-two grams. Spread it over the day."
+  },
+  {
+   "age": 18,
+   "value": "52 g / day",
+   "say": "Eighteen. Fifty-two grams."
+  }
+ ],
+ "outro": "And you? Comment your age and height.",
+ "tagline": "Predict your height in TallPlan."
+}

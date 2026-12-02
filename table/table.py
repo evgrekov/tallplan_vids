@@ -3,45 +3,37 @@
 # ///
 """Reveal table (ref @todd.f.moir): a plain worksheet, a paper strip covers the answer column and slides down one row per voice line,
 last row "You ??" asks for a comment, the tagline shows the real TallPlan prediction screen as the answer, then packshot + CTA.
-No video generation: only TTS (~$0.01).
+"app": false ends on the "You ??" comment ask (no tagline, app screen or packshot, G31). Voice: kit.say (Gemini "tts_voice" or OpenAI). No video generation.
 
   uv run table.py <work>/spec.json   -> <work>/final.mp4   (idempotent: delete a wav to redo that line)
 """
-import json, pathlib, subprocess, sys, wave
+import json, pathlib, subprocess, sys
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 HERE = pathlib.Path(__file__).parent
 sys.path[:0] = [str(HERE.parent / "slides"), str(HERE.parent / "muscle")]
-import oai
+from kit import say  # first: it puts 3d/ (api) on the path
+import oai, api
 from assemble import packshot
 
 W, H, TOP, BOTTOM, X0, XM, X1 = 1080, 1920, 470, 1450, 110, 390, 970  # table stays inside the TikTok safe zone
 APP_SCREEN = HERE.parent / "TallPlan 13:11/Screenshots/iOS/promo/ft/01-home.png"
 spec_f = pathlib.Path(sys.argv[1]).resolve()
 spec, d = json.loads(spec_f.read_text()), spec_f.parent
-(d / "vo").mkdir(exist_ok=True)
+app_on = spec.get("app", True)
 
 def font(size, wght=800):
     f = ImageFont.truetype(str(HERE.parent / "3d/fonts/Montserrat.ttf"), size); f.set_variation_by_axes([wght]); return f
 
-def say(name, text):
-    out = d / f"vo/{name}.wav"
-    if not out.exists():
-        print(f"🎙️  {name}: {text}")
-        with wave.open(str(out), "wb") as w:
-            w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000)
-            w.writeframes(oai.speech(text, spec["voice"], spec["openai_voice"], spec.get("speed", 1.0)))
-    with wave.open(str(out)) as w: return out, w.getnframes() / w.getframerate()
-
 # 1) voice lines back to back: intro, one per row (the row opens on its line), outro on the "You ??" row,
 #    tagline = the answer to "??": the real TallPlan prediction screen slides up over the table, then the packshot
 rows = spec["rows"] + [{"age": "YOU", "value": "??", "say": spec["outro"]}]
-lines = [say("intro", spec["intro"])] + [say(f"r{i:02d}", r["say"]) for i, r in enumerate(rows)] + [say("tagline", spec["tagline"])]
+lines = [say(d, spec, n, x) for n, x in [("intro", spec["intro"])] + [(f"r{i:02d}", r["say"]) for i, r in enumerate(rows)] + [("tagline", spec["tagline"])] * app_on]
 t, cues = 0.2, []
 for f, dur in lines: cues.append((f, t)); t += dur + 0.15
-app = cues[-1][1]
 ps = t + 0.5
-T = ps + 1.8
-opens = [c[1] for c in cues[1:-1]]
+T = ps + 1.8 if app_on else ps
+app = cues[-1][1] if app_on else T  # no app: its slide-up never starts
+opens = [c[1] for c in cues[1:1 + len(rows)]]
 
 # 2) worksheet with every answer + the paper strip that hides them
 rh = (BOTTOM - TOP) / (len(rows) + 1)
@@ -80,5 +72,5 @@ subprocess.run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-framerate", "30",
                 "-filter_complex", f"[0][1]overlay=x={XM + 2 - 10}:y='{y}':shortest=1[s];"
                 f"[s][2]overlay=x=(W-w)/2:y='640+1400*(1-clip((t-{app:.2f})/0.35,0,1))':enable='gte(t,{app:.2f})':shortest=1,fade=t=out:st={ps - 0.5:.2f}:d=0.5,format=yuv420p[v];{mix}",
                 "-map", "[v]", "-map", "[aout]", "-t", f"{T:.2f}", "-c:v", "libx264", "-crf", "18", "-c:a", "aac", "-b:a", "192k", cut], check=True)
-packshot(cut, ps, str(d / "final.mp4"))
-print(f"✅ {d / 'final.mp4'} · {T:.1f}s · 💰 OpenAI TTS ~${oai.spent:.3f}")
+packshot(cut, ps, str(d / "final.mp4")) if app_on else pathlib.Path(cut).replace(d / "final.mp4")
+print(f"✅ {d / 'final.mp4'} · {T:.1f}s · 💰 Google TTS ~${api.spent:.3f} · OpenAI TTS ~${oai.spent:.3f}")

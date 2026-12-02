@@ -1,0 +1,76 @@
+{
+ "fps": 30,
+ "res": "360p",
+ "intro_seconds": 3.8,
+ "label_delay": 0.4,
+ "end_card_seconds": 3.0,
+ "voice": "High-energy TikTok fitness creator talking straight to camera: upbeat, punchy, fast, big smile in the voice, stress the key words, short snappy pauses.",
+ "music": "TikTok sound 7298748072409942018_motivational_drew from Drive 02_sources/music",
+ "script": {
+  "intro": "Sitting all day? Reset your posture in three moves.",
+  "outro": "Comment your age and height.",
+  "tagline": "Predict your height in TallPlan."
+ },
+ "audio": {
+  "intro": "vo/intro.wav",
+  "outro": "vo/outro.wav",
+  "tagline": "vo/tagline.wav",
+  "music": "vo/music_motivational.mp3",
+  "music_volume": 0.05
+ },
+ "out": "final.mp4",
+ "speed": 1.1,
+ "tts_voice": "Puck",
+ "app": true,
+ "sections": [
+  {
+   "name": "1 · Hip flexors",
+   "say": "One. This stretch undoes hours of sitting.",
+   "vo": "vo/s0.wav",
+   "clips": [
+    {
+     "file": "clips/c0.mp4",
+     "dur": 6.0,
+     "move": "kneeling hip flexor stretch (from hips/c0)"
+    }
+   ]
+  },
+  {
+   "name": "2 · Y-raises",
+   "say": "Two. Squeeze your shoulder blades at the top.",
+   "vo": "vo/s1.wav",
+   "clips": [
+    {
+     "file": "clips/c1.mp4",
+     "dur": 6.0,
+     "move": "Y-raises with a squeeze (from upback/c1)"
+    }
+   ]
+  },
+  {
+   "name": "3 · Forearm plank",
+   "say": "Three. A strong core keeps your spine straight.",
+   "vo": "vo/s2.wav",
+   "clips": [
+    {
+     "file": "clips/c2.mp4",
+     "dur": 8.0,
+     "move": "forearm plank (from dumb3/c0)"
+    }
+   ]
+  },
+  {
+   "name": "Your daily plan",
+   "say": "TallPlan builds your stretch plan for every day.",
+   "vo": "vo/s3.wav",
+   "clips": [
+    {
+     "file": "clips/app.mp4",
+     "dur": 9.0,
+     "move": "real app recording: daily plan (from f1_02/app)"
+    }
+   ]
+  }
+ ],
+ "rules": "C-SKEL-1 G01 G02 G06 G08 G09 G19 G21 G24 G28 G29 G31"
+}

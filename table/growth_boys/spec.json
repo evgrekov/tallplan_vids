@@ -1,0 +1,62 @@
+{
+ "source": "CDC stature-for-age 50th percentile boys: height at age+1 minus height at age. Rules: C-TODD-1..4, G01 G03 G04 G05 G07 G08 G11 G19 G31",
+ "title": "GROWTH PER YEAR",
+ "subtitle": "BOYS · BY AGE",
+ "header": [
+  "AGE",
+  "NEXT YEAR"
+ ],
+ "tts_voice": "Puck",
+ "voice": "High-energy TikTok creator talking straight to camera: upbeat, punchy, fast, big smile in the voice, stress the key words, short snappy pauses.",
+ "app": true,
+ "intro": "How much do boys grow each year? Find your age.",
+ "rows": [
+  {
+   "age": 10,
+   "value": "+2.4\" · 6 cm",
+   "say": "Ten. About six centimeters."
+  },
+  {
+   "age": 11,
+   "value": "+2\" · 5 cm",
+   "say": "Eleven. About five centimeters."
+  },
+  {
+   "age": 12,
+   "value": "+2.8\" · 7 cm",
+   "say": "Twelve. About seven centimeters. The spurt often starts here."
+  },
+  {
+   "age": 13,
+   "value": "+2.8\" · 7 cm",
+   "say": "Thirteen. About seven centimeters. Peak growth for many."
+  },
+  {
+   "age": 14,
+   "value": "+2.4\" · 6 cm",
+   "say": "Fourteen. About six centimeters."
+  },
+  {
+   "age": 15,
+   "value": "+1.6\" · 4 cm",
+   "say": "Fifteen. About four centimeters."
+  },
+  {
+   "age": 16,
+   "value": "+0.8\" · 2 cm",
+   "say": "Sixteen. About two centimeters. Slowing down."
+  },
+  {
+   "age": 17,
+   "value": "+0.4\" · 1 cm",
+   "say": "Seventeen. About one centimeters."
+  },
+  {
+   "age": 18,
+   "value": "≈0 · done",
+   "say": "Eighteen. About zero. Almost done."
+  }
+ ],
+ "outro": "And you? Comment your age and height.",
+ "tagline": "Predict your height in TallPlan."
+}

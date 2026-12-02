@@ -1,6 +1,6 @@
 """Shared drawing + assembly for the voice-over "state" formats (family/, path/): fonts, the crooked pill figure,
 the TallPlan-style prediction card, TTS lines and the ffmpeg cut where full-frame states switch on their voice lines."""
-import pathlib, random, subprocess, sys, wave
+import io, pathlib, random, subprocess, sys, urllib.error, wave
 from PIL import Image, ImageDraw, ImageFont
 ROOT = pathlib.Path(__file__).parent.parent
 sys.path[:0] = [str(ROOT / "slides"), str(ROOT / "muscle")]
@@ -12,6 +12,7 @@ from assemble import packshot
 W, H, LIME = 1080, 1920, "#c8f03c"
 ICON = ROOT / "TallPlan photo/Logo/app-icon.png"
 MUSIC = pathlib.Path.home() / "Library/CloudStorage/GoogleDrive-evgrekov@gmail.com/My Drive/Projects/TT30/tallplan/02_sources/music"
+TTS = ["gemini-3.1-flash-tts-preview", "gemini-3.8-flash-tts", "gemini-2.5-flash-preview-tts", "gemini-3.8-flash-lite-tts"]  # each has its own daily quota
 PCT = {12: 84, 13: 88, 14: 92, 15: 96, 16: 98, 17: 99, 18: 100}  # % of adult height by age, CDC stature-for-age 50th pct boys (~176.5 cm at 20)
 
 def font(size, wght=800):
@@ -24,8 +25,18 @@ def gspeech(text, style, voice, speed=1.0):
     prompt = f"# AUDIO PROFILE\n{style}\n# DIRECTOR'S NOTES\nRead ONLY the transcript, numbers exactly as written.\n# TRANSCRIPT\n{text}"
     trim, n = "silenceremove=start_periods=1:start_threshold=-45dB", len(text.split())
     for _ in range(3):
-        wav = api.data(api.gemini("gemini-3.8-flash-tts", [{"text": prompt}], responseModalities=["AUDIO"],
-                                  speechConfig={"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}))
+        while True:
+            try:
+                wav = api.data(api.gemini(TTS[0], [{"text": prompt}], responseModalities=["AUDIO"],
+                                          speechConfig={"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}))
+                break
+            except urllib.error.HTTPError as e:  # still 429 after api's backoff = that model's daily quota is gone
+                if e.code != 429 or len(TTS) == 1: raise
+                print(f"🔀 {TTS.pop(0)} out of quota → {TTS[0]}")
+        if wav[:4] != b"RIFF":  # older TTS models return raw s16le 24 kHz PCM
+            b = io.BytesIO()
+            with wave.open(b, "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(wav)
+            wav = b.getvalue()
         if n // 2 <= heard(wav) <= n + 1:  # far fewer words = empty/cut audio (hangs the amix; numbers like 6'5 count as one), more = it read the profile aloud
             return subprocess.run(["ffmpeg", "-v", "error", "-i", "-", "-af", f"{trim},areverse,{trim},areverse,atempo={speed}", "-f", "s16le", "-ar", "24000", "-ac", "1", "-"],
                                   input=wav, capture_output=True, check=True).stdout
