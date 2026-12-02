@@ -1,0 +1,42 @@
+{
+ "rules": "C-HTW-1..4, G01 G02 G03 G05 G06 G07 G08 G11 G14 G19 G31",
+ "sex": "boy",
+ "tts_voice": "Achird",
+ "voice": "Fast, upbeat TikTok creator answering a follower comment: energetic, playful, punchy, stress the numbers, very short pauses.",
+ "music": "7385867997761865744",
+ "comment": {
+  "user": "@mason.15x",
+  "text": "15, 5'5. Dad 6'3, Mom 5'7.\nDad is 6'3. Will I get there??"
+ },
+ "family": [
+  {
+   "who": "DAD",
+   "in": 75,
+   "color": "#2F6FED",
+   "say": "Dad. Six three."
+  },
+  {
+   "who": "MOM",
+   "in": 67,
+   "color": "#E8508A",
+   "say": "Mom. Five seven."
+  },
+  {
+   "who": "MASON",
+   "in": 65,
+   "color": "#1E9E50",
+   "kid": true,
+   "say": "Mason now. Five five."
+  }
+ ],
+ "intro": "Mason asked: will I get as tall as dad?",
+ "formula_say": "Dad plus mom plus five inches. Divide by two.",
+ "result_say": "Seventy-four inches. Six two, give or take three.",
+ "range": 3,
+ "outro": "Not far from dad at all. Comment your height and your parents' heights. You might be next.",
+ "tagline": "Predict your height in TallPlan.",
+ "app": {
+  "adult": 73,
+  "say": "TallPlan looks at how fast he is growing and says six one."
+ }
+}

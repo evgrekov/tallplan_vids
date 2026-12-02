@@ -1,0 +1,38 @@
+{
+ "rules": "C-HTW-1..4, G01 G02 G03 G05 G06 G07 G08 G11 G14 G19 G31",
+ "sex": "boy",
+ "tts_voice": "Puck",
+ "voice": "Fast, upbeat TikTok creator answering a follower comment: energetic, playful, punchy, stress the numbers, very short pauses.",
+ "music": "7641009408738102048",
+ "comment": {
+  "user": "@noah.14x",
+  "text": "14, 5'3. Dad 5'10, Mom 5'4.\nAm I gonna be short??"
+ },
+ "family": [
+  {
+   "who": "DAD",
+   "in": 70,
+   "color": "#2F6FED",
+   "say": "Dad. Five ten."
+  },
+  {
+   "who": "MOM",
+   "in": 64,
+   "color": "#E8508A",
+   "say": "Mom. Five four."
+  },
+  {
+   "who": "NOAH",
+   "in": 63,
+   "color": "#1E9E50",
+   "kid": true,
+   "say": "Noah now. Five three."
+  }
+ ],
+ "intro": "Noah asked: am I gonna be short?",
+ "formula_say": "Dad plus mom plus five inches. Divide by two.",
+ "result_say": "Seventy inches. Five ten, give or take three.",
+ "range": 3,
+ "outro": "So no, not short. Comment your height and your parents' heights. You might be next.",
+ "tagline": "Predict your height in TallPlan."
+}

@@ -1,0 +1,38 @@
+{
+ "rules": "C-HTW-1..4, G01 G02 G03 G05 G06 G07 G08 G11 G14 G19 G31",
+ "sex": "boy",
+ "tts_voice": "Puck",
+ "voice": "Fast, upbeat TikTok creator answering a follower comment: energetic, playful, punchy, stress the numbers, very short pauses.",
+ "music": "7459875618131413009",
+ "comment": {
+  "user": "@lucas.17x",
+  "text": "17, 5'7. Dad 5'7, Mom 5'2.\nIs it over for me??"
+ },
+ "family": [
+  {
+   "who": "DAD",
+   "in": 67,
+   "color": "#2F6FED",
+   "say": "Dad. Five seven."
+  },
+  {
+   "who": "MOM",
+   "in": 62,
+   "color": "#E8508A",
+   "say": "Mom. Five two."
+  },
+  {
+   "who": "LUCAS",
+   "in": 67,
+   "color": "#1E9E50",
+   "kid": true,
+   "say": "Lucas now. Five seven."
+  }
+ ],
+ "intro": "Lucas asked: is it over for me?",
+ "formula_say": "Dad plus mom plus five inches. Divide by two.",
+ "result_say": "Sixty-seven inches. Five seven, give or take three.",
+ "range": 3,
+ "outro": "Right on your genes, and good posture shows every inch. Comment your height and your parents' heights.",
+ "tagline": "Predict your height in TallPlan."
+}

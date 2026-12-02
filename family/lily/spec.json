@@ -1,0 +1,38 @@
+{
+ "rules": "C-HTW-1..4, G01 G02 G03 G05 G06 G07 G08 G11 G14 G19 G31",
+ "sex": "girl",
+ "tts_voice": "Zephyr",
+ "voice": "Fast, upbeat TikTok creator answering a follower comment: energetic, playful, punchy, stress the numbers, very short pauses.",
+ "music": "7651356477426109197",
+ "comment": {
+  "user": "@lily.14y",
+  "text": "14, 5'5. Dad 6'0, Mom 5'9.\nWill I keep growing??"
+ },
+ "family": [
+  {
+   "who": "DAD",
+   "in": 72,
+   "color": "#2F6FED",
+   "say": "Dad. Six foot."
+  },
+  {
+   "who": "MOM",
+   "in": 69,
+   "color": "#E8508A",
+   "say": "Mom. Five nine."
+  },
+  {
+   "who": "LILY",
+   "in": 65,
+   "color": "#1E9E50",
+   "kid": true,
+   "say": "Lily now. Five five."
+  }
+ ],
+ "intro": "Lily asked: will I keep growing?",
+ "formula_say": "Dad plus mom minus five inches. Divide by two.",
+ "result_say": "Sixty-eight inches. Five eight, give or take three.",
+ "range": 3,
+ "outro": "Tall runs in your family. Own it. Comment your height and your parents' heights.",
+ "tagline": "Predict your height in TallPlan."
+}

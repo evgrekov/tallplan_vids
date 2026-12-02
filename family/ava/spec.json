@@ -1,0 +1,38 @@
+{
+ "rules": "C-HTW-1..4, G01 G02 G03 G05 G06 G07 G08 G11 G14 G19 G31",
+ "sex": "girl",
+ "tts_voice": "Laomedeia",
+ "voice": "Fast, upbeat TikTok creator answering a follower comment: energetic, playful, punchy, stress the numbers, very short pauses.",
+ "music": "7023195722158491649",
+ "comment": {
+  "user": "@ava.12y",
+  "text": "12, 4'11. Dad 6'1, Mom 5'6.\nWill I be taller than mom??"
+ },
+ "family": [
+  {
+   "who": "DAD",
+   "in": 73,
+   "color": "#2F6FED",
+   "say": "Dad. Six one."
+  },
+  {
+   "who": "MOM",
+   "in": 66,
+   "color": "#E8508A",
+   "say": "Mom. Five six."
+  },
+  {
+   "who": "AVA",
+   "in": 59,
+   "color": "#1E9E50",
+   "kid": true,
+   "say": "Ava now. Four eleven."
+  }
+ ],
+ "intro": "Ava asked: will I be taller than mom?",
+ "formula_say": "Dad plus mom minus five inches. Divide by two.",
+ "result_say": "Sixty-seven inches. Five seven, give or take three.",
+ "range": 3,
+ "outro": "Taller than mom, most likely. Comment your height and your parents' heights.",
+ "tagline": "Predict your height in TallPlan."
+}

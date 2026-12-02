@@ -1,0 +1,44 @@
+{
+ "rules": "C-HTW-1..4, G01 G02 G03 G05 G06 G07 G08 G11 G14 G19 G31",
+ "sex": "boy",
+ "tts_voice": "Achird",
+ "voice": "Fast, upbeat TikTok creator answering a follower comment: energetic, playful, punchy, stress the numbers, very short pauses.",
+ "music": "7408995708245265157",
+ "comment": {
+  "user": "@ethan.13x",
+  "text": "13, 4'10. Dad 5'8, Mom 5'3.\nBrother is WAY taller. Catch up??"
+ },
+ "family": [
+  {
+   "who": "DAD",
+   "in": 68,
+   "color": "#2F6FED",
+   "say": "Dad. Five eight."
+  },
+  {
+   "who": "MOM",
+   "in": 63,
+   "color": "#E8508A",
+   "say": "Mom. Five three."
+  },
+  {
+   "who": "BROTHER",
+   "in": 69,
+   "color": "#F08A24",
+   "say": "Brother. Five nine."
+  },
+  {
+   "who": "ETHAN",
+   "in": 58,
+   "color": "#1E9E50",
+   "kid": true,
+   "say": "Ethan now. Four ten."
+  }
+ ],
+ "intro": "Ethan asked: will I catch up to my brother?",
+ "formula_say": "Dad plus mom plus five inches. Divide by two.",
+ "result_say": "Sixty-eight inches. Five eight, give or take three.",
+ "range": 3,
+ "outro": "Your brother just started earlier. Comment your height and your parents' heights.",
+ "tagline": "Predict your height in TallPlan."
+}

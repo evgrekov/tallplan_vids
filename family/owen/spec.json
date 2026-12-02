@@ -1,0 +1,44 @@
+{
+ "rules": "C-HTW-1..4, G01 G02 G03 G05 G06 G07 G08 G11 G14 G19 G31",
+ "sex": "boy",
+ "tts_voice": "Achird",
+ "voice": "Fast, upbeat TikTok creator answering a follower comment: energetic, playful, punchy, stress the numbers, very short pauses.",
+ "music": "7593401998129776656",
+ "comment": {
+  "user": "@owen.12x",
+  "text": "12, 4'9. Dad 6'0, Mom 5'10.\nGrandpa is 6'4. Me too??"
+ },
+ "family": [
+  {
+   "who": "DAD",
+   "in": 72,
+   "color": "#2F6FED",
+   "say": "Dad. Six foot."
+  },
+  {
+   "who": "MOM",
+   "in": 70,
+   "color": "#E8508A",
+   "say": "Mom. Five ten."
+  },
+  {
+   "who": "GRANDPA",
+   "in": 76,
+   "color": "#7A7A7A",
+   "say": "Grandpa. Six four."
+  },
+  {
+   "who": "OWEN",
+   "in": 57,
+   "color": "#1E9E50",
+   "kid": true,
+   "say": "Owen now. Four nine."
+  }
+ ],
+ "intro": "Owen asked: will I be as tall as grandpa?",
+ "formula_say": "Dad plus mom plus five inches. Divide by two.",
+ "result_say": "Seventy-four inches. Six two, give or take three.",
+ "range": 3,
+ "outro": "Tall family, tall future. Comment your height and your parents' heights.",
+ "tagline": "Predict your height in TallPlan."
+}

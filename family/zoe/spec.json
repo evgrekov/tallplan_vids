@@ -1,0 +1,38 @@
+{
+ "rules": "C-HTW-1..4, G01 G02 G03 G05 G06 G07 G08 G11 G14 G19 G31",
+ "sex": "girl",
+ "tts_voice": "Laomedeia",
+ "voice": "Fast, upbeat TikTok creator answering a follower comment: energetic, playful, punchy, stress the numbers, very short pauses.",
+ "music": "7666848422541363238",
+ "comment": {
+  "user": "@zoe.15y",
+  "text": "15, 5'2. Dad 5'9, Mom 5'1.\nAm I done growing??"
+ },
+ "family": [
+  {
+   "who": "DAD",
+   "in": 69,
+   "color": "#2F6FED",
+   "say": "Dad. Five nine."
+  },
+  {
+   "who": "MOM",
+   "in": 61,
+   "color": "#E8508A",
+   "say": "Mom. Five one."
+  },
+  {
+   "who": "ZOE",
+   "in": 62,
+   "color": "#1E9E50",
+   "kid": true,
+   "say": "Zoe now. Five two."
+  }
+ ],
+ "intro": "Zoe asked: am I done growing?",
+ "formula_say": "Dad plus mom minus five inches. Divide by two.",
+ "result_say": "Sixty-two inches. Five two, give or take three.",
+ "range": 3,
+ "outro": "Probably close to done, and five two is a great height. Comment your height and your parents' heights.",
+ "tagline": "Predict your height in TallPlan."
+}
