@@ -3,6 +3,7 @@
 
 usage: python3 tools/renew.py <folder>   e.g. 7_muscle, "7 muscle" or muscle
 in place: old <name>.mp4 -> _banned/<name>.mp4, renewed -> new_<name>.mp4
+carousel folders (subfolder per post with PNG slides): same per subfolder, images get a still-image renew
 """
 import json, random, subprocess, sys
 from datetime import datetime, timezone
@@ -40,11 +41,41 @@ def renew(src, dst):
     subprocess.run(cmd, check=True)
 
 
+def renew_img(src, dst):
+    """Same idea for a still slide: slight crop-zoom back to size, color tweak, light noise, no metadata."""
+    w, h, _ = probe(src)
+    r = random.uniform
+    z = r(1.008, 1.02)
+    vf = (f"crop=iw/{z:.4f}:ih/{z:.4f}:(iw-iw/{z:.4f})*{r(0.3, 0.7):.3f}:(ih-ih/{z:.4f})*{r(0.3, 0.7):.3f},"
+          f"scale={w}:{h}:flags=lanczos,"
+          f"eq=brightness={r(-0.012, 0.012):.4f}:contrast={r(0.985, 1.015):.4f}:saturation={r(0.97, 1.04):.4f},"
+          f"noise=alls={random.randint(1, 3)}")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-map_metadata", "-1", "-vf", vf,
+                    "-frames:v", "1", "-update", "1", str(dst)], check=True)
+
+
+def renew_dir(folder):
+    """Renew every image in one folder (a carousel post): old -> _banned/<name>, renewed -> new_<name>."""
+    files = sorted(p for p in folder.iterdir() if p.suffix.lower() in (".png", ".jpg", ".jpeg"))
+    (folder / "_banned").mkdir(exist_ok=True)
+    for f in files:
+        old = folder / "_banned" / f.name
+        assert not old.exists(), f"❌ {old} already exists"
+        f.rename(old)
+        renew_img(old, folder / f"new_{f.name.removeprefix('new_')}")
+    print(f"✅ {folder.name}: {len(files)} images")
+
+
 def main():
     name = "_".join(sys.argv[1:]).strip("/")  # "3 selfie" -> 3_selfie
     hits = [d for d in READY.iterdir() if d.is_dir() and (d.name == name or d.name.split("_", 1)[-1] == name)]
     assert len(hits) == 1, f"❌ folder '{name}' not found or ambiguous in 01_ready: {hits}"
     folder = hits[0]
+    posts = sorted(d for d in folder.iterdir() if d.is_dir() and d.name != "_banned")
+    if posts:  # carousel format: one subfolder of slides per post
+        print(f"🖼 {folder.name}: {len(posts)} posts")
+        for d in posts: renew_dir(d)
+        return print(f"🏁 done: {folder}")
     files = sorted(p for p in folder.iterdir() if p.suffix.lower() in (".mp4", ".mov"))
     assert files, f"❌ no videos in {folder.name}"
     print(f"🎬 {folder.name}: {len(files)} videos")

@@ -75,10 +75,10 @@ def last_slide(s, H):
     vis_y = y_after + 10; vis_h = min(1000, 1500 - vis_y) if portrait else min(700, 1040 - vis_y); vis_x = 190 if portrait else 90  # visible phone box (px)
     sc = vis_h / 1100; lx, ty = vis_x - 165 * sc, vis_y - 130 * sc
     if portrait: lx = (1080 - 575 * sc) / 2 - 165 * sc
-    phone = (f'<div class="absolute" style="left:{lx}px;top:{ty}px;width:900px;height:1343px;transform:scale({sc});transform-origin:0 0;filter:drop-shadow(0 0 40px #10c97aaa) drop-shadow(-20px 30px 30px #0005)">'
-             f'<div class="absolute inset-0" style="-webkit-mask-image:url(file://{ROOT}/gen/hole_mask.png);mask-image:url(file://{ROOT}/gen/hole_mask.png)"><img src="file://{ASSETS}/Screenshots/iOS/today.png" class="absolute" style="left:0;top:0;width:1206px;max-width:none;height:2622px;border-radius:146px;transform-origin:0 0;transform:{m}"></div>'
+    phone = (f'<div class="absolute" style="left:{lx}px;top:{ty}px;width:900px;height:1343px;transform:scale({sc});transform-origin:0 0;filter:drop-shadow(0 0 40px #bae430aa) drop-shadow(-20px 30px 30px #0005)">'
+             f'<div class="absolute inset-0" style="-webkit-mask-image:url(file://{ROOT}/gen/hole_mask.png);mask-image:url(file://{ROOT}/gen/hole_mask.png)"><img src="file://{ASSETS}/Screenshots/iOS/home.png" class="absolute" style="left:0;top:0;width:1206px;max-width:none;height:2622px;border-radius:146px;transform-origin:0 0;transform:{m}"></div>'
              f'<img src="file://{ROOT}/gen/iphone_cut.png" class="absolute inset-0 w-full h-full"></div>')
-    logo = lambda sz, x, y: f'<img src="file://{ASSETS}/Logo/app-icon.png" class="absolute rounded-[22%]" style="left:{x}px;top:{y}px;width:{sz}px;height:{sz}px;transform:rotate(6deg);box-shadow:-12px 16px 28px #0006,0 0 60px #10c97a99">'
+    logo = lambda sz, x, y: f'<img src="file://{ASSETS}/Logo/app-icon.svg" class="absolute rounded-[22%]" style="left:{x}px;top:{y}px;width:{sz}px;height:{sz}px;transform:rotate(6deg);box-shadow:-12px 16px 28px #0006,0 0 60px #bae43099">'
     name = lambda fs, x, y, w, al: f'<div class="absolute display normal-case text-[var(--ink)]" style="left:{x}px;top:{y}px;width:{w}px;font-size:{fs}px;text-align:{al};line-height:1">Tall<span class="text-[var(--green)]">Plan</span></div>'
     txt = lambda c, fs, x, y, w, al, extra="": f'<div class="absolute {c}" style="left:{x}px;top:{y}px;width:{w}px;font-size:{fs}px;text-align:{al};{extra}">'
     col_y = int(vis_y + (vis_h - 560) / 2)  # right column (logo, name, CTA) is centred on the phone
@@ -136,14 +136,14 @@ def html(n, s):
             # house rule: the last slide always carries the app name under the logo
             if not any(w in t["text"].lower() for t in s["texts"] for w in ("tallplan", "gotall")):  # slide already names the app
               p.append(f'<div class="absolute text-center display normal-case text-[var(--ink)]" style="left:{b[0]-6}%;width:{b[2]+12}%;top:{b[1]+b[3]+3.5}%;font-size:92px;letter-spacing:.01em">Tall<span class="text-[var(--green)]">Plan</span></div>')
-            p.append(f'<div class="absolute" style="{box(b)};perspective:900px"><img src="file://{ASSETS}/Logo/app-icon.png" class="w-full h-full rounded-[22%]" style="transform:rotateY(-22deg) rotateX(10deg) rotateZ(6deg);box-shadow:-14px 18px 30px #0006,0 0 60px #10c97a99,inset 0 0 0 2px #ffffff55"></div>')
+            p.append(f'<div class="absolute" style="{box(b)};perspective:900px"><img src="file://{ASSETS}/Logo/app-icon.svg" class="w-full h-full rounded-[22%]" style="transform:rotateY(-22deg) rotateX(10deg) rotateZ(6deg);box-shadow:-14px 18px 30px #0006,0 0 60px #bae43099,inset 0 0 0 2px #ffffff55"></div>')
         elif k == "app_screenshot":
             # real iPhone mockup (gen/iphone_cut.png): screenshot is perspective-warped (matrix3d) into the screen quad and sits under the frame
             m = open(ROOT + "/gen/phone_matrix.txt").read()
             sc = b[3] * H / 100 / 1100 if H != 1080 else .52  # visible phone is ~1100 of the 1343 frame px
             lx, ty = (b[0] * 10.8 - 165 * sc, b[1] * H / 100 - 130 * sc) if H != 1080 else (64, 310)
-            p.append(f'<div class="absolute" style="left:{lx}px;top:{ty}px;width:900px;height:1343px;transform:scale({sc});transform-origin:0 0;filter:drop-shadow(0 0 40px #10c97aaa) drop-shadow(-20px 30px 30px #0005)">'
-                     f'<div class="absolute inset-0" style="-webkit-mask-image:url(file://{ROOT}/gen/hole_mask.png);mask-image:url(file://{ROOT}/gen/hole_mask.png)"><img src="file://{ASSETS}/Screenshots/iOS/today.png" class="absolute" style="left:0;top:0;width:1206px;max-width:none;height:2622px;border-radius:146px;transform-origin:0 0;transform:{m}"></div>'
+            p.append(f'<div class="absolute" style="left:{lx}px;top:{ty}px;width:900px;height:1343px;transform:scale({sc});transform-origin:0 0;filter:drop-shadow(0 0 40px #bae430aa) drop-shadow(-20px 30px 30px #0005)">'
+                     f'<div class="absolute inset-0" style="-webkit-mask-image:url(file://{ROOT}/gen/hole_mask.png);mask-image:url(file://{ROOT}/gen/hole_mask.png)"><img src="file://{ASSETS}/Screenshots/iOS/home.png" class="absolute" style="left:0;top:0;width:1206px;max-width:none;height:2622px;border-radius:146px;transform-origin:0 0;transform:{m}"></div>'
                      f'<img src="file://{ROOT}/gen/iphone_cut.png" class="absolute inset-0 w-full h-full"></div>')
     return f'''<!doctype html><html><head><meta charset="utf-8"><script src="https://cdn.tailwindcss.com/3.4.17"></script>
 <link rel="stylesheet" href="file://{ROOT}/gen/brand.css"><style>html,body{{margin:0}}</style></head>
