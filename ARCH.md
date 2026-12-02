@@ -42,6 +42,7 @@
 | `slides/stopmo.py` | stop-motion: бумажные вырезки, рука, голос | | ~$0.44 | `slides/README.md` |
 | `slides/char.py` | mascot cut-out анимация, сюжет по брифу | | ~$0.8 | `slides/README.md`, `slides/FORMATS.md` |
 | `slides/facts.py` | facts: векторный персонаж + линейка роста | | ~$0.7 | `slides/README.md` |
+| `slides/facts_remix.py` | facts-ремикс без генерации картинок: новая тема на картинках старой папки facts, голос Gemini TTS, пэкшот только с `ad` | `uv run facts_remix.py <src> <folder> "<topic>" "<facts>" <sound> [ad]` | ~$0.01, OpenAI $0 | `slides/README.md` |
 | `slides/grid.py` | Сетка 2×2 «glow up» | `uv run grid.py grid/<spec>.json` | ~$0.24 | `slides/FORMATS.md` |
 | `slides/quiz.py` | UGC-квиз: фото + таблица/коммент → экраны квиза → реальный экран TallPlan | `uv run quiz.py quiz/<spec>.json` | ~$0.07 | `slides/FORMATS.md` |
 | `table/table.py` | Reveal table (@todd.f.moir): лист-таблица, бумага открывает по строке под голос, «YOU ??» → коммент, ответ — реальный экран прогноза TallPlan, потом пэкшот. Без видео | `uv run table.py <x>/spec.json` | ~$0.01 | докстринг |

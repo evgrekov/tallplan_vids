@@ -64,7 +64,8 @@ red = Image.new("RGBA", (W, H), (230, 40, 50, 0))
 
 starts, vo_dur, total = voiceover(d, [s["vo"] for s in scenes], plan, SPEED)
 ps = starts[-1]
-subs = Subs(starts, vo_dur, [s["vo"] for s in scenes])
+ad = plan.get("ad", True)  # remixes without the app set "ad": false
+subs = Subs(starts, vo_dur, [s["vo"] for s in scenes], ad)
 music(d, sound)
 
 def ftin(v):
@@ -114,4 +115,4 @@ def frame(t):
     subs.draw(fr, t)
     return fr
 
-render(d, total, frame, [(st, s["sfx"]) for st, s in zip(starts, scenes)], ps)
+render(d, total, frame, [(st, s["sfx"]) for st, s in zip(starts, scenes)], ps if ad else None)

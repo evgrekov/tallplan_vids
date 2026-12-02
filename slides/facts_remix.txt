@@ -1,0 +1,31 @@
+You plan a new TikTok "interesting facts" explainer built ONLY from already drawn images (no new images can be made). Format: a 2D illustrated character on a plain colored background whose height is shown with a ruler and a live counter (he grows, side-by-side height comparisons), icons popping in with small labels, cut with realistic photo / 3D render shots, a bright friendly narrator, word-by-word subtitles. Output ONE JSON object, nothing else.
+
+Niche: height and posture. Claims stay soft and true: sleep, posture, nutrition and activity help you reach your natural height; never promise growth, never mention hormones, pills or bone lengthening. No real, named or famous people.
+
+Topic: {topic}
+Use only these facts (you may round or simplify, US units first): {facts}
+
+Image pool (id: what the image shows). Character figures, all the same art style:
+{figs}
+Icons (same art style):
+{icons}
+Photos / 3D renders:
+{photos}
+
+Rules:
+- English voiceover, 9–11 scenes, 28–32 s: 85–95 words in total, max 10 words per line. Scene 1 = curiosity question hook ("Have you ever wondered..."). The second-to-last scene turns it to the viewer.
+- Last scene: {ending}
+- Every image must fit its line: pick the pool item whose content matches what is said. Never use a figure or icon that contradicts the line (wrong object in hand, wrong mood); if nothing fits, use a neutral standing/pointing figure and no icon. A figure id may repeat at most twice; photos are used once each; 2–3 photo scenes in total.
+- Never use an image showing a phone or app screen unless the line is about phones (or it is the app ending).
+- Each scene:
+  "vo": the spoken line;
+  "kind": "figure" or "photo";
+  for "figure": "bg": a hex from this palette {palette} (alternate lighter and stronger tones); "figures": 1–3 items {"use": figure id, "in": height in inches to show with the ruler or null, "from": starting height in inches if he grows during the line else null, "label": tiny label above the head or null}; "icons": 0–2 items {"use": icon id, "label": 1–2 word label (may differ from the pool's original)}; "alarm": true only for a warning/problem line;
+  for "photo": "use": photo id;
+  "sfx": one of "rise" (height grows), "pop", "whoosh", "ding", "none".
+- "tts_voice": a Gemini voice that suits a bright, friendly explainer, one of Puck, Achird, Sadachbia, Zephyr, Autonoe, Laomedeia; "voice": a short delivery note (bright, friendly, warm, educational, brisk).
+Output strict valid JSON: no comments, no trailing commas.
+
+JSON schema:
+{"title": str, "tts_voice": str, "voice": str,
+ "scenes": [{"vo": str, "kind": str, "bg": str, "figures": [{"use": str, "in": float|null, "from": float|null, "label": str|null}], "icons": [{"use": str, "label": str}], "alarm": bool, "use": str, "sfx": str}]}

@@ -60,8 +60,10 @@ def voiceover(d, lines, plan, speed):
     vo_f = d / "vo.json"
     if not vo_f.exists():
         print("🎙️  voiceover...")
+        from kit import gspeech  # Gemini TTS when the plan names a "tts_voice"
         for i, s in enumerate(lines):
-            (d / f"vo{i}.raw").write_bytes(voice.fx(oai.speech(s, plan["voice"], plan["openai_voice"], speed), f"{voice.TRIM},areverse,{voice.TRIM},areverse"))
+            pcm = gspeech(s, plan["voice"], plan["tts_voice"], speed) if "tts_voice" in plan else oai.speech(s, plan["voice"], plan["openai_voice"], speed)
+            (d / f"vo{i}.raw").write_bytes(voice.fx(pcm, f"{voice.TRIM},areverse,{voice.TRIM},areverse"))
         vo_f.write_text(json.dumps([(d / f"vo{i}.raw").stat().st_size / 2 / SR for i in range(len(lines))]))
     dur = json.loads(vo_f.read_text())
     starts, t = [], 0.0
@@ -75,10 +77,10 @@ def voiceover(d, lines, plan, speed):
     return starts, dur, total
 
 class Subs:
-    """Word-by-word subtitles: 3-word chunk, current word yellow, above the bottom UI zone; none under the packshot."""
-    def __init__(self, starts, dur, lines):
-        self.words, self.end, self.f = [], starts[-1], font(84)
-        for st, v, s in zip(starts[:-1], dur, lines):  # each line's words spread over its clip by length
+    """Word-by-word subtitles: 3-word chunk, current word yellow, above the bottom UI zone; none under the packshot (packshot=False: on every line)."""
+    def __init__(self, starts, dur, lines, packshot=True):
+        self.words, self.end, self.f = [], starts[-1] if packshot else math.inf, font(84)
+        for st, v, s in zip(starts[:len(starts) - packshot], dur, lines):  # each line's words spread over its clip by length
             ws = s.split()
             tot, acc = sum(len(w) + 1 for w in ws), 0
             for w in ws:
@@ -125,6 +127,10 @@ def render(d, total, frame, hits, ps):
         ff.stdin.write(frame(k / FPS).tobytes())
         if k % FPS == 0: print(f"\r   {k / FPS:.0f}/{total:.0f}s", end="", flush=True)
     ff.stdin.close(); ff.wait(); print()
+    if ps is None:  # no app ad: the video ends on its last line
+        cut.replace(d / "final.mp4")
+        print(f"🏁 {d / 'final.mp4'}\n💰 Google ~${api.spent:.3f} · OpenAI ~${oai.spent:.3f}")
+        return
     subprocess.run([HERE.parent / "3d/packshot.sh", cut, f"{ps:.2f}"], check=True)
     im = Image.new("RGBA", (W, H))
     f = font(130)
