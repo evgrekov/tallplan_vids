@@ -1,6 +1,6 @@
 """Shared drawing + assembly for the voice-over "state" formats (family/, path/): fonts, the crooked pill figure,
 the TallPlan-style prediction card, TTS lines and the ffmpeg cut where full-frame states switch on their voice lines."""
-import io, pathlib, random, subprocess, sys, urllib.error, wave
+import datetime, io, pathlib, random, subprocess, sys, urllib.error, wave
 from PIL import Image, ImageDraw, ImageFont
 ROOT = pathlib.Path(__file__).parent.parent
 sys.path[:0] = [str(ROOT / "slides"), str(ROOT / "muscle")]
@@ -12,7 +12,10 @@ from assemble import packshot
 W, H, LIME = 1080, 1920, "#c8f03c"
 ICON = ROOT / "TallPlan photo/Logo/app-icon.png"
 MUSIC = pathlib.Path.home() / "Library/CloudStorage/GoogleDrive-evgrekov@gmail.com/My Drive/Projects/TT30/tallplan/02_sources/music"
-TTS = ["gemini-3.1-flash-tts-preview", "gemini-3.8-flash-tts", "gemini-2.5-flash-preview-tts", "gemini-3.8-flash-lite-tts"]  # each has its own daily quota
+TTS = ["gemini-3.1-flash-tts-preview", "gemini-3.8-flash-tts", "gemini-2.5-flash-preview-tts", "gemini-3.8-flash-lite-tts", "gemini-2.5-pro-preview-tts"]  # each has its own daily quota
+SPENT_F = ROOT / "slides/.tts_spent"  # "<quota day> <model>" per line: models out of quota today are skipped by every process (gitignored)
+DAY = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=8)).date().isoformat()  # Gemini quotas reset at Pacific midnight
+TTS = [m for m in TTS if f"{DAY} {m}" not in (SPENT_F.read_text().splitlines() if SPENT_F.exists() else [])] or TTS[-1:]
 PCT = {12: 84, 13: 88, 14: 92, 15: 96, 16: 98, 17: 99, 18: 100}  # % of adult height by age, CDC stature-for-age 50th pct boys (~176.5 cm at 20)
 
 def font(size, wght=800):
@@ -32,6 +35,7 @@ def gspeech(text, style, voice, speed=1.0):
                 break
             except urllib.error.HTTPError as e:  # still 429 after api's backoff = that model's daily quota is gone
                 if e.code != 429 or len(TTS) == 1: raise
+                with SPENT_F.open("a") as f: f.write(f"{DAY} {TTS[0]}\n")
                 print(f"🔀 {TTS.pop(0)} out of quota → {TTS[0]}")
         if wav[:4] != b"RIFF":  # older TTS models return raw s16le 24 kHz PCM
             b = io.BytesIO()
