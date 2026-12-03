@@ -397,3 +397,26 @@ Mechanic: the @todd.f.moir reveal table, but a real hand with a pen writes the r
 - 🟡 The height version itself got only 8.7K on this channel, because its audience came for countries and habits. On a height channel the same table should do better (todd boys 158K, girls 584K; mekafinds 51K).
 - 🟢 Roast verdicts get comments: the shower table got 8.2K comments (1.2%), against 0.2–0.9% for neutral data tables.
 - For us: the hand writing (or the paper sliding down) fits the slides pipeline; boys only (G33); one hook object on the table (G32).
+
+## @tallrizz refresh (2026-12-03, user note: "good account")
+
+HeightMax app account, first seen 2026-11-21 (Height niche section). 2,563 followers, yet 98 of the 120 latest posts are over 5K (yt-dlp median 18.4K; Nov median 39.9K vs Sep–Oct 15.7K). Rows: RefVids 88–93, Stats 93–98, Refs row 3 updated, ChannelStats 30, Music 71–75.
+
+| Post | Views | Comments | Shares | Saves | |
+|---|---|---|---|---|---|
+| Average height by age, girls + boys cm table, 3 slides (09-25) | 609K | 655 | 269 | 0.12% | 🟢 best |
+| NEW "Your height at 14? Where does it end?" WHO table, 7 slides | 483K | 1,273 | 1,174 | 0.20% | 🟢 |
+| "Are you on track for 6'3?" target table + app screen | 269K | 1,136 | 1,509 | 0.43% | 🟢 |
+| NEW "Your height at 12?" same WHO template | 200K | 1,221 | 1,178 | 0.48% | 🟢 |
+| POV height at 16, meme x/10 ratings | 184K | 831 | 231 | 0.11% | 🟡 |
+| POV height at 15, same template, next day | 4.4K | 12 | 1 | 0.09% | 🔴 flop |
+
+New since 11-21: **WHO percentile series "Your height at N? Find your row"** (8 posts, 19.6K–483K, median ~75K = 3x channel):
+- Slides: cover with faceless white 3D family at a ruler ("WHERE DOES IT END? swipe >>") → 2 slides of red-framed rows "AT 14 → AT 19" in ft + cm → app slide "track your height every month" (#4 of 7) → "how to read the table" in 3 steps → average + 3rd/97th percentile → app end card.
+- Honest: caption cites WHO 2007, "an estimate, not a promise". It predicts the viewer's FINAL height from today's height, which is the question every boy has. Comments ≈ shares ≈ 1.2K on both hits: people send it to friends to compare.
+- The meme x/10 rating carousels swing 4K–184K on the same template; the honest table series never fell under 19.6K.
+
+For TallPlan:
+- 🟢 "Your height at N → your height at 19" percentile rows, one age per post (12–17 = 6 posts, then repeat). Boys only (G33). App slide in the middle of the swipe, not at the end.
+- 🟢 Plain "average height by age" table still the best single post (609K): simplest lookup, no jokes.
+- 🟡 Meme ratings = lottery; use for variety, not as the base.

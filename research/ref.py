@@ -47,7 +47,7 @@ def rms(video, a, b):
 
 def sound_of(handle, pid):
     """Music info for a post from any saved Bright Data posts file of the channel."""
-    for f in sorted((ROOT / "stats/refs" / handle).glob("*post*.json"), reverse=True):
+    for f in sorted((ROOT / "stats/refs" / handle).glob("*_posts.json"), reverse=True):
         for p in json.loads(f.read_text()):
             if pid in (p.get("url") or "") and p.get("music"):
                 return p["music"]
@@ -106,7 +106,7 @@ def video(url):
     print(json.dumps(summary, ensure_ascii=False, indent=1))
 
 def post_of(handle, pid):
-    for f in sorted((ROOT / "stats/refs" / handle).glob("*post*.json"), reverse=True):
+    for f in sorted((ROOT / "stats/refs" / handle).glob("*_posts.json"), reverse=True):
         for p in json.loads(f.read_text()):
             if pid in (p.get("url") or "") and p.get("play_count") is not None:  # skip Bright Data error stubs
                 return p
