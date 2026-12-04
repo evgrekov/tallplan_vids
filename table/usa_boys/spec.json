@@ -6,7 +6,7 @@
     "AGE",
     "HEIGHT"
   ],
-  "voice": "High-energy TikTok creator talking straight to camera: upbeat, punchy, fast, big smile in the voice, stress the key words, short snappy pauses.",
+  "voice": "Deep, low-pitched adult male TikTok fitness creator talking straight to camera: confident, upbeat, punchy, fast, stress the key words, short snappy pauses.",
   "intro": "How tall is the average American boy at your age?",
   "rows": [
     {
@@ -57,6 +57,7 @@
   ],
   "outro": "And you? Comment your age and height.",
   "tagline": "Predict your height in TallPlan.",
-  "tts_voice": "Zephyr",
-  "app": true
+  "tts_voice": "Algieba",
+  "app": true,
+  "speed": 1.4
 }
