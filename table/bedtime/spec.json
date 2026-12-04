@@ -1,0 +1,28 @@
+{
+  "source": "Ref @globaltables 'Your age / Your bedtime · USA Edition' (483K views). AASM/CDC recommended sleep by age (6–12: 9–12 h, 13–18: 8–10 h, 18+: 7–9 h), bedtime = wake at 7 AM. Rules: C-TODD-1..4, G01 G03 G04 G05 G07 G08 G11 G19 G31 G33",
+  "title": "YOUR AGE",
+  "subtitle": "YOUR BEDTIME TO GROW",
+  "subtitle_color": "#B3202A",
+  "flag": "us",
+  "pointer": "jade",
+  "note": "Source: AASM",
+  "header": ["AGE", "BEDTIME"],
+  "voice": "Calm, warm adult male narrator, clear and confident, steady pace, slight smile in the voice.",
+  "tts_voice": "Algieba",
+  "speed": 1.3,
+  "intro": "Your age, your bedtime, if you still want to grow.",
+  "rows": [
+    {"age": "8 years", "value": "8 PM", "say": "If you're eight, lights out around 8 PM."},
+    {"age": "10 years", "value": "8:30 PM", "say": "By ten, eight thirty is still the time."},
+    {"age": "12 years", "value": "9 PM", "say": "At twelve, around nine. Your body does a lot of its growing while you sleep."},
+    {"age": "13 years", "value": "9:30 PM", "say": "Thirteen? Nine thirty."},
+    {"age": "14 years", "value": "9:30 PM", "say": "At fourteen, still nine thirty. Often your fastest growth year."},
+    {"age": "15 years", "value": "10 PM", "say": "Fifteen, bed by ten."},
+    {"age": "16 years", "value": "10 PM", "say": "At sixteen, ten. Phone off, not face down."},
+    {"age": "17 years", "value": "10:30 PM", "say": "Seventeen, ten thirty."},
+    {"age": "18 years", "value": "10:30 PM", "say": "Eighteen, ten thirty. Most boys are close to their final height."},
+    {"age": "20 years", "value": "11 PM", "say": "And by twenty, eleven is the latest."}
+  ],
+  "outro": "And you? What time do you go to bed?",
+  "tagline": "Predict your height in TallPlan."
+}

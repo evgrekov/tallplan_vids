@@ -36,3 +36,4 @@ node_modules/
 !supaintent/*/char/**
 !supaintent/stage3d/assets/**
 slides/.tts_spent
+!table/pointers/*.png
