@@ -1,0 +1,52 @@
+{
+  "source": "CDC BRFSS 2017, men, self-reported (worldpopulationreview.com). Rules: C-TODD-1..4, G01 G03 G04 G05 G07 G08 G11 G19 G31 G33",
+  "title": "THE AVERAGE MAN",
+  "subtitle": "IN CALIFORNIA",
+  "header": [
+    "STATE",
+    "HEIGHT"
+  ],
+  "tts_voice": "Puck",
+  "voice": "High-energy TikTok creator talking straight to camera: upbeat, punchy, fast, big smile in the voice, stress the key words, short snappy pauses.",
+  "app": false,
+  "intro": "Is California one of the shortest states? Let's see.",
+  "outro": "And you? Comment your state and height.",
+  "tagline": "Predict your height in TallPlan.",
+  "rows": [
+    {
+      "age": "MT",
+      "value": "5'10.7\" · 180 cm",
+      "say": "Montana. Five ten point seven. The tallest state."
+    },
+    {
+      "age": "WA",
+      "value": "5'10.4\" · 179 cm",
+      "say": "Washington. Five ten point four."
+    },
+    {
+      "age": "NV",
+      "value": "5'10.4\" · 179 cm",
+      "say": "Nevada. Five ten point four."
+    },
+    {
+      "age": "OR",
+      "value": "5'10.3\" · 179 cm",
+      "say": "Oregon. Five ten point three."
+    },
+    {
+      "age": "AZ",
+      "value": "5'10.1\" · 178 cm",
+      "say": "Arizona. Five ten point one."
+    },
+    {
+      "age": "HI",
+      "value": "5'9\" · 175 cm",
+      "say": "Hawaii. Five nine. The shortest state."
+    },
+    {
+      "age": "CA",
+      "value": "5'9.6\" · 177 cm",
+      "say": "And California. Five nine point six."
+    }
+  ]
+}

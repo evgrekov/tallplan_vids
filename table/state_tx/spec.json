@@ -1,0 +1,52 @@
+{
+  "source": "CDC BRFSS 2017, men, self-reported (worldpopulationreview.com). Rules: C-TODD-1..4, G01 G03 G04 G05 G07 G08 G11 G19 G31 G33",
+  "title": "THE AVERAGE MAN",
+  "subtitle": "IN TEXAS",
+  "header": [
+    "STATE",
+    "HEIGHT"
+  ],
+  "tts_voice": "Puck",
+  "voice": "High-energy TikTok creator talking straight to camera: upbeat, punchy, fast, big smile in the voice, stress the key words, short snappy pauses.",
+  "app": true,
+  "intro": "Everything is bigger in Texas. Are the men taller too?",
+  "outro": "And you? Comment your state and height.",
+  "tagline": "Predict your height in TallPlan.",
+  "rows": [
+    {
+      "age": "MT",
+      "value": "5'10.7\" · 180 cm",
+      "say": "Montana. Five ten point seven. The tallest state."
+    },
+    {
+      "age": "OK",
+      "value": "5'10.4\" · 179 cm",
+      "say": "Oklahoma. Five ten point four."
+    },
+    {
+      "age": "AR",
+      "value": "5'10.2\" · 178 cm",
+      "say": "Arkansas. Five ten point two."
+    },
+    {
+      "age": "LA",
+      "value": "5'10.1\" · 178 cm",
+      "say": "Louisiana. Five ten point one."
+    },
+    {
+      "age": "NM",
+      "value": "5'9.7\" · 177 cm",
+      "say": "New Mexico. Five nine point seven."
+    },
+    {
+      "age": "CA",
+      "value": "5'9.6\" · 177 cm",
+      "say": "California. Five nine point six."
+    },
+    {
+      "age": "TX",
+      "value": "5'9.8\" · 177 cm",
+      "say": "And Texas. Five nine point eight."
+    }
+  ]
+}

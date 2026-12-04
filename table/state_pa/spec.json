@@ -1,0 +1,57 @@
+{
+  "source": "CDC BRFSS 2017, men, self-reported (worldpopulationreview.com). Rules: C-TODD-1..4, G01 G03 G04 G05 G07 G08 G11 G19 G31 G33",
+  "title": "THE AVERAGE MAN",
+  "subtitle": "IN PENNSYLVANIA",
+  "header": [
+    "STATE",
+    "HEIGHT"
+  ],
+  "tts_voice": "Puck",
+  "voice": "High-energy TikTok creator talking straight to camera: upbeat, punchy, fast, big smile in the voice, stress the key words, short snappy pauses.",
+  "app": false,
+  "intro": "How tall is the average man in Pennsylvania?",
+  "outro": "And you? Comment your state and height.",
+  "tagline": "Predict your height in TallPlan.",
+  "rows": [
+    {
+      "age": "MT",
+      "value": "5'10.7\" · 180 cm",
+      "say": "Montana. Five ten point seven. The tallest state."
+    },
+    {
+      "age": "OH",
+      "value": "5'10.3\" · 179 cm",
+      "say": "Ohio. Five ten point three."
+    },
+    {
+      "age": "WV",
+      "value": "5'10.3\" · 179 cm",
+      "say": "West Virginia. Five ten point three."
+    },
+    {
+      "age": "MD",
+      "value": "5'10.2\" · 178 cm",
+      "say": "Maryland. Five ten point two."
+    },
+    {
+      "age": "DE",
+      "value": "5'10\" · 178 cm",
+      "say": "Delaware. Five ten."
+    },
+    {
+      "age": "NJ",
+      "value": "5'9.8\" · 177 cm",
+      "say": "New Jersey. Five nine point eight."
+    },
+    {
+      "age": "NY",
+      "value": "5'9.7\" · 177 cm",
+      "say": "New York. Five nine point seven."
+    },
+    {
+      "age": "PA",
+      "value": "5'10.2\" · 178 cm",
+      "say": "And Pennsylvania. Five ten point two."
+    }
+  ]
+}

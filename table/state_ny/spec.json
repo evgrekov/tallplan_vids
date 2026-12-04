@@ -1,0 +1,52 @@
+{
+  "source": "CDC BRFSS 2017, men, self-reported (worldpopulationreview.com). Rules: C-TODD-1..4, G01 G03 G04 G05 G07 G08 G11 G19 G31 G33",
+  "title": "THE AVERAGE MAN",
+  "subtitle": "IN NEW YORK",
+  "header": [
+    "STATE",
+    "HEIGHT"
+  ],
+  "tts_voice": "Puck",
+  "voice": "High-energy TikTok creator talking straight to camera: upbeat, punchy, fast, big smile in the voice, stress the key words, short snappy pauses.",
+  "app": false,
+  "intro": "Are New Yorkers short? Let's check.",
+  "outro": "And you? Comment your state and height.",
+  "tagline": "Predict your height in TallPlan.",
+  "rows": [
+    {
+      "age": "MT",
+      "value": "5'10.7\" · 180 cm",
+      "say": "Montana. Five ten point seven. The tallest state."
+    },
+    {
+      "age": "PA",
+      "value": "5'10.2\" · 178 cm",
+      "say": "Pennsylvania. Five ten point two."
+    },
+    {
+      "age": "VT",
+      "value": "5'10\" · 178 cm",
+      "say": "Vermont. Five ten."
+    },
+    {
+      "age": "MA",
+      "value": "5'9.9\" · 178 cm",
+      "say": "Massachusetts. Five nine point nine."
+    },
+    {
+      "age": "NJ",
+      "value": "5'9.8\" · 177 cm",
+      "say": "New Jersey. Five nine point eight."
+    },
+    {
+      "age": "CT",
+      "value": "5'9.8\" · 177 cm",
+      "say": "Connecticut. Five nine point eight."
+    },
+    {
+      "age": "NY",
+      "value": "5'9.7\" · 177 cm",
+      "say": "And New York. Five nine point seven."
+    }
+  ]
+}
