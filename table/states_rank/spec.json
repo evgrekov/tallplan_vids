@@ -1,0 +1,65 @@
+{
+  "source": "CDC BRFSS 2017, men, self-reported (worldpopulationreview.com). Rules: C-TODD-1..4, G01 G03 G04 G05 G07 G08 G11 G12 G19 G31 G33",
+  "title": "TALLEST STATES",
+  "subtitle": "THE AVERAGE MAN",
+  "flag": "us",
+  "note": "CDC · self-reported",
+  "header": [
+    "STATE",
+    "HEIGHT"
+  ],
+  "tts_voice": "Algieba",
+  "speed": 1.4,
+  "voice": "Deep, low-pitched adult male TikTok fitness creator talking straight to camera: confident, upbeat, punchy, fast, stress the key words, short snappy pauses.",
+  "tagline": "Predict your height in TallPlan.",
+  "app": false,
+  "intro": "Which state has the tallest men? Find yours.",
+  "outro": "And you? Comment your state and height.",
+  "rows": [
+    {
+      "age": "MT",
+      "value": "5'10.7\" · 180 cm",
+      "say": "Montana. Five ten point seven. The tallest state."
+    },
+    {
+      "age": "SD",
+      "value": "5'10.7\" · 180 cm",
+      "say": "South Dakota. Five ten point seven."
+    },
+    {
+      "age": "UT",
+      "value": "5'10.6\" · 179 cm",
+      "say": "Utah. Five ten point six."
+    },
+    {
+      "age": "NE",
+      "value": "5'10.6\" · 179 cm",
+      "say": "Nebraska. Five ten point six."
+    },
+    {
+      "age": "IA",
+      "value": "5'10.6\" · 179 cm",
+      "say": "Iowa. Five ten point six."
+    },
+    {
+      "age": "TX",
+      "value": "5'9.8\" · 177 cm",
+      "say": "Texas. Five nine point eight. Texas is near the bottom."
+    },
+    {
+      "age": "NY",
+      "value": "5'9.7\" · 177 cm",
+      "say": "New York. Five nine point seven."
+    },
+    {
+      "age": "CA",
+      "value": "5'9.6\" · 177 cm",
+      "say": "California. Five nine point six."
+    },
+    {
+      "age": "HI",
+      "value": "5'9\" · 175 cm",
+      "say": "Hawaii. Five nine. The shortest state."
+    }
+  ]
+}

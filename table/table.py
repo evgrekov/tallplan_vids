@@ -40,19 +40,17 @@ rh = (BOTTOM - TOP) / (len(rows) + 1)
 im = Image.new("RGB", (W, H), "#FBFAF6")
 dr = ImageDraw.Draw(im)
 dr.text((W / 2, 300), spec["title"], font=font(84, 900), fill="#111", anchor="mm")
-sx = W / 2
-if spec.get("flag") == "us":  # US flag drawn to spec proportions (19:10), left of the subtitle
-    fw, fh, y0 = 95, 50, 360; sh = fh / 13
-    sx += (fw + 20) / 2
-    x0 = sx - font(48, 600).getlength(spec["subtitle"]) / 2 - 20 - fw
-    for k in range(13): dr.rectangle((x0, y0 + k * sh, x0 + fw, y0 + (k + 1) * sh), fill="#B22234" if k % 2 == 0 else "white")
-    dr.rectangle((x0, y0, x0 + fw * 0.4, y0 + 7 * sh), fill="#3C3B6E")
-    for r in range(9):
-        for c in range(6 if r % 2 == 0 else 5):
-            px, py = x0 + fw * 0.4 * (c * 2 + 1 + r % 2) / 12, y0 + 7 * sh * (r + 1) / 10
-            dr.ellipse((px - 1.4, py - 1.4, px + 1.4, py + 1.4), fill="white")
-    dr.rectangle((x0, y0, x0 + fw, y0 + fh), outline="#222", width=2)
-dr.text((sx, 385), spec["subtitle"], font=font(48, 600), fill="#555", anchor="mm")
+flag = spec.get("flag") and Image.open(HERE / f"flags/{spec['flag']}.png").convert("RGB")  # real flag (Wikimedia, public domain), left of the subtitle
+if flag: flag = flag.resize((round(flag.width * 52 / flag.height), 52), Image.LANCZOS)
+fw = flag.width + 20 if flag else 0
+sf = font(48, 600)
+while sf.getlength(spec["subtitle"]) + fw > W * 0.8: sf = font(sf.size - 2, 600)  # G20: ≤80% width
+sx = W / 2 + fw / 2
+if flag:
+    x0 = round(sx - sf.getlength(spec["subtitle"]) / 2 - fw)
+    im.paste(flag, (x0, 359)); dr.rectangle((x0, 359, x0 + flag.width - 1, 359 + 51), outline="#222", width=2)
+dr.text((sx, 385), spec["subtitle"], font=sf, fill="#555", anchor="mm")
+if "note" in spec: dr.text((X0, BOTTOM + 34), spec["note"], font=font(26, 600), fill="#888", anchor="lm")  # data source footnote, under the age column (the paper strip covers the right one)
 for i in range(len(rows) + 2): dr.line((X0, TOP + i * rh, X1, TOP + i * rh), fill="#222", width=4)
 for x in (X0, XM, X1): dr.line((x, TOP, x, BOTTOM), fill="#222", width=4)
 for i, (a, b) in enumerate([spec["header"]] + [(r["age"], r["value"]) for r in rows]):

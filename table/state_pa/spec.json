@@ -1,57 +1,65 @@
 {
-  "source": "CDC BRFSS 2017, men, self-reported (worldpopulationreview.com). Rules: C-TODD-1..4, G01 G03 G04 G05 G07 G08 G11 G19 G31 G33",
-  "title": "THE AVERAGE MAN",
-  "subtitle": "IN PENNSYLVANIA",
+  "source": "CDC stature-for-age, 50th percentile, boys. Rules: C-TODD-1..4, G01 G03 G04 G05 G07 G08 G11 G19 G31 G33",
+  "title": "AVERAGE HEIGHT",
+  "subtitle": "PENNSYLVANIA BOYS · BY AGE",
+  "flag": "pa",
+  "note": "US avg · CDC",
   "header": [
-    "STATE",
+    "AGE",
     "HEIGHT"
   ],
-  "tts_voice": "Puck",
-  "voice": "High-energy TikTok creator talking straight to camera: upbeat, punchy, fast, big smile in the voice, stress the key words, short snappy pauses.",
-  "app": false,
-  "intro": "How tall is the average man in Pennsylvania?",
-  "outro": "And you? Comment your state and height.",
+  "tts_voice": "Algieba",
+  "speed": 1.4,
+  "voice": "Deep, low-pitched adult male TikTok fitness creator talking straight to camera: confident, upbeat, punchy, fast, stress the key words, short snappy pauses.",
   "tagline": "Predict your height in TallPlan.",
+  "app": false,
+  "intro": "Boys in Pennsylvania: how tall should you be at your age?",
+  "outro": "And you? Comment your age and height, Pennsylvania.",
   "rows": [
     {
-      "age": "MT",
-      "value": "5'10.7\" · 180 cm",
-      "say": "Montana. Five ten point seven. The tallest state."
+      "age": 10,
+      "value": "4'6\" · 138 cm",
+      "say": "Ten. Four six. Most boys haven't hit their growth spurt yet."
     },
     {
-      "age": "OH",
-      "value": "5'10.3\" · 179 cm",
-      "say": "Ohio. Five ten point three."
+      "age": 11,
+      "value": "4'8\" · 144 cm",
+      "say": "Eleven. Four eight."
     },
     {
-      "age": "WV",
-      "value": "5'10.3\" · 179 cm",
-      "say": "West Virginia. Five ten point three."
+      "age": 12,
+      "value": "4'11\" · 149 cm",
+      "say": "Twelve. Four eleven. For many, the spurt starts here."
     },
     {
-      "age": "MD",
-      "value": "5'10.2\" · 178 cm",
-      "say": "Maryland. Five ten point two."
+      "age": 13,
+      "value": "5'1\" · 156 cm",
+      "say": "Thirteen. Five one."
     },
     {
-      "age": "DE",
-      "value": "5'10\" · 178 cm",
-      "say": "Delaware. Five ten."
+      "age": 14,
+      "value": "5'4\" · 163 cm",
+      "say": "Fourteen. Five four. Often the fastest year of growth."
     },
     {
-      "age": "NJ",
-      "value": "5'9.8\" · 177 cm",
-      "say": "New Jersey. Five nine point eight."
+      "age": 15,
+      "value": "5'7\" · 169 cm",
+      "say": "Fifteen. Five seven."
     },
     {
-      "age": "NY",
-      "value": "5'9.7\" · 177 cm",
-      "say": "New York. Five nine point seven."
+      "age": 16,
+      "value": "5'8\" · 173 cm",
+      "say": "Sixteen. Five eight. Growth starts to slow down."
     },
     {
-      "age": "PA",
-      "value": "5'10.2\" · 178 cm",
-      "say": "And Pennsylvania. Five ten point two."
+      "age": 17,
+      "value": "5'9\" · 175 cm",
+      "say": "Seventeen. Five nine."
+    },
+    {
+      "age": 18,
+      "value": "5'9\" · 176 cm",
+      "say": "Eighteen. Five nine. Most boys are close to their final height."
     }
   ]
 }
