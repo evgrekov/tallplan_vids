@@ -1,0 +1,112 @@
+{
+ "title": "Why Astronauts Get Taller in Space",
+ "surface": "blue blueprint drafting paper with white grid lines",
+ "cut_style": "white technical line drawings on blueprint paper, engineering diagram look",
+ "openai_voice": "cedar",
+ "voice": "Friendly, curious, and brisk young male voice, clear pacing at around 170 WPM.",
+ "cuts": {
+  "morning_tall_person": "Simple flat cutout of a relaxed person standing upright beside a rising sun, drawn as clean white technical line art on blueprint paper, no words, letters, or numerals.",
+  "spine_discs": "Simple flat cutout of a vertical spine with cushion-like discs between vertebrae, clean white engineering diagram line art on blueprint paper, no words, letters, or numerals.",
+  "gravity_compression": "Simple flat cutout of a standing person with downward arrows gently pressing from above, clean white technical line art on blueprint paper, no words, letters, or numerals.",
+  "sleep_recovery": "Simple flat cutout of a person sleeping in a bed with a softly curved spine and small water droplets nearby, clean white technical line art on blueprint paper, no words, letters, or numerals.",
+  "wake_measure": "Simple flat cutout of a person standing against a wall height marker with one plain horizontal mark, clean white technical line art on blueprint paper, no words, letters, or numerals."
+ },
+ "scenes": [
+  {
+   "vo": "Astronauts get taller while floating in space.",
+   "clear": false,
+   "items": [
+    {
+     "cut": "spine_discs",
+     "x": 0.36,
+     "y": 0.4,
+     "w": 0.28
+    },
+    {
+     "tag": "ZERO GRAVITY",
+     "color": "#E0F2FE",
+     "x": 0.68,
+     "y": 0.4,
+     "w": 0.24
+    }
+   ]
+  },
+  {
+   "vo": "Zero gravity allows their spinal discs to expand.",
+   "clear": false,
+   "items": [
+    {
+     "tag": "DISCS EXPAND",
+     "color": "#BAE6FD",
+     "x": 0.68,
+     "y": 0.52,
+     "w": 0.24
+    }
+   ]
+  },
+  {
+   "vo": "Back on Earth, daily gravity compresses your spine.",
+   "clear": true,
+   "items": [
+    {
+     "cut": "gravity_compression",
+     "x": 0.38,
+     "y": 0.4,
+     "w": 0.3
+    },
+    {
+     "tag": "GRAVITY PUSH",
+     "color": "#FFEDD5",
+     "x": 0.68,
+     "y": 0.4,
+     "w": 0.22
+    }
+   ]
+  },
+  {
+   "vo": "Sleeping horizontally decompresses those cushions each night.",
+   "clear": true,
+   "items": [
+    {
+     "cut": "sleep_recovery",
+     "x": 0.46,
+     "y": 0.36,
+     "w": 0.36
+    },
+    {
+     "tag": "NIGHT REPAIR",
+     "color": "#DCFCE7",
+     "x": 0.46,
+     "y": 0.54,
+     "w": 0.24
+    }
+   ]
+  },
+  {
+   "vo": "Measure height right when you wake up.",
+   "clear": true,
+   "items": [
+    {
+     "cut": "wake_measure",
+     "x": 0.38,
+     "y": 0.4,
+     "w": 0.3
+    },
+    {
+     "tag": "MORNING PEAK",
+     "color": "#FEF08A",
+     "x": 0.68,
+     "y": 0.4,
+     "w": 0.22
+    }
+   ]
+  },
+  {
+   "vo": "Comment your age and height below.",
+   "clear": true,
+   "items": []
+  }
+ ],
+ "tts_voice": "Puck",
+ "ad": false
+}

@@ -1,0 +1,107 @@
+{
+ "title": "Wall Angels for Instant Height",
+ "surface": "clean white matte table surface",
+ "cut_style": "flat cut-paper craft, simple bold shapes",
+ "openai_voice": "ash",
+ "voice": "Friendly, clear, brisk young male voice at ~170 WPM",
+ "cuts": {
+  "giant_phone": "A flat cut-paper cutout of a black modern smartphone silhouette with a minimalist pale screen, no text",
+  "slouched_phone": "A flat cut-paper cutout of a black stick figure sitting down, severely hunched forward with neck bent, no text",
+  "curved_spine": "A flat cut-paper cutout of a stylized human spine curved unnaturally forward in red paper, no text",
+  "straight_spine": "A flat cut-paper cutout of an upright elongated spine in fresh green paper, perfectly aligned, no text",
+  "chin_tuck": "A flat cut-paper cutout of a human head and neck profile demonstrating a chin tuck movement backwards, no text",
+  "wall_angel": "A flat cut-paper cutout of an upright stick figure standing flat against a surface with arms bent upward at ninety degrees, no text",
+  "eye_level_phone": "A flat cut-paper cutout of an upright stick figure with tall straight posture holding a phone up at eye level, no text"
+ },
+ "scenes": [
+  {
+   "vo": "Your shoulders are stealing your height.",
+   "clear": false,
+   "items": [
+    {
+     "cut": "slouched_phone",
+     "x": 0.35,
+     "y": 0.4,
+     "w": 0.32
+    },
+    {
+     "tag": "HUNCHED",
+     "color": "#FF6B6B",
+     "x": 0.65,
+     "y": 0.34,
+     "w": 0.22
+    }
+   ]
+  },
+  {
+   "vo": "Slouching forward compresses your spine every day.",
+   "clear": false,
+   "items": [
+    {
+     "cut": "curved_spine",
+     "x": 0.65,
+     "y": 0.52,
+     "w": 0.2
+    }
+   ]
+  },
+  {
+   "vo": "Wall angels open tight chest muscles instantly.",
+   "clear": true,
+   "items": [
+    {
+     "cut": "wall_angel",
+     "x": 0.38,
+     "y": 0.4,
+     "w": 0.34
+    },
+    {
+     "tag": "WALL ANGELS",
+     "color": "#4ECDC4",
+     "x": 0.7,
+     "y": 0.32,
+     "w": 0.25
+    }
+   ]
+  },
+  {
+   "vo": "Flatten your back and slide arms slowly.",
+   "clear": false,
+   "items": [
+    {
+     "tag": "3 SETS DAILY",
+     "color": "#FFE66D",
+     "x": 0.7,
+     "y": 0.48,
+     "w": 0.24
+    }
+   ]
+  },
+  {
+   "vo": "Stand taller naturally by resetting your posture.",
+   "clear": true,
+   "items": [
+    {
+     "cut": "straight_spine",
+     "x": 0.35,
+     "y": 0.4,
+     "w": 0.22
+    },
+    {
+     "tag": "STAND TALL",
+     "color": "#2ECC71",
+     "x": 0.65,
+     "y": 0.4,
+     "w": 0.24
+    }
+   ]
+  },
+  {
+   "vo": "Comment your age and height below.",
+   "clear": true,
+   "items": []
+  }
+ ],
+ "tts_voice": "Puck",
+ "ad": false
+}

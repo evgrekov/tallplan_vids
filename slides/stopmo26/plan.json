@@ -1,0 +1,119 @@
+{
+ "title": "Pillow Height and Spine Alignment",
+ "surface": "clean white matte table surface",
+ "cut_style": "flat cut-paper craft, simple bold shapes",
+ "openai_voice": "ash",
+ "voice": "friendly, clear young male voice, brisk and informative pace at around 170 WPM",
+ "cuts": {
+  "bed_phone": "simple flat cut-paper illustration of a stick figure lying in bed staring at a glowing smartphone screen",
+  "stick_short_tall": "simple flat cut-paper illustration of a shorter stick figure next to a taller upright stick figure",
+  "moon_stars": "simple flat cut-paper illustration of a yellow crescent moon with two small twinkling stars",
+  "phone_crossed": "simple flat cut-paper illustration of a smartphone silhouette covered by a bold red prohibition slash",
+  "sleeping_face": "simple flat cut-paper illustration of a peaceful sleeping emoji with gently closed eyes",
+  "stretching_figure": "simple flat cut-paper illustration of a stick figure reaching overhead in a full-body vertical stretch"
+ },
+ "scenes": [
+  {
+   "vo": "Is your pillow way too thick?",
+   "clear": true,
+   "items": [
+    {
+     "cut": "bed_phone",
+     "x": 0.48,
+     "y": 0.36,
+     "w": 0.42
+    },
+    {
+     "tag": "TOO THICK?",
+     "color": "#FFE082",
+     "x": 0.5,
+     "y": 0.55,
+     "w": 0.3
+    }
+   ]
+  },
+  {
+   "vo": "It pushes your neck forward all night long.",
+   "clear": false,
+   "items": [
+    {
+     "cut": "moon_stars",
+     "x": 0.75,
+     "y": 0.24,
+     "w": 0.16
+    },
+    {
+     "tag": "FORWARD NECK",
+     "color": "#FFCDD2",
+     "x": 0.26,
+     "y": 0.24,
+     "w": 0.28
+    }
+   ]
+  },
+  {
+   "vo": "That rounds your spine and ruins natural posture.",
+   "clear": true,
+   "items": [
+    {
+     "cut": "stick_short_tall",
+     "x": 0.45,
+     "y": 0.36,
+     "w": 0.4
+    },
+    {
+     "tag": "POOR POSTURE",
+     "color": "#EF9A9A",
+     "x": 0.45,
+     "y": 0.56,
+     "w": 0.32
+    }
+   ]
+  },
+  {
+   "vo": "Switch to a thin pillow for neutral alignment.",
+   "clear": true,
+   "items": [
+    {
+     "cut": "sleeping_face",
+     "x": 0.32,
+     "y": 0.28,
+     "w": 0.22
+    },
+    {
+     "tag": "NEUTRAL NECK",
+     "color": "#C8E6C9",
+     "x": 0.65,
+     "y": 0.28,
+     "w": 0.28
+    }
+   ]
+  },
+  {
+   "vo": "Stand tall all day with proper sleep.",
+   "clear": false,
+   "items": [
+    {
+     "cut": "stretching_figure",
+     "x": 0.35,
+     "y": 0.48,
+     "w": 0.26
+    },
+    {
+     "tag": "STAND TALL",
+     "color": "#BBDEFB",
+     "x": 0.65,
+     "y": 0.48,
+     "w": 0.26
+    }
+   ]
+  },
+  {
+   "vo": "Comment your age and height below.",
+   "clear": true,
+   "items": []
+  }
+ ],
+ "tts_voice": "Puck",
+ "ad": false
+}

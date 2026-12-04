@@ -1,0 +1,117 @@
+{
+ "title": "Track Your Height Accurately",
+ "surface": "cork board",
+ "cut_style": "polaroid photo cutouts held with colorful push pins",
+ "openai_voice": "coral",
+ "voice": "Friendly, encouraging young male narrator, crisp and clear at a brisk 170 WPM pace.",
+ "cuts": {
+  "wrong_height_setup": "Simple flat illustration of a person measuring height at a wall while wearing shoes, with a tilted book above their head and a small red warning triangle; no text, no letters, no numbers.",
+  "barefoot_wall": "Simple flat illustration of bare feet with heels touching together at the base of a plain wall, toes forward; no text, no letters, no numbers.",
+  "flat_book_head": "Simple flat side-view illustration of a head and upper back against a wall, with a book lying perfectly level on top; no text, no letters, no numbers.",
+  "weekly_mark": "Simple flat illustration of a blank calendar sheet with a single colored dot, plus a pencil making a small wall mark beside a figure; no text, no letters, no numbers."
+ },
+ "scenes": [
+  {
+   "vo": "Are you still growing? Track it.",
+   "clear": false,
+   "items": [
+    {
+     "cut": "weekly_mark",
+     "x": 0.5,
+     "y": 0.36,
+     "w": 0.4
+    },
+    {
+     "tag": "TRACK HEIGHT",
+     "color": "#FFD54F",
+     "x": 0.5,
+     "y": 0.55,
+     "w": 0.34
+    }
+   ]
+  },
+  {
+   "vo": "Measuring with shoes gives you false results.",
+   "clear": true,
+   "items": [
+    {
+     "cut": "wrong_height_setup",
+     "x": 0.5,
+     "y": 0.36,
+     "w": 0.4
+    },
+    {
+     "tag": "AVOID MISTAKES",
+     "color": "#EF5350",
+     "x": 0.5,
+     "y": 0.55,
+     "w": 0.36
+    }
+   ]
+  },
+  {
+   "vo": "Stand barefoot, heels flat against the wall.",
+   "clear": true,
+   "items": [
+    {
+     "cut": "barefoot_wall",
+     "x": 0.32,
+     "y": 0.38,
+     "w": 0.3
+    },
+    {
+     "tag": "HEELS TOUCHING",
+     "color": "#81C784",
+     "x": 0.32,
+     "y": 0.55,
+     "w": 0.3
+    }
+   ]
+  },
+  {
+   "vo": "Keep a book flat on your head.",
+   "clear": false,
+   "items": [
+    {
+     "cut": "flat_book_head",
+     "x": 0.68,
+     "y": 0.38,
+     "w": 0.3
+    },
+    {
+     "tag": "LEVEL BOOK",
+     "color": "#64B5F6",
+     "x": 0.68,
+     "y": 0.55,
+     "w": 0.28
+    }
+   ]
+  },
+  {
+   "vo": "Mark it once a month every morning.",
+   "clear": true,
+   "items": [
+    {
+     "cut": "weekly_mark",
+     "x": 0.5,
+     "y": 0.36,
+     "w": 0.4
+    },
+    {
+     "tag": "ONCE A MONTH",
+     "color": "#FFB74D",
+     "x": 0.5,
+     "y": 0.55,
+     "w": 0.35
+    }
+   ]
+  },
+  {
+   "vo": "Comment your age and height below.",
+   "clear": true,
+   "items": []
+  }
+ ],
+ "tts_voice": "Puck",
+ "ad": false
+}

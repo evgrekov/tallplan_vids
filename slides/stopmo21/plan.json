@@ -1,0 +1,117 @@
+{
+ "title": "Why You Should Hang for 30 Seconds",
+ "surface": "clean white matte table surface",
+ "cut_style": "flat cut-paper craft, simple bold shapes",
+ "openai_voice": "ash",
+ "voice": "Friendly, curious, and brisk young male voice at around 170 WPM",
+ "cuts": {
+  "stick_figure": "flat cut-paper minimalist black outline stick figure standing upright on white paper with clean die-cut edge",
+  "ruler": "flat cut-paper measuring ruler tape with simple black vertical tick marks and no numbers",
+  "arrow_down": "flat cut-paper bold red arrow pointing straight downward",
+  "spine": "flat cut-paper illustration of a human spine column with soft blue vertebrae discs",
+  "dead_hang": "flat cut-paper silhouette of a person hanging by hands from an overhead pull-up bar",
+  "lying_flat": "flat cut-paper silhouette of a person lying completely flat on their back on a thin mat",
+  "sleep_icon": "flat cut-paper sleeping crescent moon with a calm resting face"
+ },
+ "scenes": [
+  {
+   "vo": "Hang from a bar for thirty seconds. Here's why.",
+   "clear": false,
+   "items": [
+    {
+     "cut": "dead_hang",
+     "x": 0.35,
+     "y": 0.34,
+     "w": 0.28
+    },
+    {
+     "tag": "DAILY HABIT",
+     "color": "#4A90E2",
+     "x": 0.65,
+     "y": 0.3,
+     "w": 0.22
+    }
+   ]
+  },
+  {
+   "vo": "Gravity compresses your spine discs all day long.",
+   "clear": false,
+   "items": [
+    {
+     "cut": "spine",
+     "x": 0.35,
+     "y": 0.54,
+     "w": 0.2
+    },
+    {
+     "cut": "arrow_down",
+     "x": 0.65,
+     "y": 0.52,
+     "w": 0.16
+    }
+   ]
+  },
+  {
+   "vo": "Hanging lets gravity decompress and stretch your back.",
+   "clear": true,
+   "items": [
+    {
+     "cut": "dead_hang",
+     "x": 0.38,
+     "y": 0.42,
+     "w": 0.3
+    },
+    {
+     "tag": "DECOMPRESS",
+     "color": "#4CAF50",
+     "x": 0.68,
+     "y": 0.38,
+     "w": 0.22
+    }
+   ]
+  },
+  {
+   "vo": "You immediately stand taller with your best posture.",
+   "clear": true,
+   "items": [
+    {
+     "cut": "stick_figure",
+     "x": 0.38,
+     "y": 0.42,
+     "w": 0.24
+    },
+    {
+     "cut": "ruler",
+     "x": 0.64,
+     "y": 0.42,
+     "w": 0.18
+    }
+   ]
+  },
+  {
+   "vo": "Try thirty seconds every night before sleep.",
+   "clear": true,
+   "items": [
+    {
+     "cut": "dead_hang",
+     "x": 0.36,
+     "y": 0.42,
+     "w": 0.28
+    },
+    {
+     "cut": "sleep_icon",
+     "x": 0.65,
+     "y": 0.42,
+     "w": 0.22
+    }
+   ]
+  },
+  {
+   "vo": "Predict your height in TallPlan.",
+   "clear": true,
+   "items": []
+  }
+ ],
+ "tts_voice": "Puck",
+ "ad": true
+}

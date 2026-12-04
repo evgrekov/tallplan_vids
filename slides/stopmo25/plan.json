@@ -1,0 +1,111 @@
+{
+ "title": "Do Sports Help You Grow Taller?",
+ "surface": "Light wooden desk with scattered lined notebook paper under bright morning sunlight",
+ "cut_style": "Hand-drawn colored marker doodles on square pastel sticky notes with roughly cut edges",
+ "openai_voice": "verse",
+ "voice": "Friendly, encouraging, clear young male voice speaking at a brisk pace of 170 WPM.",
+ "cuts": {
+  "hourglass": "A playful marker sketch of an hourglass with sand running out on a pastel yellow sticky note cutout",
+  "sleepy_figure": "A hand-drawn marker doodle of a tired slouched stick figure with zzz bubbles on a pale pink sticky note cutout",
+  "checklist": "A marker drawing of a paper checklist showing three big green checkmarks on a mint green sticky note cutout",
+  "bed_moon": "A doodle cutout of a cozy bed beside a smiling crescent moon and tiny stars on a soft lavender sticky note",
+  "jumping_figure": "A stick figure doodle mid-air jumping with energy motion lines on an orange sticky note cutout",
+  "egg_bowl": "A hand-drawn doodle of boiled eggs, a milk carton, and fresh fruit on a pale yellow sticky note cutout"
+ },
+ "scenes": [
+  {
+   "vo": "Do sports help you grow taller?",
+   "clear": false,
+   "items": [
+    {
+     "cut": "jumping_figure",
+     "x": 0.38,
+     "y": 0.34,
+     "w": 0.3
+    },
+    {
+     "tag": "STAY ACTIVE",
+     "color": "#FFE082",
+     "x": 0.66,
+     "y": 0.34,
+     "w": 0.24
+    }
+   ]
+  },
+  {
+   "vo": "Jumping stimulates your bones while you're still growing.",
+   "clear": false,
+   "items": [
+    {
+     "cut": "hourglass",
+     "x": 0.38,
+     "y": 0.52,
+     "w": 0.22
+    },
+    {
+     "tag": "GROWTH YEARS",
+     "color": "#FFF9C4",
+     "x": 0.66,
+     "y": 0.52,
+     "w": 0.26
+    }
+   ]
+  },
+  {
+   "vo": "Add deep sleep and real food every day.",
+   "clear": true,
+   "items": [
+    {
+     "cut": "bed_moon",
+     "x": 0.35,
+     "y": 0.36,
+     "w": 0.28
+    },
+    {
+     "cut": "egg_bowl",
+     "x": 0.65,
+     "y": 0.36,
+     "w": 0.28
+    }
+   ]
+  },
+  {
+   "vo": "They give your body fuel to build height.",
+   "clear": false,
+   "items": [
+    {
+     "cut": "checklist",
+     "x": 0.5,
+     "y": 0.54,
+     "w": 0.26
+    }
+   ]
+  },
+  {
+   "vo": "Stay active to reach your full natural potential.",
+   "clear": true,
+   "items": [
+    {
+     "cut": "jumping_figure",
+     "x": 0.38,
+     "y": 0.42,
+     "w": 0.32
+    },
+    {
+     "tag": "PEAK HEIGHT",
+     "color": "#C8E6C9",
+     "x": 0.68,
+     "y": 0.42,
+     "w": 0.24
+    }
+   ]
+  },
+  {
+   "vo": "Comment your age and height below.",
+   "clear": true,
+   "items": []
+  }
+ ],
+ "tts_voice": "Puck",
+ "ad": false
+}

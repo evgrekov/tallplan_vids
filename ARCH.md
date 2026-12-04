@@ -42,6 +42,7 @@
 | `slides/make.py` | Слайдшоу упражнений без голоса, нарезка по биту | `uv run make.py <url> <folder> "<style>" ["<brief>"]` | ~$0.23 | `slides/README.md` |
 | `slides/myth.py` | Миф → факт, 2 слайда | | | `slides/README.md` |
 | `slides/stopmo.py` | stop-motion: бумажные вырезки, рука, голос | | ~$0.44 | `slides/README.md` |
+| `slides/stopmo_remix.py` | stop-motion ремикс: вырезки старого stopmo, сценарий и голос Gemini, без генерации картинок | `uv run stopmo_remix.py <src> <folder> "<brief>" [ad] [skip=…]` | ~$0.004 | `slides/README.md` |
 | `slides/char.py` | mascot cut-out анимация, сюжет по брифу | | ~$0.8 | `slides/README.md`, `slides/FORMATS.md` |
 | `slides/facts.py` | facts: векторный персонаж + линейка роста | | ~$0.7 | `slides/README.md` |
 | `slides/facts_remix.py` | facts-ремикс без генерации картинок: новая тема на картинках старой папки facts, голос Gemini TTS, пэкшот только с `ad` | `uv run facts_remix.py <src> <folder> "<topic>" "<facts>" <sound> [ad]` | ~$0.01, OpenAI $0 | `slides/README.md` |

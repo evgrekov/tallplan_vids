@@ -2,7 +2,8 @@
 # dependencies = ["pillow", "numpy"]
 # ///
 """Stop-motion explainer: top-down white table, an index finger slides paper cutouts and tags into place at 12 fps,
-OpenAI-planned script, TTS voiceover, word subtitles, reused lo-fi track, packshot.
+OpenAI-planned script, TTS voiceover (Gemini when the plan has "tts_voice"), word subtitles, reused lo-fi track,
+packshot ("ad": false in the plan = no packshot, it ends on the last line; remixes: stopmo_remix.py).
 Usage: uv run stopmo.py <folder> "<brief: topic, hook, style, voice>" <music.mp3>  (idempotent: delete a file to redo it)
 """
 import json, math, pathlib, random, subprocess, sys
@@ -10,7 +11,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 HERE = pathlib.Path(__file__).parent
 sys.path.insert(0, str(HERE.parent / "3d"))
-import oai, voice
+import oai, voice, api, kit
 from anim import Subs
 
 W, H, FPS = 1080, 1920, 12
@@ -81,7 +82,8 @@ cuts = {k: keyed(gen(f"cut_{k}", f"Paper cutout: {p}. Style: {plan['cut_style']}
 vo_f = d / "vo.json"
 if not vo_f.exists():
     print("🎙️  voiceover...")
-    clips = [voice.fx(oai.speech(s["vo"], plan["voice"], plan["openai_voice"], SPEED), f"{voice.TRIM},areverse,{voice.TRIM},areverse") for s in plan["scenes"]]
+    tts = (lambda x: kit.gspeech(x, plan["voice"], plan["tts_voice"], SPEED)) if "tts_voice" in plan else (lambda x: oai.speech(x, plan["voice"], plan["openai_voice"], SPEED))
+    clips = [voice.fx(tts(s["vo"]), f"{voice.TRIM},areverse,{voice.TRIM},areverse") for s in plan["scenes"]]
     for i, c in enumerate(clips): (d / f"vo{i}.raw").write_bytes(c)
     vo_f.write_text(json.dumps([len(c) / 2 / voice.SR for c in clips]))
 vo_dur = json.loads(vo_f.read_text())
@@ -97,7 +99,7 @@ for s, dur in zip(plan["scenes"], vo_dur):
     n = len(s["items"])
     placed = []
     for i, it in enumerate(s["items"]):
-        if "tag" in it: img = tag(it["tag"], it.get("color", "#FFE14D"), it["w"] * W)
+        if "tag" in it: img = tag(it["tag"], it.get("color", "#FFE14D"), max(it["w"], 0.3) * W)  # narrower tags are unreadable on a phone
         else:  # cutouts come out small at the planner's width
             c = cuts[it["cut"]]; w = min(it["w"] * 1.5, 0.6, 0.32 * H * c.width / c.height / W) * W  # tall cutouts capped at 32% of the frame height
             img = c.resize((round(w), round(w * c.height / c.width)), Image.LANCZOS)
@@ -110,8 +112,9 @@ for s, dur in zip(plan["scenes"], vo_dur):
         e = {"img": img, "x": x, "y": y, "h": img.height, "a": -1 if not items else t + CARRY + i * min(0.7, dur / n), "r": 1e9}  # the first item is on the table from frame 0
         items.append(e); onboard.append(e); placed.append(e)
     t += dur + 0.15
+ad = plan.get("ad", True)
 ps = starts[-1]  # packshot under the last line (CTA)
-total = max(t, ps + PACKSHOT)
+total = max(t, ps + PACKSHOT) if ad else t + 0.3
 
 def ease(p): return 1 - (1 - min(max(p, 0), 1)) ** 3
 
@@ -163,6 +166,9 @@ for k in range(round(total * FPS)):
     ff.stdin.write(render(k / FPS).tobytes())
     if k % FPS == 0: print(f"\r   {k / FPS:.0f}/{total:.0f}s", end="", flush=True)
 ff.stdin.close(); ff.wait(); print()
+if not ad:
+    cut.replace(d / "final.mp4")
+    print(f"🏁 {d / 'final.mp4'}\n💰 Google ~${api.spent:.3f} · OpenAI ~${oai.spent:.3f}"); sys.exit()
 subprocess.run([HERE.parent / "3d/packshot.sh", cut, f"{ps:.2f}"], check=True)
 cta = d / "cta.png"
 im = Image.new("RGBA", (W, H))
@@ -173,4 +179,4 @@ im.save(cta)
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", d / "cut_final.mp4", "-i", cta, "-filter_complex",
                 f"[0][1]overlay=enable='gte(t,{ps + 0.25:.2f})'", "-c:v", "libx264", "-crf", "18", "-c:a", "copy", d / "final.mp4"], check=True)
 (d / "cut_final.mp4").unlink()
-print(f"🏁 {d / 'final.mp4'}\n💰 Google $0 · OpenAI (images/TTS) ~${oai.spent:.3f}")
+print(f"🏁 {d / 'final.mp4'}\n💰 Google ~${api.spent:.3f} · OpenAI (images/TTS) ~${oai.spent:.3f}")

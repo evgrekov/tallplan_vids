@@ -1,0 +1,99 @@
+{
+ "title": "Your Spine Needs Water Too",
+ "surface": "Kraft brown cardboard with coffee stains, top-down view",
+ "cut_style": "Vintage collage from old magazines and newspaper scraps, halftone, retro cut-paper edges",
+ "openai_voice": "cedar",
+ "voice": "Friendly, curious, brisk young male voice, clear diction, ~170 WPM",
+ "cuts": {
+  "vintage_clock": "Cut-paper vintage alarm clock illustration, retro halftone newsprint texture, scissors cut edges, no text or numbers",
+  "measuring_ruler": "Vintage paper cutout of an upright measuring height gauge, aged paper collage style, no letters or numbers",
+  "compressed_spine": "Cut-paper human spine silhouette, halftone magazine clipping style, textured edges",
+  "figure_hanging": "Paper cutout silhouette of a person hanging relaxed from an overhead bar, retro magazine collage aesthetic",
+  "water_glass": "Cut-paper illustration of a tall vintage water glass with condensation drops, halftone print style",
+  "sleeping_figure": "Paper cutout silhouette of a person sleeping flat on their back on a mattress, retro newsprint texture"
+ },
+ "scenes": [
+  {
+   "vo": "Your spine needs water too.",
+   "clear": false,
+   "items": [
+    {
+     "cut": "compressed_spine",
+     "x": 0.35,
+     "y": 0.42,
+     "w": 0.28
+    },
+    {
+     "cut": "water_glass",
+     "x": 0.65,
+     "y": 0.42,
+     "w": 0.22
+    }
+   ]
+  },
+  {
+   "vo": "Spinal discs are mostly water that cushions you.",
+   "clear": false,
+   "items": [
+    {
+     "tag": "80% WATER",
+     "color": "#E0F2FE",
+     "x": 0.5,
+     "y": 0.24,
+     "w": 0.32
+    }
+   ]
+  },
+  {
+   "vo": "Throughout the day, gravity slowly compresses them.",
+   "clear": false,
+   "items": [
+    {
+     "tag": "DAILY PRESSURE",
+     "color": "#FEE2E2",
+     "x": 0.5,
+     "y": 0.58,
+     "w": 0.38
+    }
+   ]
+  },
+  {
+   "vo": "Hydration keeps those spinal cushions healthy and thick.",
+   "clear": true,
+   "items": [
+    {
+     "cut": "measuring_ruler",
+     "x": 0.34,
+     "y": 0.42,
+     "w": 0.22
+    },
+    {
+     "cut": "water_glass",
+     "x": 0.64,
+     "y": 0.42,
+     "w": 0.24
+    }
+   ]
+  },
+  {
+   "vo": "Drink water consistently to protect your natural height.",
+   "clear": false,
+   "items": [
+    {
+     "tag": "STAY HYDRATED",
+     "color": "#DCFCE7",
+     "x": 0.5,
+     "y": 0.24,
+     "w": 0.38
+    }
+   ]
+  },
+  {
+   "vo": "Predict your height in TallPlan.",
+   "clear": true,
+   "items": []
+  }
+ ],
+ "tts_voice": "Puck",
+ "ad": true
+}

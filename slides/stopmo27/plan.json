@@ -1,0 +1,110 @@
+{
+ "title": "Sitting All Day Shrinks You",
+ "surface": "cream aged paper",
+ "cut_style": "vintage anatomy textbook engravings, sepia ink",
+ "openai_voice": "sage",
+ "voice": "friendly, clear young male voice, calm and engaging tone, ~170 WPM",
+ "cuts": {
+  "compressed_spine": "simple flat paper cutout of a human spine in vintage anatomy textbook engraving style, slightly compressed between gentle downward arrows, sepia ink, no text",
+  "desk_sitting": "simple flat paper cutout of a fully clothed man in a shirt and trousers sitting hunched at a desk, side view, old book engraving style, sepia ink, no text",
+  "shorter_measure": "simple flat paper cutout of a fully clothed man in a shirt and trousers standing beside a plain height ruler shape with no markings, old book engraving style, sepia ink, no text",
+  "hanging_body": "simple flat paper cutout of a smiling athlete doing a pull-up bar stretch exercise, gripping the gym bar with both hands, feet just off the floor, vintage anatomy textbook engraving style, sepia ink, no text",
+  "long_sitting_clock": "simple flat paper cutout of a chair beside a simple round clock face with no numbers or letters, vintage anatomy textbook engraving style, sepia ink, no text"
+ },
+ "scenes": [
+  {
+   "vo": "Sitting all day makes you shorter.",
+   "clear": false,
+   "items": [
+    {
+     "cut": "desk_sitting",
+     "x": 0.38,
+     "y": 0.42,
+     "w": 0.44
+    },
+    {
+     "tag": "DAILY HABIT",
+     "color": "#F3EAD8",
+     "x": 0.65,
+     "y": 0.26,
+     "w": 0.28
+    }
+   ]
+  },
+  {
+   "vo": "Hours of sitting squeeze spinal discs flat.",
+   "clear": false,
+   "items": [
+    {
+     "cut": "long_sitting_clock",
+     "x": 0.72,
+     "y": 0.46,
+     "w": 0.26
+    },
+    {
+     "cut": "compressed_spine",
+     "x": 0.26,
+     "y": 0.45,
+     "w": 0.22
+    }
+   ]
+  },
+  {
+   "vo": "By evening, you lose real height.",
+   "clear": true,
+   "items": [
+    {
+     "cut": "shorter_measure",
+     "x": 0.42,
+     "y": 0.43,
+     "w": 0.34
+    },
+    {
+     "tag": "SPINE COMPRESSION",
+     "color": "#E8DEC8",
+     "x": 0.68,
+     "y": 0.35,
+     "w": 0.3
+    }
+   ]
+  },
+  {
+   "vo": "Stand up and stretch every forty minutes.",
+   "clear": true,
+   "items": [
+    {
+     "cut": "hanging_body",
+     "x": 0.48,
+     "y": 0.42,
+     "w": 0.36
+    },
+    {
+     "tag": "STAND & STRETCH",
+     "color": "#EFE6D4",
+     "x": 0.5,
+     "y": 0.24,
+     "w": 0.32
+    }
+   ]
+  },
+  {
+   "vo": "Decompress daily to stand at full height.",
+   "clear": false,
+   "items": [
+    {
+     "cut": "shorter_measure",
+     "x": 0.74,
+     "y": 0.44,
+     "w": 0.26
+    }
+   ]
+  },
+  {
+   "vo": "Predict your height in TallPlan.",
+   "clear": true,
+   "items": []
+  }
+ ],
+ "tts_voice": "Puck",
+ "ad": true
+}
