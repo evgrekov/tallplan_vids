@@ -1,0 +1,41 @@
+{
+ "name": "Tacko Fall",
+ "photos": [
+  {
+   "f": "tacko-fall/1.jpg",
+   "crop": [
+    0.05,
+    0.0,
+    0.6,
+    0.42
+   ],
+   "ty": 0.75
+  },
+  {
+   "f": "tacko-fall/2.jpg",
+   "crop": [
+    0.25,
+    0.03,
+    0.75,
+    0.45
+   ],
+   "ty": 0.65
+  }
+ ],
+ "ages": [
+  12,
+  19
+ ],
+ "anchors": {
+  "15": {
+   "in": 87,
+   "src": "7'3 at 15 - https://en.wikipedia.org/wiki/Tacko_Fall"
+  },
+  "21": {
+   "in": 90,
+   "src": "7'6 adult - https://www.si.com/college-basketball/2019/03/22/tacko-fall-height-stats-full-name-nationality-ucf"
+  }
+ },
+ "sound": "7409468264394296096",
+ "app": true
+}

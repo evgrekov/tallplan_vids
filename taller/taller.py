@@ -5,6 +5,8 @@
 Real photos as they are (no 9:16 crop, TikTok adds the bars) + native TikTok text: TikTok Sans, white, thin black outline.
 Slide 1: the question mid-frame. Slide 2: another photo + rows '12 years: 7’0 (213cm)'.
 "app": true (G31, every 4th post): slide 3 = the real TallPlan home screen (04_assets, ft) + the same native text.
+A photo is "slug/1.jpg" or {"f": "slug/1.jpg", "crop": [x0, y0, x1, y1], "ty": 0.75} (shares of the photo):
+the crop makes the face big enough to tell who it is, "ty" moves the text centre off the face (default 0.5).
 Heights: spec "anchors" {age: inches} are documented points (sources in the spec); ages between them are linear,
 ages outside them follow the CDC 50th-pct share of adult height (as slides/kit.py PCT).
 
@@ -36,8 +38,9 @@ def font(size):
     f.set_variation_by_axes([36, 100, 600, 0])  # opsz, wdth, wght, slnt
     return f
 
-def photo(path):
+def photo(path, crop=None):
     im = Image.open(DRIVE / path).convert("RGB")
+    if crop: im = im.crop([round(v * im.size[k % 2]) for k, v in enumerate(crop)])
     return im.resize((W, round(im.height * W / im.width)), Image.LANCZOS)
 
 def text(im, lines, cy, width):
@@ -51,11 +54,12 @@ def text(im, lines, cy, width):
 
 spec_f = pathlib.Path(sys.argv[1]).resolve()
 s, d = json.loads(spec_f.read_text()), spec_f.parent
-one = photo("02_sources/brands/" + s["photos"][0]); text(one, ["Are you taller than", s["name"] + "?"], one.height / 2, 0.62)
-two = photo("02_sources/brands/" + s["photos"][1])
+(one, ty1), (two, ty2) = [(photo("02_sources/brands/" + p["f"], p.get("crop")), p.get("ty", 0.5))
+                          for p in ({"f": x} if isinstance(x, str) else x for x in s["photos"])]
+text(one, ["Are you taller than", s["name"] + "?"], one.height * ty1, 0.62)
 anchors = {int(a): v["in"] for a, v in s["anchors"].items()}
 rows = [row(a, height(anchors, a)) for a in range(s["ages"][0], s["ages"][1] + 1)]
-text(two, rows, two.height / 2, 0.7)
+text(two, rows, two.height * ty2, 0.7)
 slides = [one, two]
 if s.get("app"):  # numbers on the screen (5'11 now, 6'3 adult) are not named in the text (G26)
     app = photo("04_assets/Screenshots/iOS/promo/ft/01-home.png")

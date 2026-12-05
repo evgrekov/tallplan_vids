@@ -1,0 +1,42 @@
+{
+ "name": "Dennis Rodman",
+ "photos": [
+  {
+   "f": "dennis-rodman/2.jpg",
+   "crop": [
+    0.05,
+    0.0,
+    0.95,
+    0.6
+   ],
+   "ty": 0.75
+  },
+  {
+   "f": "dennis-rodman/1.jpg",
+   "ty": 0.66
+  }
+ ],
+ "ages": [
+  12,
+  21
+ ],
+ "anchors": {
+  "14": {
+   "in": 66,
+   "src": "5'6 as a high-school freshman - https://www.encyclopedia.com/people/sports-and-games/sports-biographies/dennis-rodman"
+  },
+  "18": {
+   "in": 69,
+   "src": "5'9 (some say 5'11) at graduation, cut from the team - https://www.essentiallysports.com/nba-basketball-news-trouble-with-the-law-and-working-as-a-janitor-five-eleven-dennis-rodman-gave-up-on-basketball-in-high-school-the-beginning-of-the-end-for-me/"
+  },
+  "20": {
+   "in": 79,
+   "src": "grew to 6'7 after school, working as a janitor - https://www.nba.com/bulls/history/rodman-was-different-in-a-good-way"
+  },
+  "21": {
+   "in": 79,
+   "src": "6'7 adult - https://www.encyclopedia.com/sports/encyclopedias-almanacs-transcripts-and-maps/rodman-dennis"
+  }
+ },
+ "sound": "7503896787531385622"
+}

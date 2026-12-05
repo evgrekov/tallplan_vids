@@ -1,0 +1,42 @@
+{
+ "name": "Scottie Pippen",
+ "photos": [
+  {
+   "f": "scottie-pippen/1.jpg",
+   "ty": 0.87
+  },
+  {
+   "f": "scottie-pippen/3.jpg",
+   "crop": [
+    0.12,
+    0.03,
+    1.0,
+    1.0
+   ],
+   "ty": 0.66
+  }
+ ],
+ "ages": [
+  13,
+  22
+ ],
+ "anchors": {
+  "17": {
+   "in": 73,
+   "src": "6'1 as a high-school senior - https://www.encyclopedia.com/people/sports-and-games/sports-biographies/scottie-pippen"
+  },
+  "18": {
+   "in": 75,
+   "src": "6'3 by his first college fall (1983) - https://www.nba.com/bulls/history/donald-wayne-scottie-pippen-making-hamburg-proud.html"
+  },
+  "20": {
+   "in": 77,
+   "src": "6'5 in college - https://www.biography.com/personality/scottie-pippen"
+  },
+  "22": {
+   "in": 80,
+   "src": "6'8 at the 1987 draft - https://www.ebsco.com/research-starters/sports-and-leisure/scottie-pippen"
+  }
+ },
+ "sound": "7575278259798084360"
+}

@@ -1,0 +1,40 @@
+{
+ "name": "Russell Westbrook",
+ "photos": [
+  {
+   "f": "russell-westbrook/1.jpg",
+   "crop": [
+    0.5,
+    0.1,
+    1.0,
+    0.62
+   ],
+   "ty": 0.8
+  },
+  {
+   "f": "russell-westbrook/2.jpg",
+   "crop": [
+    0.25,
+    0.0,
+    0.8,
+    0.55
+   ],
+   "ty": 0.62
+  }
+ ],
+ "ages": [
+  12,
+  19
+ ],
+ "anchors": {
+  "14": {
+   "in": 68,
+   "src": "5'8 as a high-school freshman - https://www.biography.com/athlete/russell-westbrook"
+  },
+  "17": {
+   "in": 75,
+   "src": "6'3 as a senior at Leuzinger HS - https://www.maxpreps.com/news/8S1b2DGoFU22-3pF9bqO4A/who-was-better-as-a-prep-russell-westbrook-or-james-harden.htm"
+  }
+ },
+ "sound": "7271333443199929121"
+}

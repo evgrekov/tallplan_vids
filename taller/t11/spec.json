@@ -1,0 +1,44 @@
+{
+ "name": "Zach Edey",
+ "photos": [
+  {
+   "f": "zach-edey/1.jpg",
+   "crop": [
+    0.25,
+    0.0,
+    1.0,
+    0.8
+   ],
+   "ty": 0.2
+  },
+  {
+   "f": "zach-edey/2.jpg",
+   "crop": [
+    0.25,
+    0.25,
+    0.95,
+    1.0
+   ],
+   "ty": 0.65
+  }
+ ],
+ "ages": [
+  12,
+  21
+ ],
+ "anchors": {
+  "11": {
+   "in": 72,
+   "src": "6'0 at 11 - https://www.cbssports.com/college-basketball/news/simple-but-not-easy-after-rejecting-basketball-for-years-zach-edeys-zen-like-approach-made-him-unstoppable"
+  },
+  "14": {
+   "in": 82,
+   "src": "6'10 at 14 - https://www.mlb.com/news/purdue-s-zach-edey-was-a-great-baseball-player"
+  },
+  "21": {
+   "in": 88,
+   "src": "7'4 adult - https://www.nba.com/draft/2024/prospects/zach-edey"
+  }
+ },
+ "sound": "7487074458399180816"
+}
