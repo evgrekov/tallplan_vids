@@ -1,0 +1,9 @@
+{
+ "name": "Robert Wadlow",
+ "photos": ["robert-wadlow/Robert_Wadlow_postcard.jpg",
+            "robert-wadlow/Robert_Wadlow_aged_9_with_neighbor_Ray_Carter_aged_10_circa_January_1928_at_Kopp_Studio_in_Alton.jpg"],
+ "source": "https://en.wikipedia.org/wiki/Robert_Wadlow#Height_chart (Drimmer 1991, Guinness)",
+ "rows": [[12, "7’0", 213], [13, "7’4", 224], [14, "7’5", 226], [15, "7’10", 239], [16, "8’1", 247],
+          [17, "8’3", 251], [18, "8’4", 254], [19, "8’6.5", 260], [20, "8’7", 262], [21, "8’8", 264]],
+ "sound": "7433501022636804896"
+}
