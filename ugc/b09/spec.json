@@ -1,0 +1,20 @@
+{
+ "rules": "C-FACE-1 C-UGC-1, G01 G02 G10 G11 G19 G20 G30 G31 (app) G33",
+ "face": "ugc-blond (22_ugcodds), frame = Nano Banana Pro one pass from the ref first frame + face2/01_base.png (nb_1); Omni gemini-omni-1.2-flash (1.1 out of daily quota); remake of u14 for this channel (user)",
+ "pose": "evening, great-wave tapestry, vintage knit sweater, deadpan stare, hand waves lazily by his head, ok sign",
+ "ref": "user's Downloads 'video (2).mp4' (8.8 s, deadpan 'did you guys know… anyway download the airbuds app if you liked this fun fact' + song), 1-to-1 copy with a height fun fact + TallPlan",
+ "fact": "adults are ~1 cm (up to ~1.5–2 cm) taller in the morning: spinal discs compress through the day and rehydrate overnight",
+ "sound_from": "the ref's own track, Drive 02_sources/music/desktop-ref-u14_deadpan-fun-fact-song.m4a",
+ "style": "outline",
+ "size": 52,
+ "cy": 0.63,
+ "shots": [
+  {
+   "react": "react.mp4",
+   "dur": 8.0,
+   "caption": "did you guys know you're about\n1 cm taller in the morning\nthan at night because the\ndiscs in your spine get\nsquished all day????\nanyway download the tallplan\napp if you liked this fun fact"
+  }
+ ],
+ "music": "desktop-ref-u14_deadpan-fun-fact-song.m4a",
+ "app": true
+}
