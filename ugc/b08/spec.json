@@ -6,9 +6,17 @@
  "sound_from": "the ref's own track, Drive 02_sources/music/desktop-ref-b08_dunk-before-after.m4a",
  "style": "box",
  "shots": [
-  {"react": "reactA.mp4", "dur": 4.3, "caption": "Before using TallPlan"},
-  {"react": "reactB.mp4", "dur": 5.0, "caption": "After:"}
+  {
+   "react": "reactA.mp4",
+   "dur": 4.3,
+   "caption": "Before using TallPlan"
+  },
+  {
+   "react": "reactB.mp4",
+   "dur": 5.0,
+   "caption": "After:"
+  }
  ],
  "music": "desktop-ref-b08_dunk-before-after.m4a",
- "app": {"at": 8.4}
+ "app": true
 }
