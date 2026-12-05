@@ -1,0 +1,24 @@
+{
+ "format": "25_stretch",
+ "slug": "10-minutes-before-bed-app",
+ "rules": "C-WIS-1 (1.3M 'now 180 → after, do this before bed' + 14-day grids), G01, G06, G08, G09, G19, G20, G24, G25 (ft), G30, G31 (8th post: app slide 07-sleep)",
+ "sound": "7540713108601047825",
+ "ref": 1,
+ "theme": {"bg": "#1A1A1A", "cell_bg": "#1A1A1A", "ink": "white", "sub": "#CCCCCC", "accent": "#E0312B", "radius": 24},
+ "style": "Realistic amateur smartphone photo in a lived-in teen bedroom at night, warm lamp light, a bed with grey sheets, a wooden door with a doorway pull-up bar, a rug on the floor. A lean 20-year-old man with short black hair wearing a black t-shirt and grey sweatpants.",
+ "slides": [
+  {"kind": "cover", "top": "5'9 >>>> 5'10", "title": ["10 MINUTES", "BEFORE BED"], "pill": "TRY IT FOR 14 DAYS", "foot": "stand straight, measure, then compare",
+   "prompt": "He stands straight with his back against the bedroom door, heels and head touching it, looking at the camera, full body, shot from the front."},
+  {"kind": "grid", "title": "WEEK 1", "tip": "TIP: same time every night", "cells": [
+   {"label": "Doorway hang · 3 × 20 sec", "prompt": "Same man, same outfit, same bedroom and light as the reference. He hangs from the doorway pull-up bar with straight arms, feet off the floor, full body."},
+   {"label": "Cobra · 3 × 20 sec", "prompt": "Same man, same outfit, same bedroom and light as the reference. He lies face down on the rug pushing his chest up with straight arms in cobra pose, side view, full body."},
+   {"label": "Child's pose · 40 sec", "prompt": "Same man, same outfit, same bedroom and light as the reference. He kneels on the rug in child's pose with arms stretched forward, side view, full body."},
+   {"label": "Legs up the bed · 1 min", "prompt": "Same man, same outfit, same bedroom and light as the reference. He lies on his back on the floor with straight legs resting up on the edge of the bed, side view, full body."}]},
+  {"kind": "grid", "title": "WEEK 2", "tip": "TIP: hold every stretch, never bounce", "cells": [
+   {"label": "Superman · 3 × 20 sec", "prompt": "Same man, same outfit, same bedroom and light as the reference. He lies face down on the rug lifting straight arms and legs off the floor, side view, full body."},
+   {"label": "Glute bridge · 3 × 12", "prompt": "Same man, same outfit, same bedroom and light as the reference. He lies on his back on the rug with knees bent and hips lifted high, side view, full body."},
+   {"label": "Cat-cow · 10 slow", "prompt": "Same man, same outfit, same bedroom and light as the reference. He is on hands and knees on the rug arching his back up like a cat, side view, full body."},
+   {"label": "Wall angels · 10", "prompt": "Same man, same outfit, same bedroom and light as the reference. He stands with his back flat against the door, arms bent like a goalpost sliding up the door, front view, full body."}]},
+  {"kind": "app", "title": ["TALLPLAN TELLS ME", "WHEN TO GO TO BED"], "file": "ft/07-sleep.png"}
+ ]
+}

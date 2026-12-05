@@ -1,0 +1,24 @@
+{
+ "format": "25_stretch",
+ "slug": "after-school-spine-reset",
+ "rules": "C-WIS-1 (one move per slide), G01, G08, G09, G19, G20, G30; no app (G31)",
+ "sound": "7667522371921660704",
+ "theme": {"bg": "#000000", "ink": "white", "sub": "#BBBBBB", "accent": "#0FA3B8"},
+ "style": "Glowing neon line-art illustration: the outline of an athletic adult man drawn with bright cyan neon light lines, the stretched part of the body glowing hot pink, on a pure black background, single figure, full body visible, centered, generous black margin.",
+ "slides": [
+  {"kind": "cover", "top": "SITTING 7 HOURS?", "title": ["AFTER-SCHOOL", "SPINE RESET"], "pill": "6 MOVES · 6 MINUTES", "foot": "do it when you get home",
+   "prompt": "The man stands tall with both arms stretched straight overhead, spine glowing pink from hips to neck, front view."},
+  {"kind": "move", "n": 1, "title": "SEATED TWIST", "why": ["Unlocks a spine that sat", "still all day."], "dose": "30 SEC EACH SIDE",
+   "prompt": "The man sits cross-legged on the floor twisting his upper body to one side, one hand on the opposite knee, mid back glowing, front three-quarter view."},
+  {"kind": "move", "n": 2, "title": "PIGEON POSE", "why": ["Opens hips that get tight", "from sitting."], "dose": "30 SEC EACH SIDE",
+   "prompt": "The man in pigeon yoga pose: one leg bent in front on the floor, the other leg straight behind, torso upright, hips glowing, side view."},
+  {"kind": "move", "n": 3, "title": "THREAD THE NEEDLE", "why": ["Releases the upper back", "and shoulders."], "dose": "5 EACH SIDE",
+   "prompt": "The man on hands and knees slides one arm under his body along the floor, shoulder and cheek resting down, upper back glowing, side view."},
+  {"kind": "move", "n": 4, "title": "PUPPY POSE", "why": ["Stretches the chest and spine", "in one move."], "dose": "HOLD 40 SEC",
+   "prompt": "The man kneels with hips above the knees and walks both arms far forward, chest sinking toward the floor (puppy pose), chest and spine glowing, side view."},
+  {"kind": "move", "n": 5, "title": "SPHINX POSE", "why": ["A gentle backbend for a", "rounded lower back."], "dose": "HOLD 1 MIN",
+   "prompt": "The man lies face down propped up on his forearms, chest lifted, hips on the floor (sphinx pose), lower back glowing, side view."},
+  {"kind": "move", "n": 6, "title": "KNEES TO CHEST", "why": ["Lets your lower back", "relax flat on the floor."], "dose": "HOLD 30 SEC",
+   "prompt": "The man lies on his back hugging both knees to his chest, lower back glowing, side view."}
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "format": "25_stretch",
+ "slug": "taller-in-the-morning-keep-it",
+ "rules": "C-WIS-1 (1.7M checklist grids), G05 (simple and weird), G01, G08, G09, G19, G20, G30; no app (G31)",
+ "sound": "7711004320649857810",
+ "theme": {"bg": "#FAFAF5", "cell_bg": "#FAFAF5", "ink": "#1A1A1A", "accent": "#2B59C3"},
+ "style": "Hand-drawn doodle in black ballpoint pen on plain white paper: a simple clumsy stick figure man with a round head, a few blue pen arrows and scribbles, like a drawing in a school notebook margin, single scene, centered, lots of white space.",
+ "slides": [
+  {"kind": "cover", "title": ["YOU'RE 1 CM TALLER", "IN THE MORNING"], "pill": "HERE'S HOW TO KEEP IT", "foot": "save this · it's free height",
+   "prompt": "Two stick figures side by side: on the left a tall straight one next to a small rising sun, on the right a shorter slouched one next to a small crescent moon, a blue dashed line at the top of the left head and a blue arrow showing the difference."},
+  {"kind": "grid", "title": "WHEN YOU WAKE UP", "tip": "TIP: your discs refill with water while you sleep", "cells": [
+   {"label": "Glass of water", "prompt": "The stick figure drinks a big glass of water, a few blue drops around it."},
+   {"label": "Hang 20 sec", "prompt": "The stick figure hangs from a bar with straight arms, blue arrows pointing down along the body."},
+   {"label": "Reach up 10 sec", "prompt": "The stick figure stands on tiptoes reaching both arms straight up, blue arrows pointing up."},
+   {"label": "Cat-cow · 10", "prompt": "The stick figure on hands and knees arching its back up, a curved blue arrow above the back."}]},
+  {"kind": "grid", "title": "DURING THE DAY", "tip": "TIP: gravity squeezes your spine all day", "cells": [
+   {"label": "Backpack on both shoulders", "prompt": "The stick figure walks upright wearing a backpack on both shoulders, a blue check mark next to it."},
+   {"label": "Phone at eye level", "prompt": "The stick figure stands straight holding a phone up at eye level instead of looking down, a blue arrow from the eyes to the phone."},
+   {"label": "Sit back in the chair", "prompt": "The stick figure sits upright with its back against a chair backrest, a blue line along the straight back."},
+   {"label": "Stand up every hour", "prompt": "The stick figure stands up from a chair next to a small clock, a blue curved arrow showing it standing up."}]},
+  {"kind": "grid", "title": "AT NIGHT", "tip": "TIP: teens need 8–10 hours of sleep", "cells": [
+   {"label": "Sleep on your back", "prompt": "The stick figure sleeps flat on its back in a simple bed, small blue Z letters shapes drawn as zigzags above it."},
+   {"label": "Thin pillow", "prompt": "The stick figure lies with its head on a very thin flat pillow, neck straight, a blue check mark."},
+   {"label": "Phone out of bed", "prompt": "The stick figure lies in bed while a phone sits on a table far away, a blue crossed circle over the phone."},
+   {"label": "Lights off by 10", "prompt": "A simple drawing of a dark window with a moon and a light switch flipped off, the stick figure asleep in bed below."}]}
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "format": "25_stretch",
+ "slug": "gaming-is-shrinking-you",
+ "rules": "C-WIS-1 (5.5M blue figures on cream), G01, G08, G09, G19, G20, G30; no app (G31)",
+ "sound": "7703953409162185505",
+ "theme": {"bg": "#F3EEE4", "cell_bg": "#F3EEE4", "ink": "#1B2A4A", "accent": "#F07A12"},
+ "style": "Clean 3D render of a smooth light-blue faceless mannequin with adult male proportions, glossy, on a plain warm cream background (hex F3EEE4), bold orange curved arrows showing the movement, single figure, full body visible, centered, soft shadow.",
+ "slides": [
+  {"kind": "cover", "top": "5'8 >>>> 5'9", "title": ["GAMING IS", "SHRINKING YOU"], "pill": "FIX IT IN 3 STEPS", "foot": "save this before your next session",
+   "prompt": "The mannequin sits hunched in a gaming chair in front of a desk with a monitor and a game controller, back rounded, head pushed forward toward the screen, orange arrow showing the curved spine, side view."},
+  {"kind": "grid", "title": "SET UP YOUR DESK", "tip": "TIP: your back should touch the chair", "cells": [
+   {"label": "Screen at eye level", "prompt": "The mannequin sits upright at a desk, a monitor raised so the top of the screen is at eye level, straight orange arrow from the eyes to the screen, side view."},
+   {"label": "Feet flat on the floor", "prompt": "The mannequin sits upright on a chair with both feet flat on the floor and knees at 90 degrees, orange arrows pointing down at the feet, side view."},
+   {"label": "Back against the chair", "prompt": "The mannequin sits with the whole back resting against a tall chair backrest, straight spine, orange arrow along the backrest, side view."},
+   {"label": "Elbows at 90°", "prompt": "The mannequin sits at a desk typing on a keyboard with elbows bent at 90 degrees close to the body, relaxed shoulders, side view."}]},
+  {"kind": "grid", "title": "EVERY HOUR", "tip": "TIP: set a timer, 2 minutes is enough", "cells": [
+   {"label": "Chin tucks · 10", "prompt": "Close side view of the mannequin's head and shoulders pulling the chin straight back so the ear sits above the shoulder, small orange arrow pointing backwards."},
+   {"label": "Shoulder rolls · 10", "prompt": "The mannequin stands rolling both shoulders up and back, circular orange arrows around the shoulders, front three-quarter view."},
+   {"label": "Standing backbend · 5", "prompt": "The mannequin stands with hands on the lower back and gently leans backwards, curved orange arrow along the back, side view."},
+   {"label": "Doorway stretch · 30 sec", "prompt": "The mannequin stands in a doorway with forearms on the frame and leans the chest forward through it, orange arrow at the chest, side view."}]},
+  {"kind": "grid", "title": "AFTER GAMING", "tip": "TIP: 5 minutes before bed undoes the day", "cells": [
+   {"label": "Cobra · 20 sec", "prompt": "The mannequin lies face down and pushes the chest up with straight arms in cobra pose, curved orange arrow along the back, side view."},
+   {"label": "Child's pose · 40 sec", "prompt": "The mannequin kneels in child's pose, arms stretched forward on the floor, orange arrow toward the hands, side view."},
+   {"label": "Hip flexor · 30 sec each", "prompt": "The mannequin in a half-kneeling lunge with the back knee down, torso upright, pushing the hips forward, orange arrow at the hips, side view."},
+   {"label": "Dead hang · 20 sec", "prompt": "The mannequin hangs from a pull-up bar with straight arms, orange arrows pointing down along the body, front view."}]}
+ ]
+}

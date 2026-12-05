@@ -1,0 +1,22 @@
+{
+ "format": "25_stretch",
+ "slug": "grandpas-posture-drills",
+ "rules": "C-WIS-1 (one move per slide; vintage 237K 'plates closed at 19'), G05, G01, G08, G09, G19, G20, G30; no app (G31)",
+ "sound": "7654085411592997663",
+ "theme": {"bg": "#F1E6CF", "band": "#1F2E4D", "ink": "#1F2E4D", "sub": "#3B3B3B", "accent": "#C0392B"},
+ "style": "Vintage 1950s fitness poster illustration, retro print with halftone dots and slightly faded ink in navy blue and brick red on aged cream paper (hex F1E6CF): an athletic young man about 20 with neatly combed hair, white tank top, navy high-waisted gym shorts and white sneakers. Single figure, full body visible, centered.",
+ "slides": [
+  {"kind": "cover", "title": ["GRANDPA'S", "POSTURE DRILLS"], "pill": "5 MOVES · NO GYM", "foot": "they stood tall for a reason",
+   "prompt": "He stands at attention perfectly upright with shoulders back, chin level and a book balanced on his head, proud smile, front view."},
+  {"kind": "move", "n": 1, "title": "WALL STAND", "why": ["Heels, butt, shoulders and head", "on the wall. Remember the feeling."], "dose": "HOLD 1 MIN",
+   "prompt": "He stands with heels, buttocks, shoulders and the back of his head all touching a plain wall, arms at his sides, side view."},
+  {"kind": "move", "n": 2, "title": "BROOMSTICK PASS", "why": ["Opens tight shoulders", "that pull you forward."], "dose": "10 SLOW REPS",
+   "prompt": "He holds a long broomstick with both hands wide apart and lifts it in an arc from in front of his hips over his head to behind his back, motion lines showing the arc, side view."},
+  {"kind": "move", "n": 3, "title": "BOOK ON HEAD WALK", "why": ["Trains your head to stay", "stacked over your spine."], "dose": "2 MIN",
+   "prompt": "He walks forward upright with a book balanced on his head, arms relaxed, mid-stride, side view."},
+  {"kind": "move", "n": 4, "title": "Y RAISES", "why": ["Builds the upper back that", "keeps you upright."], "dose": "3 × 10 REPS",
+   "prompt": "He lies face down on the floor and lifts both straight arms forward and up in a Y shape, thumbs up, chest slightly lifted, side view."},
+  {"kind": "move", "n": 5, "title": "SLOW TOE TOUCH", "why": ["Loosens the hamstrings that", "tilt your hips."], "dose": "10 SLOW REPS",
+   "prompt": "He stands with straight legs and folds forward reaching his fingertips to his toes, side view."}
+ ]
+}
