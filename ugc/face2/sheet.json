@@ -1,0 +1,10 @@
+{
+ "lock": "Image 1 shows our character. Make ONE new photo of EXACTLY this same young man in a single pass. Keep EXACTLY his face shape, round full cheeks, soft jaw, nose, lips, hazel eyes, pale eyebrows and lashes, light freckles, very fair skin, platinum-blond tight curly hair, age 19-20 and slightly chubby build. Do not slim, age or beautify him.",
+ "style": "A real unedited iPhone front-camera photo: phone sensor noise, slight softness, imperfect amateur framing, natural real skin with pores and slight redness, no smoothing, no glossy highlights. No text, no logos, not a studio photo, not AI-perfect.",
+ "shots": {
+  "02_bedroom_selfie": "Handheld selfie at arm's length in his small bedroom in the evening, warm desk-lamp light, unmade bed and a poster-free wall behind him slightly out of focus. Same grey hoodie. Straight-on front view, neutral face, mouth closed, looking into the phone.",
+  "03_car_threequarter": "Selfie in the driver's seat of a parked car in the daytime, phone held a bit to the left so his head is turned three-quarters, seatbelt across a navy t-shirt, soft daylight from the side window. Calm face, mouth closed.",
+  "04_kitchen_profile": "The phone is propped on a kitchen counter; he stands at the counter in a white t-shirt seen in clean side profile, looking at something off to the right, warm overhead kitchen light, fridge and cabinets behind. Mouth closed.",
+  "05_street_smile": "Low-angle selfie on a suburban American street on a sunny afternoon, houses and trees behind, black zip hoodie. A small natural closed-mouth half-smile, eyes squinting a little in the sun."
+ }
+}
