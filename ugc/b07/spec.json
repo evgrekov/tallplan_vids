@@ -4,8 +4,13 @@
  "pose": "night, lying back against a beige brick wall, grey hoodie, dim warm lamp: hand at chin → head turn to profile eyes closed → back → hand covers mouth",
  "ref": "user's Desktop 'video (1).mp4' (8.6 s, 'The feeling of finding a new song because of equals>>>'), 1-to-1 copy",
  "sound_from": "the ref's own track, Drive 02_sources/music/desktop-ref-b07_equals-song.m4a",
- "caption": "The feeling of growing\n2 inches over the\nsummer>>>",
- "react": "react.mp4",
  "music": "desktop-ref-b07_equals-song.m4a",
- "dur": 8.0
+ "shots": [
+  {
+   "react": "react.mp4",
+   "dur": 8.0,
+   "caption": "The feeling of growing\n2 inches over the\nsummer>>>"
+  }
+ ],
+ "style": "outline"
 }
