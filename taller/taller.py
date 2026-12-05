@@ -4,6 +4,7 @@
 """23_taller: 1-to-1 copy of @heightprediction2025 (731K-3.2M) 'Are you taller than <X>?' 2-slide photo carousel.
 Real photos as they are (no 9:16 crop, TikTok adds the bars) + native TikTok text: TikTok Sans, white, thin black outline.
 Slide 1: the question mid-frame. Slide 2: another photo + rows '12 years: 7’0 (213cm)'.
+"app": true (G31, every 4th post): slide 3 = the real TallPlan home screen (04_assets, ft) + the same native text.
 Heights: spec "anchors" {age: inches} are documented points (sources in the spec); ages between them are linear,
 ages outside them follow the CDC 50th-pct share of adult height (as slides/kit.py PCT).
 
@@ -35,8 +36,8 @@ def font(size):
     f.set_variation_by_axes([36, 100, 600, 0])  # opsz, wdth, wght, slnt
     return f
 
-def photo(name):
-    im = Image.open(DRIVE / "02_sources/brands" / name).convert("RGB")
+def photo(path):
+    im = Image.open(DRIVE / path).convert("RGB")
     return im.resize((W, round(im.height * W / im.width)), Image.LANCZOS)
 
 def text(im, lines, cy, width):
@@ -50,15 +51,20 @@ def text(im, lines, cy, width):
 
 spec_f = pathlib.Path(sys.argv[1]).resolve()
 s, d = json.loads(spec_f.read_text()), spec_f.parent
-one = photo(s["photos"][0]); text(one, ["Are you taller than", s["name"] + "?"], one.height / 2, 0.62)
-two = photo(s["photos"][1])
+one = photo("02_sources/brands/" + s["photos"][0]); text(one, ["Are you taller than", s["name"] + "?"], one.height / 2, 0.62)
+two = photo("02_sources/brands/" + s["photos"][1])
 anchors = {int(a): v["in"] for a, v in s["anchors"].items()}
 rows = [row(a, height(anchors, a)) for a in range(s["ages"][0], s["ages"][1] + 1)]
 text(two, rows, two.height / 2, 0.7)
+slides = [one, two]
+if s.get("app"):  # numbers on the screen (5'11 now, 6'3 adult) are not named in the text (G26)
+    app = photo("04_assets/Screenshots/iOS/promo/ft/01-home.png")
+    text(app, ["Are YOU taller than him?", "I checked mine in tallplan"], app.height * 0.76, 0.72)
+    slides.append(app)
 dst = DRIVE / "01_ready/23_taller" / f"{d.name}_{re.sub(r'[^a-z0-9]+', '-', s['name'].lower())}"
 dst.mkdir(parents=True, exist_ok=True)
-for i, im in enumerate((one, two), 1):
+for i, im in enumerate(slides, 1):
     im.save(d / f"{i:02d}.png"); shutil.copy(d / f"{i:02d}.png", dst)
 snd = next((DRIVE / "02_sources/music").glob(f"{s['sound']}_*"))
 shutil.copy(snd, dst / f"sound_{snd.name}")
-print(f"✅ {dst.relative_to(DRIVE)}: 01.png {one.size}, 02.png {two.size}, sound {snd.name}")
+print(f"✅ {dst.relative_to(DRIVE)}: {len(slides)} slides, sound {snd.name}")
