@@ -1,0 +1,7 @@
+Image 1 is a real phone selfie video frame. Image 2 shows our character. Make ONE new image in a single pass.
+
+Recreate EXACTLY Image 1: the same vertical framing, the same very low selfie angle from below the chin, the same distance and the same size of the head in the frame (the face fills the upper middle of the frame, the top of the hair at about one sixth of the frame height), the same dark night room, the same beige textured brick-like wall behind him, the same dim warm orange lamp light coming from the left and the deep shadows, the same heavy phone noise and softness. The ONLY change: the guy is replaced by the young man from Image 2.
+
+Keep EXACTLY his face from Image 2: round full cheeks, soft jaw, wide round nose tip, hazel eyes, pale eyebrows and lashes, light freckles, very fair skin, platinum-blond tight curly hair (messy, a bit flattened as if lying on a pillow), age 19-20, slightly chubby. Same pose as Image 1: he is half lying back against the wall, wearing a light heather-grey hoodie with the hood bunched up around his neck, his right hand raised to his chin with the fingers loosely touching his jaw and lips, the hand blurred and dark in the lower part of the frame. Sleepy relaxed half-closed eyes looking into the phone, mouth closed.
+
+The warm light hits his face so it looks reddish-orange and the rest of the frame is dark. Natural real skin with pores, no smoothing. NO text, NO captions, NO logos anywhere. It must look like the same unedited real low-light phone frame, not AI-perfect.
