@@ -1,0 +1,45 @@
+{
+ "rules": "C-FACE-1 C-UGC-1, G01 G02 G03 G05 G07 G10 G11 G12 G13 G19 G20 G21 G30 G31 G33",
+ "face": "ugc-curly (2_ugc channel face, Drive characters/ugc-curly/01_base_room.png = u01/avatar.png), frame = Nano Banana Pro one pass from the ref frame + base, remake of b06 for the 2_ugc channel (user)",
+ "pose": "chest-deep in an outdoor pool, walks in, arm sweeps sideways, handheld camera pans left, water spills over the tile edge (Omni react2)",
+ "hook_object": "none extra: the moving pool scene itself; text template changed instead (G30)",
+ "sound_from": "@generationalglowuptiktok 604K (tuesday), the same ref as the text template",
+ "pattern": "kit.PCT (CDC 50th pct boys, % of adult height by age) × 6'3 (75 in): 12 84% 5'3, 13 88% 5'6, 14 92% 5'9, 15 96% 6'0, 16 98% 6'1, 17 99% 6'2",
+ "no_app": "G31: channel already 2/5 with app (40% > 25%)",
+ "kind": "pattern",
+ "hook": "Typical growth\npattern to 6'3",
+ "rows": [
+  [
+   12,
+   "5'3"
+  ],
+  [
+   13,
+   "5'6"
+  ],
+  [
+   14,
+   "5'9"
+  ],
+  [
+   15,
+   "6'0"
+  ],
+  [
+   16,
+   "6'1"
+  ],
+  [
+   17,
+   "6'2"
+  ],
+  [
+   18,
+   "6'3"
+  ]
+ ],
+ "react": "react.mp4",
+ "music": "6705026487168272386_tuesday_burak-yeter-danelle-sandoval.m4a",
+ "dur": 5.0,
+ "cta_at": 3.2
+}

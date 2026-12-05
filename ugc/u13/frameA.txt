@@ -1,0 +1,7 @@
+Image 1 is a real phone video frame. Image 2 shows our character. Make ONE new image in a single pass.
+
+Recreate EXACTLY Image 1: the same vertical framing, camera height and angle, the same school gym with white painted brick walls, the blue stripe, the light wooden basketball floor with black lines, the same flat indoor daylight and colors. REMOVE all banners and posters from the wall completely: the wall is only plain painted white and grey brick with the blue stripe, no banners, no posters, no pictures, no people in the background. The ONLY change: the guy is replaced by the young man from Image 2.
+
+Keep EXACTLY his face from Image 2: youthful face with a soft jawline and no stubble, a straight narrow nose, grey-blue eyes, light freckles across the nose and cheeks, a slightly fuller lower lip, light-brown (dirty blond) medium-length loose curly hair, age 19, white, and his slim regular build, no six-pack, no big muscles. SCALE MUST MATCH IMAGE 1: he is just as far from the camera and just as small in the frame, his whole body visible on the left side of the frame, his head at about 40% of the frame height and his feet at about 58%. He is shirtless in loose grey basketball shorts, white socks and white sneakers, jogging to the right in the same running pose as the guy in Image 1.
+
+Natural real skin with pores, no smoothing. No text, no captions, no logos. It must look like the same unedited real phone frame, not AI-perfect.
