@@ -480,3 +480,43 @@ For TallPlan:
 - 🟢 Heights by age must be real: documented childhood heights where they exist (Wadlow, Yao, Wembanyama, Rioux), otherwise build the path from the adult height with CDC growth percentiles and say so in the caption.
 - 🟢 Comment-reply card (parents → prediction) = same idea as @heightpredictionguy, but as 2 slides; the 3rd slide can be the TallPlan screen with the same numbers (G24–G29).
 - 🟡 Sounds: take from the saved 87 (G: music from refs), a different one per post.
+
+## @wisdomibj (2026-12-05, user: "he has posts with 7M views, look closer")
+
+61.7K followers, 497 posts, created 2025-12-20. Bio sells a paid "14 days height routine, the dead hang method" (selar.com). Full list via yt-dlp (480 posts): all-time median 2.4K, but 8 posts over 1M, all 04-09..05-29.
+Lesson for us: the first pass looked only at the 120 latest posts (max 738K) and almost missed the real hits → memory `top-posts-not-recent`.
+
+| Month | Posts | Median | Max |
+|---|---|---|---|
+| Mar | 79 | 1.7K | 775K |
+| Apr | 80 | 5.3K | 🟢 7.1M |
+| May | 48 | 3.4K | 1.7M |
+| Jun–Sep | 102 | 2–9K | 237K |
+| Oct | 11 | 9.8K | 738K |
+| Nov | 35 | 837 | 65K |
+| Dec | 11 | 🔴 123 | 344 |
+
+| Post | Views | Saves | Status |
+|---|---|---|---|
+| "7 exercises to unlock your height, +8 cm even after 18" (black skeleton infographic, 7 slides) | 7.1M | 233K (3.3%) | 🟢 best |
+| "170CM >>>> 178CM, you're not short, you're compressed" (3 slides: cover + 2 exercise grids) | 5.5M | 160K (2.9%) | 🟢 |
+| "Increase your height" yellow cartoon man before 5.5 ft / after 6.7 ft, 4 steps | 2.2M | 45K (2.0%) | 🟢 |
+| "Grow taller while you sleep" manga sleeper cover + sleep posture / before bed / wake up / nutrition checklists | 1.7M | 66K (3.9%) | 🟢 best save rate |
+| Video 16 s: Indian coach + boy on a rooftop, "+5 cm", 4 exercises, phonk | 1.5M | 11K (0.7%) | 🟢 only video in the top |
+| Blurred teen "Now 180 cm → After 187 cm, do this before bed" + "first 14 days / last 2 weeks" exercise grids | 1.3M | 50K (3.8%) | 🟢 |
+| "How to actually grow taller" AI guy 5,7 vs 6,2 ft + same grids + 7 rules | 738K | 13K | 🟢 Oct comeback |
+| "His plates closed at 19, he still stood taller" vintage 1938 photos | 237K | 5K | 🟡 |
+| Dec AI-voiced explainer "you're 5'8 in the morning, 5'7 at night" + "click the link in my bio" | 121 | 2 | 🔴 flop |
+
+What works:
+- Silent photo carousel + trending sound (phonk / nightcore / "original sound" edits). The value is a saveable routine: one stretch per slide or a grid of 4–6 moves with sets ("3 x 45 s"). Saves 2–4% = TikTok pushes it as a reference post.
+- The cover only promises, in numbers: "+8 cm", "170 → 178 cm", "180 → 187 cm", "5'7 → 6'2". Absurd numbers and typos ("6.7FIT") don't hurt.
+- Reframe that removes blame: "you're not short, you're just compressed" (posture, discs). Works for adults with closed plates too → wider audience than teens.
+- Same exercise slides are recycled under new covers (1.3M, 1.4M, 738K share the "first 14 days" grids): the cover sells.
+- The same disc-compression idea as a 42 s AI-voiced video with a sales caption dies (Dec median 123): this audience came for silent saveable routines.
+
+For TallPlan:
+- 🟢 "Stretch routine" carousel in our slides pipeline: cover with a cm promise + reframe ("you're not short, you're compressed"), then 1 move per slide (skeleton / muscle-map infographic, one-line why, sets), last slide = TallPlan workout screen with the same moves (G24–G29). Honest wording: "stand up to 1–2 cm taller", not "+8 cm" (G honesty).
+- 🟢 "Grow taller while you sleep" checklist carousel (sleep posture, before bed, wake up, nutrition) - best save rate, fits our sleep content and the app's routine.
+- 🟢 Before/after cover with a real guy (our 2_ugc face, boys only G33) + "first 14 days" plan → app slide with the same plan.
+- 🔴 Don't turn these into narrated explainers or put "link in bio" sales lines in the caption.
