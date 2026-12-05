@@ -1,14 +1,45 @@
 {
- "rules": "C-FACE-1 C-UGC-1, G01 G02 G03 G05 G07 G10 G11 G14 G19 G20 G21 G30 G31 G32 G33",
+ "rules": "C-FACE-1 C-UGC-1, G01 G02 G03 G05 G07 G10 G11 G14 G19 G20 G21 G30 G31 G32 G33 G06 G24 G25 G26 G27 G28 G29",
  "face": "ugc-blond (Drive 02_sources/characters/ugc-blond), frame = frame_2 one pass from 01_base, cropped 9:16 from the left",
  "pose": "basement gym, dying flickering fluorescent tube (Y avg 64–95, 66 jumps), maroon sleeveless shirt; wipes forehead → squints at the light → small smirk",
  "hook_object": "yellow rubber chicken hanging from the pull-up bar (G32)",
  "sound_from": "saved ref sound titan ultra (slowed)",
- "odds": "5'9 at 15 ≈ 75th pct CDC boys → adult mean ~180.4 cm, conditional SD ~4.5 cm (r≈0.78); % = P(at least)",
- "hook": "If you're 5'9 at 15…",
- "rows": [["6'2", 5], ["6'1", 13], ["6'0", 29], ["5'11", 51], ["5'10", 72]],
+ "odds": "5'11 at 15 ≈ 90th pct CDC boys → adult mean ~184 cm, conditional SD ~4.5 cm (r≈0.78); % = P(at least); top row 6'3 (7%) = the 04_assets persona (now 5'11, adult 6'3, Top 7%) shown in v01-reveal (G26)",
+ "hook": "If you're 5'11 at 15…",
+ "rows": [
+  [
+   "6'3",
+   7
+  ],
+  [
+   "6'2",
+   19
+  ],
+  [
+   "6'1",
+   38
+  ],
+  [
+   "6'0",
+   60
+  ],
+  [
+   "5'11",
+   79
+  ]
+ ],
  "react": "react.mp4",
  "music": "7457203853475235857_titan-ultra-slowed_gxmz.mp3",
- "dur": 8.0,
- "cta_at": 5.0
+ "dur": 6.5,
+ "cta_at": 4.5,
+ "app": {
+  "bridge": "So I checked mine:",
+  "screens": [
+   {
+    "file": "ft/video/v01-reveal.mp4",
+    "ss": 1.0,
+    "dur": 3.8
+   }
+  ]
+ }
 }

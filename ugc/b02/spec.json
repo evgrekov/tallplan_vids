@@ -1,14 +1,44 @@
 {
- "rules": "C-FACE-1 C-UGC-1, G01 G02 G03 G05 G07 G10 G11 G14 G19 G20 G21 G30 G31 G32 G33",
+ "rules": "C-FACE-1 C-UGC-1, G01 G02 G03 G05 G07 G10 G11 G14 G19 G20 G21 G30 G31 G32 G33 G06 G24 G25 G26 G28 G29",
  "face": "ugc-blond (Drive 02_sources/characters/ugc-blond), frame = frame_1 one pass from 01_base, cropped 9:16",
  "pose": "dark bedroom at night, only red LED strip + monitor glow (uneven light), black zip hoodie, lean in → eyebrow → glance away → shrug",
  "hook_object": "life-size plastic anatomy skeleton in the red-lit corner (G32)",
  "sound_from": "@heightible 2M (sound 7667522371921660704)",
  "odds": "5'5 at 14 ≈ 57th pct CDC boys → adult mean ~177.3 cm, conditional SD ~5.1 cm (r≈0.7); % = P(at least)",
  "hook": "If you're 5'5 at 14…",
- "rows": [["6'1", 6], ["6'0", 14], ["5'11", 28], ["5'10", 46], ["5'9", 65]],
+ "rows": [
+  [
+   "6'1",
+   6
+  ],
+  [
+   "6'0",
+   14
+  ],
+  [
+   "5'11",
+   28
+  ],
+  [
+   "5'10",
+   46
+  ],
+  [
+   "5'9",
+   65
+  ]
+ ],
  "react": "react.mp4",
  "music": "7667522371921660704_oryginalny-d-wi-k_.m4a",
- "dur": 8.0,
- "cta_at": 5.0
+ "dur": 6.5,
+ "cta_at": 4.5,
+ "app": {
+  "bridge": "Teens need 8–10 h of sleep",
+  "screens": [
+   {
+    "file": "ft/07-sleep.png",
+    "dur": 3.0
+   }
+  ]
+ }
 }
