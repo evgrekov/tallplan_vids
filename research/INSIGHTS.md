@@ -420,3 +420,26 @@ For TallPlan:
 - 🟢 "Your height at N → your height at 19" percentile rows, one age per post (12–17 = 6 posts, then repeat). Boys only (G33). App slide in the middle of the swipe, not at the end.
 - 🟢 Plain "average height by age" table still the best single post (609K): simplest lookup, no jokes.
 - 🟡 Meme ratings = lottery; use for variety, not as the base.
+
+## @heightpredictionguy (2026-12-05, colleague: "real comments, we have plenty. A guy. And the interface")
+
+GoTall promo account. 1,919 followers, 679 videos, 4.3 posts a day. 108 of the 120 latest posts are over 5K, median 11K, max 30K. Rows: RefVids 94–96, Stats 99–101, Refs 25, ChannelStats 31.
+
+| Post | Views | Comments | Saves | |
+|---|---|---|---|---|
+| Comment "12 4'11 mom 4'10 dad 5'6" → 5'8.5 | 30K | 15 | 12 | 🟢 best |
+| Comment "17 4'10 dad 6'5 mom 5'10" → 5'3.6 (colleague's link) | 21K | 12 | 14 | 🟢 |
+| Comment "mom 5'4 dad 5'9 14 5'5" → 5'10.1, first week | 187 | 1 | 0 | 🔴 |
+
+How it is built (16 s, every post the same):
+- 0–4 s: ONE recorded intro clip reused in every video: a guy in a Canada cap, thumbs up, "I think this guy is cooked, let's predict his height", karaoke captions with green keywords. Only the TikTok "replying to" sticker changes: the commenter's age, height, dad and mom.
+- 4–16 s: handheld phone with GoTall onboarding filled with those numbers: birth date, height, parents → loading 39→88% → "Your results are in" → current vs predicted height + growth graph.
+- A fixed caption over the app the whole time: "Want a height prediction? Comment your parents' heights + your age/height and add to favourites". Every video asks for the next comment.
+- Real comments = endless content for free: the viewer sees a stranger's numbers and wants his own.
+
+Ceiling: comments/likes are low (0.06% comments) and the max is 30K. It is a steady 10–20K machine, not a viral format. Same template went 187 → 30K: the first week warmed the account up.
+
+For TallPlan:
+- 🟢 Our comments already contain ages + heights. Video: one recorded intro with our channel face (one face per channel) + reply sticker with a real comment + TallPlan screen recording with the numbers → prediction. Needs real app screen recordings (04_assets), not mockups (G24–G29).
+- 🟢 Colleague's slide variant, 3 slides: 1) picture of a boy + reply sticker with the comment, 2) table/prediction for those numbers, 3) TallPlan screen with the result. Cheap, fits the slides pipeline. Boys only (G33).
+- 🟡 Expect 5–20K per post, not hits; volume (several a day) is what makes it work.
