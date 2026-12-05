@@ -1,0 +1,30 @@
+{
+ "name": "Stephen Curry",
+ "photos": [
+  "stephen-curry/1.jpg",
+  "stephen-curry/2.jpg"
+ ],
+ "ages": [
+  12,
+  19
+ ],
+ "anchors": {
+  "14": {
+   "in": 66,
+   "src": "5'6 as a freshman, 130 lb - https://www.sikids.com/the-dugout/rising-above-excerpt-stephen-curry"
+  },
+  "16": {
+   "in": 69,
+   "src": "5'9 as a junior - https://www.theringer.com/nba/2019/2/12/18221183/steph-curry-warriors-2019-all-star-game-charlotte"
+  },
+  "17": {
+   "in": 72,
+   "src": "6'0 by high school graduation - https://www.sikids.com/the-dugout/rising-above-excerpt-stephen-curry"
+  },
+  "19": {
+   "in": 74,
+   "src": "6'2 NBA listing (Davidson roster 6'3) - https://davidsonwildcats.com/roster.aspx?rp_id=51"
+  }
+ },
+ "sound": "7278425697135495968"
+}

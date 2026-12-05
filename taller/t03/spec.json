@@ -1,0 +1,30 @@
+{
+ "name": "Anthony Davis",
+ "photos": [
+  "anthony-davis/1.jpg",
+  "anthony-davis/2.jpg"
+ ],
+ "ages": [
+  12,
+  19
+ ],
+ "anchors": {
+  "14": {
+   "in": 72,
+   "src": "6'0 at the end of freshman year - https://en.wikipedia.org/wiki/Anthony_Davis"
+  },
+  "15": {
+   "in": 74,
+   "src": "6'2 as a sophomore - https://www.nba.com/anthony-davis-10-things-to-know"
+  },
+  "17": {
+   "in": 79,
+   "src": "6'7 at 17 - https://clutchpoints.com/anthony-davis-the-glow-up-from-tiny-guard-to-nba-superstar"
+  },
+  "18": {
+   "in": 82,
+   "src": "6'10 as a senior - https://www.nba.com/anthony-davis-10-things-to-know"
+  }
+ },
+ "sound": "7444752839283296272"
+}

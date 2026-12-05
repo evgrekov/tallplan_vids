@@ -1,0 +1,26 @@
+{
+ "name": "Victor Wembanyama",
+ "photos": [
+  "victor-wembanyama/1.jpg",
+  "victor-wembanyama/2.jpg"
+ ],
+ "ages": [
+  12,
+  19
+ ],
+ "anchors": {
+  "14": {
+   "in": 81.9,
+   "src": "208 cm at 14, Nanterre 92 (Feb 2018) - https://www.interbasket.net/news/how-tall-is-victor-wembanyama-wembanyamas-height-timeline/39125/"
+  },
+  "15": {
+   "in": 85.8,
+   "src": "218 cm at 15, FIBA U16 profile - https://nbawags.com/how-tall-was-wemby-at-14/"
+  },
+  "19": {
+   "in": 87.5,
+   "src": "7'3.5 barefoot, Spurs measurement around the 2023 draft - https://www.interbasket.net/news/how-tall-is-victor-wembanyama-wembanyamas-height-timeline/39125/"
+  }
+ },
+ "sound": "7387247909655300906"
+}

@@ -1,0 +1,26 @@
+{
+ "name": "Yao Ming",
+ "photos": [
+  "yao-ming/1.jpg",
+  "yao-ming/2.jpg"
+ ],
+ "ages": [
+  12,
+  19
+ ],
+ "anchors": {
+  "10": {
+   "in": 65,
+   "src": "1.65 m at 10, doctors predicted 2.21 m - https://www.encyclopedia.com/general/culture-magazines/yao-ming"
+  },
+  "13": {
+   "in": 78.7,
+   "src": "2 m at 13 - https://content.time.com/time/subscriber/article/0,33009,1126765-7,00.html"
+  },
+  "20": {
+   "in": 90,
+   "src": "7'6 adult (NBA listing) - https://en.wikipedia.org/wiki/Yao_Ming"
+  }
+ },
+ "sound": "7482885336006052630"
+}

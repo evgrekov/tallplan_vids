@@ -1,0 +1,30 @@
+{
+ "name": "Kevin Durant",
+ "photos": [
+  "kevin-durant/1.jpg",
+  "kevin-durant/2.jpg"
+ ],
+ "ages": [
+  12,
+  19
+ ],
+ "anchors": {
+  "12": {
+   "in": 72,
+   "src": "6'0 in middle school - https://en.wikipedia.org/wiki/Kevin_Durant"
+  },
+  "14": {
+   "in": 74,
+   "src": "6'2 freshman - https://www.espn.com/nba/story/_/id/36305442"
+  },
+  "15": {
+   "in": 79,
+   "src": "5-inch growth spurt over the next year - https://www.espn.com/nba/story/_/id/36305442"
+  },
+  "18": {
+   "in": 81,
+   "src": "6'9 by graduation - https://www.sportskeeda.com/basketball/5-nba-all-stars-massive-growth-spurts-high-school"
+  }
+ },
+ "sound": "7491391135221073937"
+}
