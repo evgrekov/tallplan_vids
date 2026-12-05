@@ -1,0 +1,14 @@
+{
+ "rules": "C-FACE-1 C-UGC-1, G01 G02 G03 G05 G07 G10 G11 G14 G19 G20 G21 G31 G32 G33",
+ "face": "ugc-blond (Drive 02_sources/characters/ugc-blond), frame = frame_2 one pass from 01_base, cropped 9:16",
+ "pose": "apartment evening, backwards black cap, grey tee, finger to temple → chin rub → nod (subtle)",
+ "hook_object": "big inflatable yellow giraffe in the corner (G32)",
+ "sound_from": "@shon.taller 663K / 663K / 537K (original sound magneto)",
+ "odds": "5'7 at 15 ≈ CDC 50th pct boys → adult mean ~176.5 cm, conditional SD ~4.5 cm (r≈0.75–0.8); % = P(at least)",
+ "hook": "If you're 5'7 at 15…",
+ "rows": [["6'0", 8], ["5'11", 20], ["5'10", 39], ["5'9", 61], ["5'8", 80]],
+ "react": "react.mp4",
+ "music": "7549567389045148422_original-sound_magneto.m4a",
+ "dur": 8.0,
+ "cta_at": 5.0
+}
