@@ -1,0 +1,68 @@
+{
+ "source": "Remake of table/state_ca (21_handtable): same content, paper design, hand with scratcher, new voice. CDC stature-for-age, 50th percentile, boys. Rules: C-TODD-1..4, G01 G03 G04 G05 G07 G08 G11 G19 G31 G33",
+ "title": "AVERAGE HEIGHT",
+ "subtitle": "CALIFORNIA BOYS · BY AGE",
+ "flag": "ca",
+ "note": "US avg · CDC",
+ "header": [
+  "AGE",
+  "HEIGHT"
+ ],
+ "tts_voice": "Charon",
+ "speed": 1.3,
+ "voice": "Deep, low-pitched adult male TikTok fitness creator talking straight to camera: confident, upbeat, punchy, fast, stress the key words, short snappy pauses.",
+ "tagline": "Predict your height in TallPlan.",
+ "app": false,
+ "intro": "Boys in California: how tall should you be at your age?",
+ "outro": "And you? Comment your age and height, California.",
+ "rows": [
+  {
+   "age": 10,
+   "value": "4'6\" · 138 cm",
+   "say": "Ten. Four six. Most boys haven't hit their growth spurt yet."
+  },
+  {
+   "age": 11,
+   "value": "4'8\" · 144 cm",
+   "say": "Eleven. Four eight."
+  },
+  {
+   "age": 12,
+   "value": "4'11\" · 149 cm",
+   "say": "Twelve. Four eleven. For many, the spurt starts here."
+  },
+  {
+   "age": 13,
+   "value": "5'1\" · 156 cm",
+   "say": "Thirteen. Five one."
+  },
+  {
+   "age": 14,
+   "value": "5'4\" · 163 cm",
+   "say": "Fourteen. Five four. Often the fastest year of growth."
+  },
+  {
+   "age": 15,
+   "value": "5'7\" · 169 cm",
+   "say": "Fifteen. Five seven."
+  },
+  {
+   "age": 16,
+   "value": "5'8\" · 173 cm",
+   "say": "Sixteen. Five eight. Growth starts to slow down."
+  },
+  {
+   "age": 17,
+   "value": "5'9\" · 175 cm",
+   "say": "Seventeen. Five nine."
+  },
+  {
+   "age": 18,
+   "value": "5'9\" · 176 cm",
+   "say": "Eighteen. Five nine. Most boys are close to their final height."
+  }
+ ],
+ "design": "paper",
+ "pointer": "scratcher",
+ "subtitle_color": "#B3202A"
+}

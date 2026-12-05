@@ -21,6 +21,8 @@ APP_SCREEN = HERE.parent / "TallPlan 13:11/Screenshots/iOS/promo/ft/01-home.png"
 spec_f = pathlib.Path(sys.argv[1]).resolve()
 spec, d = json.loads(spec_f.read_text()), spec_f.parent
 app_on = spec.get("app", True)
+LOOK = {"classic": dict(bg="#FBFAF6", ink="#222", lw=4, wt=700, strip="#E9DCB8"),  # "design": worksheet look
+        "paper": dict(bg="#E6E4DF", ink="#4A4A4A", lw=2, wt=500, strip="#FFFFFF")}[spec.get("design", "classic")]  # grey page, thin grid, white strip (ref @globaltables)
 
 def font(size, wght=800):
     f = ImageFont.truetype(str(HERE.parent / "3d/fonts/Montserrat.ttf"), size); f.set_variation_by_axes([wght]); return f
@@ -38,7 +40,7 @@ opens = [c[1] for c in cues[1:1 + len(rows)]]
 
 # 2) worksheet with every answer + the paper strip that hides them
 rh = (BOTTOM - TOP) / (len(rows) + 1)
-im = Image.new("RGB", (W, H), "#FBFAF6")
+im = Image.new("RGB", (W, H), LOOK["bg"])
 dr = ImageDraw.Draw(im)
 dr.text((W / 2, 300), spec["title"], font=font(84, 900), fill="#111", anchor="mm")
 flag = spec.get("flag") and Image.open(HERE / f"flags/{spec['flag']}.png").convert("RGB")  # real flag (Wikimedia, public domain), left of the subtitle
@@ -52,10 +54,10 @@ if flag:
     im.paste(flag, (x0, 359)); dr.rectangle((x0, 359, x0 + flag.width - 1, 359 + 51), outline="#222", width=2)
 dr.text((sx, 385), spec["subtitle"], font=sf, fill=spec.get("subtitle_color", "#555"), anchor="mm")
 if "note" in spec: dr.text((X0, BOTTOM + 34), spec["note"], font=font(26, 600), fill="#888", anchor="lm")  # data source footnote, under the age column (the paper strip covers the right one)
-for i in range(len(rows) + 2): dr.line((X0, TOP + i * rh, X1, TOP + i * rh), fill="#222", width=4)
-for x in (X0, XM, X1): dr.line((x, TOP, x, BOTTOM), fill="#222", width=4)
+for i in range(len(rows) + 2): dr.line((X0, TOP + i * rh, X1, TOP + i * rh), fill=LOOK["ink"], width=LOOK["lw"])
+for x in (X0, XM, X1): dr.line((x, TOP, x, BOTTOM), fill=LOOK["ink"], width=LOOK["lw"])
 for i, (a, b) in enumerate([spec["header"]] + [(r["age"], r["value"]) for r in rows]):
-    y, f = TOP + (i + 0.5) * rh, font(46 if i == 0 else 54, 900 if i == 0 else 700)
+    y, f = TOP + (i + 0.5) * rh, font(46 if i == 0 else 54, 900 if i == 0 else LOOK["wt"])
     red = "#D62828" if i == len(rows) else "#111"
     dr.text(((X0 + XM) / 2, y), str(a), font=f, fill=red, anchor="mm")
     dr.text(((XM + X1) / 2, y), str(b), font=f, fill=red, anchor="mm")
@@ -64,11 +66,11 @@ cw, ch = X1 - XM - 4, int(BOTTOM - TOP - rh) + 80
 cover = Image.new("RGBA", (cw + 40, ch + 40))
 ImageDraw.Draw(cover).rectangle((14, 22, cw + 14, ch + 22), fill=(0, 0, 0, 90))
 cover = cover.filter(ImageFilter.GaussianBlur(8))
-ImageDraw.Draw(cover).rectangle((10, 10, cw + 10, ch + 10), fill="#E9DCB8")
+ImageDraw.Draw(cover).rectangle((10, 10, cw + 10, ch + 10), fill=LOOK["strip"])
 cover.save(d / "cover.png")
 if "pointer" in spec:  # hand + its soft shadow; the tip is the top-left end of the stick
     hand = Image.open(HERE / f"pointers/{spec['pointer']}.png")
-    hand = hand.resize((round(hand.width * 1.15), round(hand.height * 1.15)), Image.LANCZOS)
+    hand = hand.resize((round(hand.width * 1400 / hand.height), 1400), Image.LANCZOS)  # same size whatever the crop
     pt = Image.new("RGBA", (hand.width + 60, hand.height + 60))
     pt.paste((0, 0, 0, 80), (22, 30), hand.getchannel("A")); pt = pt.filter(ImageFilter.GaussianBlur(12)); pt.alpha_composite(hand)
     pt.save(d / "pointer.png")
