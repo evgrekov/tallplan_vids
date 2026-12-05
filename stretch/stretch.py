@@ -16,7 +16,7 @@ from PIL import Image, ImageChops, ImageDraw, ImageFont
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "slides"))
-import oai
+import brand, oai
 
 DRIVE = next((pathlib.Path.home() / "Library/CloudStorage").glob("GoogleDrive-*/My Drive/Projects/TT30/tallplan"))
 W, H = 1080, 1440
@@ -115,14 +115,7 @@ def app(sl, d, i, t):
     dr = ImageDraw.Draw(im)
     y = lines(dr, sl["title"], 80, fit(sl["title"], 110, W * 0.84), "white", gap=1.05) + 30
     place(im, DRIVE / "04_assets/Screenshots/iOS/promo" / sl["file"], (0, y, W, H - 250), radius=40)
-    # how to find it: app icon + wordmark + store line (04_assets/Logo, G24)
-    logo = DRIVE / "04_assets/Logo"
-    wm = Image.open(logo / "wordmark.png"); wm = wm.resize((round(wm.width * 80 / wm.height), 80), Image.LANCZOS)
-    line, lf = "search it on the App Store", font(36, wdth=100, wght=500)
-    x = round((W - 140 - 30 - max(wm.width, lf.getlength(line))) / 2)
-    place(im, logo / "app-icon.png", (x, H - 220, x + 140, H - 80), radius=32)
-    im.paste(wm, (x + 170, H - 228), wm)
-    dr.text((x + 172, H - 92), line, font=lf, fill="#DDDDDD", anchor="ls")
+    brand.badge(im, H - 220, DRIVE / "04_assets/Logo", font(36, wdth=100, wght=500))
     return im
 
 spec_f = pathlib.Path(sys.argv[1]).resolve()
