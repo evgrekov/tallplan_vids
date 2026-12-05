@@ -29,12 +29,13 @@ def caption(lines, out):
         dr.rounded_rectangle((W / 2 - w / 2 - 46, cy - 90, W / 2 + w / 2 + 46, cy + 90), 44, fill="white")
         dr.text((W / 2, cy), l, font=f, fill="black", anchor="mm")
         assert cy + 90 <= H * 0.76, "caption below the safe zone (G20)"
-    else:  # ref: caption block centered a bit below the middle
-        y0 = H * 0.56 - 80 * (len(lines) - 1) / 2
+    else:  # ref: caption block centered a bit below the middle (spec "cy" / "size" for longer blocks)
+        sz = spec.get("size", 60); f, lh = font(sz, 600), sz * 4 / 3
+        y0 = H * spec.get("cy", 0.56) - lh * (len(lines) - 1) / 2
         for k, l in enumerate(lines):
-            assert font(60, 600).getlength(l) <= W * 0.8, f"wider than 80%: {l}"
-            dr.text((W / 2, y0 + 80 * k), l, font=font(60, 600), fill="white", anchor="mm", stroke_width=3, stroke_fill="black")
-        assert y0 + 80 * (len(lines) - 1) + 35 <= H * 0.76, "caption below the safe zone (G20)"
+            assert f.getlength(l) <= W * 0.8, f"wider than 80%: {l}"
+            dr.text((W / 2, y0 + lh * k), l, font=f, fill="white", anchor="mm", stroke_width=3, stroke_fill="black")
+        assert y0 + lh * (len(lines) - 1) + sz * 0.6 <= H * 0.76, "caption below the safe zone (G20)"
     im.save(out)
 
 ins, vf = [], ""

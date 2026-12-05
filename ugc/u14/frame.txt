@@ -1,0 +1,7 @@
+Image 1 is a real phone selfie video frame. Image 2 shows our character. Make ONE new image in a single pass.
+
+Recreate EXACTLY Image 1: the same vertical framing, the same straight-on front-camera distance with the head in the upper middle and the chest at the bottom, the same Japanese great-wave tapestry on the wall behind him, the same warm soft indoor evening light. The ONLY change: the guy is replaced by the young man from Image 2.
+
+Keep EXACTLY his face from Image 2: youthful face with a soft jawline and NO mustache and no stubble, a straight narrow nose, grey-blue eyes, light freckles across the nose and cheeks, a slightly fuller lower lip, light-brown (dirty blond) medium-length loose curly hair a bit messy, age 19, white. Same pose and expression as Image 1: sitting straight, looking dead into the camera with a flat, deadpan, unimpressed face, mouth closed. He wears a chunky vintage patterned knit sweater in rust, brown and cream like in Image 1, and a thin silver chain.
+
+Natural real skin with pores, no smoothing, phone sensor noise. NO text, NO captions, NO logos anywhere. It must look like the same unedited real phone frame, not AI-perfect.
