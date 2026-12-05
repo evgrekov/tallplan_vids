@@ -2,12 +2,13 @@
 
 `My Drive/Projects/TT30/tallplan`:
 - `04_assets/` — официальные материалы TallPlan от команды (не генерим, только берём): `Screenshots/iOS/promo/{ft,cm}/` (18 экранов, locked-версии, `video/` — 7 записей экрана), `ASO/` (App Store, Google Play, us/metric), `Logo/`. Каталог и правила — вкладки `Assets` и `RulesGlobal` (G24–G29)
-- `01_ready/<N>_<формат>/` — финалы по форматам, не по аккаунтам: `1_facts`, `2_ugc`, `3_selfie`, `4_table`, `5_family`, `6_path`, `7_muscle`, `8_odds`, `9_quiz`, `10_grid`, `11_mascot`, `12_stopmo`, `13_myth`, `14_exercise`, `15_formcheck`, `16_slides`, `17_mannequin`, `18_remake`, `19_ads`, `20_carousel`; новый формат — следующий номер, номера не меняем. Файл: `<папка>_<тема>[_вариант].mp4`
+- `01_ready/<N>_<формат>/` — финалы по форматам, не по аккаунтам: `1_facts`, `2_ugc`, `3_selfie`, `4_table`, `5_family`, `6_path`, `7_muscle`, `8_odds`, `9_quiz`, `10_grid`, `11_mascot`, `12_stopmo`, `13_myth`, `14_exercise`, `15_formcheck`, `16_slides`, `17_mannequin`, `18_remake`, `19_ads`, `20_carousel`, `21_handtable`, `22_ugcodds` (канал персонажа ugc-blond); новый формат — следующий номер, номера не меняем. Файл: `<папка>_<тема>[_вариант].mp4`
 - `05_archive/` — пустой: все прошлые финалы, включая уже опубликованные, разложены по `01_ready/<N>_<формат>/` (2026-11-28)
 - `02_sources/` — `brand/` (киты, мокапы), `references/` (`<формат>_<папка>.mp4` + `.info.json` с исходной ссылкой, `youtube/`), `our-top10-posts/`
 - `03_work/` — кадры, клипы, голос, музыка, черновики; раскладка как в репо (`3d/ad4/` ↔ `03_work/3d/ad4/`)
 - `02_sources/references/tiktok/<handle>/<views>_<post_id>.mp4` — чужие топ-ролики (Refs / RefVids в таблице)
 - `02_sources/characters/<slug>/` — коллекция персонажей из чужих роликов: кадры `NN_<ракурс>_<поза>.png` (полный рост, профиль, лицо, ключевые позы), `00_sheet.png`, `character.md` (источник, описание, набросок промпта для генерации похожего)
+- `02_sources/characters/ugc-blond/` — лицо канала `22_ugcodds`: `01_base.png` — база, каждый новый кадр одним проходом от неё (`character.md`)
 - `02_sources/characters/selfie-curly/` — наше постоянное лицо канала tt33 (C-SELF-2): `01_base_bedroom.png` — база, новые кадры только правкой по ней
 - `02_sources/music/<sound_id>_<title>.m4a` — звуки из роликов (вкладка Music: использование, просмотры, лучшие ролики)
 
