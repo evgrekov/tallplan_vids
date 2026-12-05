@@ -443,3 +443,40 @@ For TallPlan:
 - 🟢 Our comments already contain ages + heights. Video: one recorded intro with our channel face (one face per channel) + reply sticker with a real comment + TallPlan screen recording with the numbers → prediction. Needs real app screen recordings (04_assets), not mockups (G24–G29).
 - 🟢 Colleague's slide variant, 3 slides: 1) picture of a boy + reply sticker with the comment, 2) table/prediction for those numbers, 3) TallPlan screen with the result. Cheap, fits the slides pipeline. Boys only (G33).
 - 🟡 Expect 5–20K per post, not hits; volume (several a day) is what makes it work.
+
+## @heightprediction2025 (2026-12-05, user: "just music + photos + height; find photos, find stats, make slides")
+
+8,738 followers, 177 posts, 1.3M likes. 100 latest posts 2025-06-11..2026-10-11, all 2-slide photo carousels. Median 36.9K, 25 over 100K, 7 over 500K. Rows: RefVids 97–102, Stats 102–107, Refs 26, ChannelStats 32, Music 76–81. All 100 carousels → Drive `02_sources/references/tiktok/heightprediction2025/`, 87 of 91 sounds → `02_sources/music` (4 removed from TikTok).
+
+| Post | Views | x median | Shares | |
+|---|---|---|---|---|
+| "Are you taller than Marlon?" (streamer, looksmaxxing face) | 3.2M | 87x | 7,187 | 🟢 best |
+| "Are you taller than Robert Wadlow?" (tallest man ever) | 731K | 20x | 1,628 | 🟢 |
+| Comment reply: mom 5'6, dad 5'7, 16 y 6'2 → 6'4, potential 6'7+ | 704K | 19x | 500 | 🟢 |
+| "Are you taller than Yao Ming?" (photo next to tiny Iverson) | 700K | 19x | 2,007 | 🟢 |
+| Comment reply in cm: mom 158, dad 195, 14 y 165 → 189, potential 201 | 692K | 19x | 403 | 🟢 |
+| "Are you taller than Jalen Williams?" (mid NBA player) | 12K | 0.3x | 6 | 🔴 flop |
+
+| Series | Posts | Median | Over 100K |
+|---|---|---|---|
+| Comment replies (parents card) | 17 | 58.7K | 7 |
+| Celebrities / other sports | 28 | 37.6K | 8 |
+| NBA players | 44 | 35.7K | 6 |
+
+How it is built (zero production):
+- Slide 1: a raw photo of the person (not cropped to 9:16, TikTok adds black bars) + "Are you taller than <name>?" centered in TikTok in-app Classic text (white, thin black stroke).
+- Slide 2: another photo of the same person + 8–10 rows "12 years: 5'3 (160cm)" … "19 years: 6'4 (194cm)", same in-app text.
+- Comment replies: white Canva-like card with flat icons MOM / YOU (age + height) / DAD + "swipe to see prediction" → slide 2 "FINAL HEIGHT PREDICTION" + "FULL HEIGHT POTENTIAL".
+- A different trending sound on almost every post (91 sounds / 100 posts): slowed phonk, "original sound" edits. No voice, no CTA in the celebrity series.
+- Numbers by age have no source and are mostly invented (Wadlow and Yao are close to documented).
+
+What works:
+- The face decides the views, not the template: idols of teen boys (Marlon, Playqueboymax 649K, David Laid 180K) and extreme heights (Wadlow, Yao, Olivier Rioux 220K, Eddie Hall 670K, Dolph Lundgren / Stallone 374–449K). Mid-level NBA players get 12–40K.
+- Shares come from the shock of the numbers (Yao 0.29%, Wadlow 0.22%): "send to a friend, are you taller than him at 14?".
+- Comment replies have the highest median: a stranger's numbers make the viewer want his own → endless comments.
+
+For TallPlan:
+- 🟢 "Are you taller than <X>?" 2-slide carousel in our slides pipeline: real photos of the person (G23 real media), rows by age 12–19 in ft + cm. Picks: faces teen boys follow + extreme heights; not mid NBA names. Boys only (G33).
+- 🟢 Heights by age must be real: documented childhood heights where they exist (Wadlow, Yao, Wembanyama, Rioux), otherwise build the path from the adult height with CDC growth percentiles and say so in the caption.
+- 🟢 Comment-reply card (parents → prediction) = same idea as @heightpredictionguy, but as 2 slides; the 3rd slide can be the TallPlan screen with the same numbers (G24–G29).
+- 🟡 Sounds: take from the saved 87 (G: music from refs), a different one per post.
