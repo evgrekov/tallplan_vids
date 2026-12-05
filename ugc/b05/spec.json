@@ -1,0 +1,14 @@
+{
+ "rules": "C-FACE-1 C-UGC-1, G01 G02 G03 G05 G07 G10 G11 G14 G19 G20 G21 G30 G31 G32 G33",
+ "face": "ugc-blond (Drive 02_sources/characters/ugc-blond), frame = frame_2 one pass from 01_base, cropped 9:16 from the left",
+ "pose": "basement gym, dying flickering fluorescent tube (Y avg 64–95, 66 jumps), maroon sleeveless shirt; wipes forehead → squints at the light → small smirk",
+ "hook_object": "yellow rubber chicken hanging from the pull-up bar (G32)",
+ "sound_from": "saved ref sound titan ultra (slowed)",
+ "odds": "5'9 at 15 ≈ 75th pct CDC boys → adult mean ~180.4 cm, conditional SD ~4.5 cm (r≈0.78); % = P(at least)",
+ "hook": "If you're 5'9 at 15…",
+ "rows": [["6'2", 5], ["6'1", 13], ["6'0", 29], ["5'11", 51], ["5'10", 72]],
+ "react": "react.mp4",
+ "music": "7457203853475235857_titan-ultra-slowed_gxmz.mp3",
+ "dur": 8.0,
+ "cta_at": 5.0
+}
