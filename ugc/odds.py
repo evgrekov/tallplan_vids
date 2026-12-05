@@ -3,6 +3,7 @@
 # ///
 """UGC odds (ref @shon.taller 663K, rules C-FACE-1 + C-UGC): the channel face's raw Omni clip (only scaled), an odds list
 "If you're X at N… → height at 18 (%)" over the top of the frame from frame 1, ref sound, no voice.
+"kind": "pattern" (ref @generationalglowuptiktok 604K): "growth pattern to <final height>" title up top + "Age N – height" rows in two columns low.
 No app: a "comment your age + height" line pops in for the end (G07).
 "app" (G31, every 4th video): a lime bridge line instead of the CTA, then real TallPlan screens from 04_assets held up on a
 blurred backdrop with a slight hand shake (G06, G24–G29: numbers in the list must match the screen, G26), then packshot.
@@ -23,18 +24,26 @@ screens = app["screens"] if app else []
 PS = T + sum(s["dur"] for s in screens)  # packshot starts when the last screen ends
 END = PS + 1.8 if app else T
 
-# list in the upper part (G20: from 270 px, ≤80% width), plain native-TikTok look: white, thin black outline
-lines = [spec["hook"]] + [f"You'll be {h} at 18 ({p}%)" for h, p in spec["rows"]]
+# text (G20: from 270 px, ≤80% width, nothing below 0.76 H), plain native-TikTok look: white, thin black outline
 im = Image.new("RGBA", (W, H))
 dr = ImageDraw.Draw(im)
-for k, l in enumerate(lines):
-    dr.text((W / 2, 330 + 92 * k + (24 if k else 0)), l, font=font(62 if k else 66, 700 if k else 800), fill="white", anchor="mm",
-            stroke_width=5, stroke_fill="black")
-assert max(font(66, 800).getlength(l) for l in lines) <= W * 0.8, "list wider than 80%"
+def txt(xy, l, size, wght=800):
+    assert font(size, wght).getlength(l) <= W * 0.8, f"wider than 80%: {l}"
+    dr.text(xy, l, font=font(size, wght), fill="white", anchor="mm", stroke_width=5, stroke_fill="black")
+if spec.get("kind") == "pattern":  # ref @generationalglowuptiktok 604K: path to one final height; title up top, ages in two columns low
+    rows = [f"Age {a} – {h}" for a, h in spec["rows"]]
+    half = (len(rows) + 1) // 2
+    for k, l in enumerate(spec["hook"].split("\n")): txt((W / 2, 380 + 84 * k), l, 70)
+    for k, l in enumerate(rows): txt((W * (0.3 if k < half else 0.7), 1210 + 66 * (k % half)), l, 54)
+    assert max(font(54, 800).getlength(l) for l in rows) <= W * 0.38 and 1210 + 66 * (half - 1) + 30 <= H * 0.76, "columns off the safe zone"
+    cy = 1120
+else:  # @shon.taller odds list in the upper part
+    cy = 1410
+    for k, l in enumerate([spec["hook"]] + [f"You'll be {h} at 18 ({p}%)" for h, p in spec["rows"]]): txt((W / 2, 330 + 92 * k + (24 if k else 0)), l, 62 if k else 66, 700 if k else 800)
 im.save(d / "list.png")
 cta, ct = Image.new("RGBA", (W, H)), app["bridge"] if app else "Comment your age + height"
 assert font(54, 900).getlength(ct) <= W * 0.8, "bottom line wider than 80%"
-ImageDraw.Draw(cta).text((W / 2, 1410), ct, font=font(54, 900), fill=LIME, anchor="mm", stroke_width=6, stroke_fill="black")
+ImageDraw.Draw(cta).text((W / 2, cy), ct, font=font(54, 900), fill=LIME, anchor="mm", stroke_width=6, stroke_fill="black")
 cta.save(d / "cta.png")
 
 ins = sum([["-loop", "1", "-t", str(s["dur"]), "-i", ASSETS / s["file"]] if s["file"].endswith(".png")

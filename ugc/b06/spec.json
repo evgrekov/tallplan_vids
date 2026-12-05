@@ -1,0 +1,16 @@
+{
+ "rules": "C-FACE-1 C-UGC-1, G01 G02 G03 G05 G07 G10 G11 G12 G13 G19 G20 G21 G30 G31 G33",
+ "face": "ugc-blond put into the @darkugc pool ref first frame (ref.mp4 22.0 s) by Nano Banana Pro, nb2_1, strict scale/depth",
+ "pose": "chest-deep in an outdoor pool, walks in, arm sweeps sideways, handheld camera pans left, water spills over the tile edge (Omni react2)",
+ "hook_object": "none extra: the moving pool scene itself; text template changed instead (G30)",
+ "sound_from": "@generationalglowuptiktok 604K (tuesday), the same ref as the text template",
+ "pattern": "kit.PCT (CDC 50th pct boys, % of adult height by age) × 6'3 (75 in): 12 84% 5'3, 13 88% 5'6, 14 92% 5'9, 15 96% 6'0, 16 98% 6'1, 17 99% 6'2",
+ "no_app": "G31: channel already 2/5 with app (40% > 25%)",
+ "kind": "pattern",
+ "hook": "Typical growth\npattern to 6'3",
+ "rows": [[12, "5'3"], [13, "5'6"], [14, "5'9"], [15, "6'0"], [16, "6'1"], [17, "6'2"], [18, "6'3"]],
+ "react": "react2.mp4",
+ "music": "6705026487168272386_tuesday_burak-yeter-danelle-sandoval.m4a",
+ "dur": 5.0,
+ "cta_at": 3.2
+}
