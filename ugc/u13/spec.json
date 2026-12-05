@@ -1,6 +1,6 @@
 {
  "rules": "C-FACE-1 C-UGC-1, G01 G02 G10 G11 G19 G20 G24 G30 G31 (app) G33",
- "face": "ugc-curly (2_ugc channel face, Drive characters/ugc-curly/01_base_room.png = u01/avatar.png), frame = Nano Banana Pro one pass from the ref frame + base (scene from the b08 banner-free frames), remake of b08 for the 2_ugc channel (user)",
+ "face": "ugc-curly (2_ugc channel face, Drive characters/ugc-curly/01_base_room.png = u01/avatar.png), frame = Nano Banana Pro one pass from the ref frame + base (scene from the b08 banner-free frames), remake of b08 for the 2_ugc channel (user); after shot redone without a ball (reactB2, user: the ball flew the wrong way)",
  "pose": "school gym: shirtless grey shorts, runs + jumps, fingers at the rim (before) → black tee, runs, dunks and hangs on the rim, arms spread (after)",
  "ref": "user's Downloads 'video.mp4' (8.9 s, 'Before using Taller' / 'After:' + Taller App Store card at the end), 1-to-1 copy with our app",
  "sound_from": "the ref's own track, Drive 02_sources/music/desktop-ref-b08_dunk-before-after.m4a",
@@ -12,7 +12,7 @@
    "caption": "Before using TallPlan"
   },
   {
-   "react": "reactB.mp4",
+   "react": "reactB2.mp4",
    "dur": 4.6,
    "caption": "After:"
   }
