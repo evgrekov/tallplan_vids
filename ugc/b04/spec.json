@@ -1,0 +1,14 @@
+{
+ "rules": "C-FACE-1 C-UGC-1, G01 G02 G03 G05 G07 G10 G11 G14 G19 G20 G21 G30 G31 G32 G33",
+ "face": "ugc-blond (Drive 02_sources/characters/ugc-blond), frame = frame_2 one pass from 01_base, cropped 9:16 at x=80",
+ "pose": "parked car at night in an empty lot, face barely lit by an orange streetlight, grainy, navy puffer; rubs eye → head back on headrest → small nod, passing headlights sweep once",
+ "hook_object": "huge brown plush gorilla buckled in the passenger seat (G32)",
+ "sound_from": "@heightible 1.8M (sound 7630346860917639958)",
+ "odds": "5'3 at 13 ≈ 66th pct CDC boys → adult mean ~178.4 cm, conditional SD ~5.5 cm (r≈0.65, puberty timing); % = P(at least)",
+ "hook": "If you're 5'3 at 13…",
+ "rows": [["6'2", 4], ["6'1", 10], ["6'0", 21], ["5'11", 36], ["5'10", 54]],
+ "react": "react.mp4",
+ "music": "7630346860917639958_original-sound_famous-music.m4a",
+ "dur": 8.0,
+ "cta_at": 5.0
+}
