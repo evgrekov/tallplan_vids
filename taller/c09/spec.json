@@ -1,0 +1,25 @@
+{
+ "format": "24_celebs",
+ "name": "Tom Cruise",
+ "photos": [
+  {
+   "f": "tom-cruise/1.jpg",
+   "ty": 0.65
+  },
+  {
+   "f": "tom-cruise/2.jpg",
+   "ty": 0.68
+  }
+ ],
+ "ages": [
+  12,
+  19
+ ],
+ "anchors": {
+  "20": {
+   "in": 67,
+   "src": "5'7 adult (IMDb FAQ) - https://www.imdb.com/name/nm0000129/faq/"
+  }
+ },
+ "sound": "7484583188727040790"
+}

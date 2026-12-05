@@ -1,0 +1,29 @@
+{
+ "format": "24_celebs",
+ "name": "Jason Segel",
+ "photos": [
+  {
+   "f": "jason-segel/2.jpg",
+   "ty": 0.85
+  },
+  {
+   "f": "jason-segel/1.jpg",
+   "ty": 0.7
+  }
+ ],
+ "ages": [
+  10,
+  19
+ ],
+ "anchors": {
+  "12": {
+   "in": 76,
+   "src": "'I've been 6'4 since I was 12' - https://www.mtv.com/news/hka4yk/interview-10-despicable-anecdotes-from-jason-segel"
+  },
+  "20": {
+   "in": 76,
+   "src": "6'4 adult (NPR Fresh Air: 'I am 6'4') - https://www.npr.org/transcripts/102232289"
+  }
+ },
+ "sound": "7551485855388142350"
+}

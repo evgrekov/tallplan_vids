@@ -1,0 +1,25 @@
+{
+ "format": "24_celebs",
+ "name": "Jake Paul",
+ "photos": [
+  {
+   "f": "jake-paul/2.jpg",
+   "ty": 0.9
+  },
+  {
+   "f": "jake-paul/1.jpg",
+   "ty": 0.73
+  }
+ ],
+ "ages": [
+  12,
+  19
+ ],
+ "anchors": {
+  "20": {
+   "in": 73,
+   "src": "6'1 tale of the tape vs Mike Tyson - https://bleacherreport.com/articles/10143094-mike-tyson-vs-jake-paul-tale-of-tape-fight-records-and-more-for-both-boxers"
+  }
+ },
+ "sound": "7517961077364476678"
+}

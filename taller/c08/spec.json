@@ -1,0 +1,32 @@
+{
+ "format": "24_celebs",
+ "name": "Timothée Chalamet",
+ "photos": [
+  {
+   "f": "timothee-chalamet/1.jpg",
+   "ty": 0.85
+  },
+  {
+   "f": "timothee-chalamet/2.jpg",
+   "crop": [
+    0.3,
+    0.05,
+    0.85,
+    1.0
+   ],
+   "ty": 0.68
+  }
+ ],
+ "ages": [
+  12,
+  19
+ ],
+ "anchors": {
+  "20": {
+   "in": 70,
+   "src": "5'10 adult - https://www.britannica.com/facts/Timothee-Chalamet"
+  }
+ },
+ "sound": "7559367080085162766",
+ "app": true
+}

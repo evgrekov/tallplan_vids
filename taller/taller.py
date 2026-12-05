@@ -1,7 +1,7 @@
 # /// script
 # dependencies = ["pillow"]
 # ///
-"""23_taller: 1-to-1 copy of @heightprediction2025 (731K-3.2M) 'Are you taller than <X>?' 2-slide photo carousel.
+"""23_taller (basketball) and 24_celebs (US actors, singers, creators): 1-to-1 copy of @heightprediction2025 (731K-3.2M) 'Are you taller than <X>?' 2-slide photo carousel.
 Real photos as they are (no 9:16 crop, TikTok adds the bars) + native TikTok text: TikTok Sans, white, thin black outline.
 Slide 1: the question mid-frame. Slide 2: another photo + rows '12 years: 7’0 (213cm)'.
 "app": true (G31, every 4th post): slide 3 = the real TallPlan home screen (04_assets, ft) + the same native text.
@@ -10,9 +10,9 @@ the crop makes the face big enough to tell who it is, "ty" moves the text centre
 Heights: spec "anchors" {age: inches} are documented points (sources in the spec); ages between them are linear,
 ages outside them follow the CDC 50th-pct share of adult height (as slides/kit.py PCT).
 
-  uv run taller/taller.py taller/<id>/spec.json   -> <id>/01.png, 02.png + copies to Drive 01_ready/23_taller/<id>_<slug>/
+  uv run taller/taller.py taller/<id>/spec.json   -> <id>/01.png, 02.png + copies to Drive 01_ready/<spec "format">/<id>_<slug>/
 """
-import json, pathlib, re, shutil, sys
+import json, pathlib, re, shutil, sys, unicodedata
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -65,7 +65,7 @@ if s.get("app"):  # numbers on the screen (5'11 now, 6'3 adult) are not named in
     app = photo("04_assets/Screenshots/iOS/promo/ft/01-home.png")
     text(app, ["Are YOU taller than him?", "I checked mine in tallplan"], app.height * 0.76, 0.72)
     slides.append(app)
-dst = DRIVE / "01_ready/23_taller" / f"{d.name}_{re.sub(r'[^a-z0-9]+', '-', s['name'].lower())}"
+dst = DRIVE / "01_ready" / s["format"] / f"{d.name}_{re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFKD', s['name']).encode('ascii', 'ignore').decode().lower())}"
 dst.mkdir(parents=True, exist_ok=True)
 for i, im in enumerate(slides, 1):
     im.save(d / f"{i:02d}.png"); shutil.copy(d / f"{i:02d}.png", dst)

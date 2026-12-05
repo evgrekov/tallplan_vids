@@ -1,0 +1,25 @@
+{
+ "format": "24_celebs",
+ "name": "Snoop Dogg",
+ "photos": [
+  {
+   "f": "snoop-dogg/1.jpg",
+   "ty": 0.85
+  },
+  {
+   "f": "snoop-dogg/2.jpg",
+   "ty": 0.65
+  }
+ ],
+ "ages": [
+  12,
+  19
+ ],
+ "anchors": {
+  "21": {
+   "in": 76,
+   "src": "6'4 ('lanky at six feet four', Spin 1993, age 21; IMDb 6'4) - https://www.imdb.com/name/nm0004879/faq/"
+  }
+ },
+ "sound": "7518899998013590294"
+}

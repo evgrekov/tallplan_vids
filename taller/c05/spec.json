@@ -1,0 +1,25 @@
+{
+ "format": "24_celebs",
+ "name": "Sylvester Stallone",
+ "photos": [
+  {
+   "f": "sylvester-stallone/1.jpg",
+   "ty": 0.62
+  },
+  {
+   "f": "sylvester-stallone/2.jpg",
+   "ty": 0.68
+  }
+ ],
+ "ages": [
+  12,
+  19
+ ],
+ "anchors": {
+  "20": {
+   "in": 69,
+   "src": "5'9 adult - https://www.sportskeeda.com/pop-culture/how-tall-is-sylvester-stallone"
+  }
+ },
+ "sound": "7508284082532109078"
+}

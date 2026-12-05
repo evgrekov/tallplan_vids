@@ -1,0 +1,35 @@
+{
+ "format": "24_celebs",
+ "name": "Dwayne Johnson",
+ "photos": [
+  {
+   "f": "dwayne-johnson/1.jpg",
+   "ty": 0.86
+  },
+  {
+   "f": "dwayne-johnson/2.jpg",
+   "crop": [
+    0.05,
+    0.05,
+    0.95,
+    0.8
+   ],
+   "ty": 0.62
+  }
+ ],
+ "ages": [
+  12,
+  19
+ ],
+ "anchors": {
+  "15": {
+   "in": 76,
+   "src": "'6'4 225lbs' when he moved from Hawaii to Nashville at 15 (his own post) - https://www.wrestlinginc.com/news/2019/02/the-rock-talks-classmates-thinking-he-was-an-undercover-cop-651283"
+  },
+  "20": {
+   "in": 77,
+   "src": "6'5 adult - https://en.wikipedia.org/wiki/Dwayne_Johnson"
+  }
+ },
+ "sound": "7433501022636804896"
+}

@@ -1,0 +1,32 @@
+{
+ "format": "24_celebs",
+ "name": "Kevin Hart",
+ "photos": [
+  {
+   "f": "kevin-hart/1.jpg",
+   "ty": 0.85
+  },
+  {
+   "f": "kevin-hart/2.jpg",
+   "crop": [
+    0.1,
+    0.0,
+    0.9,
+    0.65
+   ],
+   "ty": 0.65
+  }
+ ],
+ "ages": [
+  12,
+  19
+ ],
+ "anchors": {
+  "20": {
+   "in": 64,
+   "src": "5'4 adult - https://www.britannica.com/facts/Kevin-Hart"
+  }
+ },
+ "sound": "7525030625447775032",
+ "app": true
+}

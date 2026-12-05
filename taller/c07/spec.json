@@ -1,0 +1,37 @@
+{
+ "format": "24_celebs",
+ "name": "Bruno Mars",
+ "photos": [
+  {
+   "f": "bruno-mars/1.jpg",
+   "crop": [
+    0.1,
+    0.05,
+    0.9,
+    0.75
+   ],
+   "ty": 0.82
+  },
+  {
+   "f": "bruno-mars/2.jpg",
+   "crop": [
+    0.1,
+    0.0,
+    0.85,
+    0.75
+   ],
+   "ty": 0.65
+  }
+ ],
+ "ages": [
+  12,
+  19
+ ],
+ "anchors": {
+  "20": {
+   "in": 65,
+   "src": "5'5 adult - https://wegotthiscovered.com/music/how-tall-is-bruno-mars/"
+  }
+ },
+ "sound": "7492194721060096016"
+}
