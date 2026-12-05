@@ -1,0 +1,81 @@
+{
+ "format": "25_stretch",
+ "slug": "do-this-before-bed-28-days-app",
+ "rules": "C-WIS-1 (5.5M cover + grids, 1.3M 'first 14 days / last 2 weeks'), G01, G06, G08, G09, G19, G20, G24, G25 (cm), G30, G31 (4th post: app slide 11-workout-overview)",
+ "sound": "7573850091657234449",
+ "theme": {
+  "bg": "#161616",
+  "cell_bg": "#161616",
+  "ink": "white",
+  "sub": "#CCCCCC",
+  "accent": "#E0312B"
+ },
+ "style": "Fitness exercise diagram in the style of a gym app illustration: a stylized grey 3D athletic man wearing black compression shorts, the working muscles drawn as bright red-orange muscle-map areas, on a solid near-black charcoal background (hex 161616), single figure, full body visible, centered.",
+ "slides": [
+  {
+   "kind": "cover",
+   "top": "180CM >>>> 182CM",
+   "title": [
+    "DO THIS",
+    "BEFORE BED"
+   ],
+   "pill": "28-DAY STRETCH PLAN",
+   "foot": "save it · start tonight",
+   "prompt": "The figure hangs from a horizontal pull-up bar with straight arms, back view, the back and lats highlighted, legs relaxed and straight."
+  },
+  {
+   "kind": "grid",
+   "title": "FIRST 14 DAYS",
+   "tip": "TIP: same time every night, 10 minutes",
+   "cells": [
+    {
+     "label": "Cobra · 3 × 30 sec",
+     "prompt": "The figure lies face down and pushes the chest up with straight arms in cobra pose, side view, abs and hip flexors highlighted."
+    },
+    {
+     "label": "Downward dog · 3 × 30 sec",
+     "prompt": "The figure in downward-facing dog yoga pose, hips high, straight arms and legs forming an upside-down V, side view, hamstrings and back highlighted."
+    },
+    {
+     "label": "Cat-cow · 2 × 10",
+     "prompt": "The figure on hands and knees rounding the back up in cat pose, side view, spine muscles highlighted."
+    },
+    {
+     "label": "Dead hang · 3 × 20 sec",
+     "prompt": "The figure hangs from a pull-up bar with straight arms, front view, shoulders and lats highlighted."
+    }
+   ]
+  },
+  {
+   "kind": "grid",
+   "title": "LAST 2 WEEKS",
+   "tip": "TIP: hold every stretch, never bounce",
+   "cells": [
+    {
+     "label": "Superman · 3 × 20 sec",
+     "prompt": "The figure lies face down lifting straight arms and legs off the floor, side view, lower back and glutes highlighted."
+    },
+    {
+     "label": "Glute bridge · 3 × 12",
+     "prompt": "The figure lies on its back with knees bent and hips lifted high in a glute bridge, side view, glutes highlighted."
+    },
+    {
+     "label": "Camel pose · 2 × 30 sec",
+     "prompt": "The figure kneels upright and leans back, reaching both hands to the heels, chest open in camel yoga pose, side view, chest and abs highlighted."
+    },
+    {
+     "label": "Child's pose · 2 × 45 sec",
+     "prompt": "The figure kneels in child's pose, sitting back on the heels with arms stretched forward on the floor, side view, lower back highlighted."
+    }
+   ]
+  },
+  {
+   "kind": "app",
+   "title": [
+    "I GET MY DAILY",
+    "ROUTINE FROM TALLPLAN"
+   ],
+   "file": "cm/11-workout-overview.png"
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "format": "25_stretch",
+ "slug": "6-morning-stretches-rooftop",
+ "rules": "C-WIS-1 (1.4M A-Z photo routine), G01, G08, G09, G19, G20, G30; no app (G31)",
+ "sound": "7629724849304849170",
+ "ref": 1,
+ "theme": {
+  "band": "#1F6F8B",
+  "accent": "#1F6F8B",
+  "radius": 30
+ },
+ "style": "Realistic smartphone photo, golden hour light, a rooftop terrace with a light blue yoga mat and a low railing, green trees in the background. A fit 20-year-old man with short dark hair, a plain light grey t-shirt, black athletic shorts and white socks.",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": [
+    "6 MORNING STRETCHES",
+    "TO STAND TALLER"
+   ],
+   "pill": "SAVE THIS · 5 MIN",
+   "foot": "do it tomorrow before school",
+   "prompt": "He stands tall on the mat with both arms stretched straight overhead, eyes closed, calm, full body visible, shot from a low angle, the man fills the lower 70% of the frame."
+  },
+  {
+   "kind": "move",
+   "n": 1,
+   "title": "COBRA POSE",
+   "why": [
+    "Wakes up your lower back",
+    "after a night in bed."
+   ],
+   "dose": "HOLD 20 SEC × 3",
+   "prompt": "Same man, same outfit, same rooftop and light as the reference. He lies face down on the mat and pushes his chest up with straight arms, looking up, hips on the mat (cobra pose), side view, full body."
+  },
+  {
+   "kind": "move",
+   "n": 2,
+   "title": "SEATED FORWARD BEND",
+   "why": [
+    "Loosens tight hamstrings",
+    "that pull your hips down."
+   ],
+   "dose": "HOLD 30 SEC × 2",
+   "prompt": "Same man, same outfit, same rooftop and light as the reference. He sits on the mat with straight legs and folds forward reaching for his toes, side view, full body."
+  },
+  {
+   "kind": "move",
+   "n": 3,
+   "title": "CAMEL POSE",
+   "why": [
+    "Opens the chest and undoes",
+    "the phone slouch."
+   ],
+   "dose": "HOLD 20 SEC × 2",
+   "prompt": "Same man, same outfit, same rooftop and light as the reference. He kneels upright on the mat and leans back, hands on his heels, chest open (camel pose), side view, full body."
+  },
+  {
+   "kind": "move",
+   "n": 4,
+   "title": "CRESCENT LUNGE",
+   "why": [
+    "Stretches the hip flexors",
+    "that tilt your pelvis."
+   ],
+   "dose": "30 SEC EACH SIDE",
+   "prompt": "Same man, same outfit, same rooftop and light as the reference. He is in a deep low lunge on the mat, back knee down, both arms reaching up and slightly back (crescent lunge), side view, full body."
+  },
+  {
+   "kind": "move",
+   "n": 5,
+   "title": "FISH POSE",
+   "why": [
+    "Lifts the upper back and",
+    "opens the neck."
+   ],
+   "dose": "HOLD 20 SEC × 2",
+   "prompt": "Same man, same outfit, same rooftop and light as the reference. He lies on his back on the mat with legs straight, lifts and arches his chest up resting on his forearms, top of the head lightly touching the mat (fish pose), side view, full body."
+  },
+  {
+   "kind": "move",
+   "n": 6,
+   "title": "TIPTOE REACH",
+   "why": [
+    "Lines your whole spine up",
+    "for the day."
+   ],
+   "dose": "10 SEC × 5",
+   "prompt": "Same man, same outfit, same rooftop and light as the reference. He stands on his tiptoes on the mat reaching both arms straight up as high as possible, front three-quarter view, full body."
+  }
+ ]
+}

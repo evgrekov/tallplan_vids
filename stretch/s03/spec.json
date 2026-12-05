@@ -1,0 +1,20 @@
+{
+ "format": "25_stretch",
+ "slug": "stand-taller-in-4-steps",
+ "rules": "C-WIS-1 (2.2M yellow cartoon before/after), G01, G08, G09, G19, G20, G30; no app (G31)",
+ "sound": "7436015697870030864",
+ "theme": {"bg": "#EFD6A8", "band": "#B81C1C", "ink": "#1A1A1A", "sub": "#3A2A1A", "accent": "#B81C1C"},
+ "style": "Flat cartoon fitness illustration: a muscular bald faceless man with golden-yellow skin wearing black compression shorts, bold black outlines, simple cel shading, on a plain warm beige background (hex EFD6A8), full body visible, centered.",
+ "slides": [
+  {"kind": "cover", "title": ["STAND TALLER", "IN 4 STEPS"], "pill": "POSTURE & STRETCH · 8 MIN", "foot": "BEFORE 5'8   →   AFTER 5'9",
+   "prompt": "Two versions of the same man standing side by side, the left one slouched with rounded shoulders, head pushed forward and a hunched back, the right one standing tall and upright with shoulders back and chin level, a thin black vertical divider line between them, both shown in three-quarter view, both full body from head to feet."},
+  {"kind": "move", "n": 1, "title": "WALL ANGELS", "why": ["Pulls your shoulders back", "where they belong."], "dose": "3 × 10 REPS",
+   "prompt": "The man stands with his back, head and arms flat against a plain wall, elbows bent at 90 degrees like a goalpost, sliding his arms up the wall, front view."},
+  {"kind": "move", "n": 2, "title": "DOORWAY STRETCH", "why": ["Opens a chest that's tight", "from phones and desks."], "dose": "HOLD 30 SEC × 2",
+   "prompt": "The man stands in a simple doorway with both forearms on the door frame at shoulder height and leans his chest forward through the doorway, side view."},
+  {"kind": "move", "n": 3, "title": "HIP FLEXOR STRETCH", "why": ["Tight hips tilt your pelvis", "and steal your height."], "dose": "30 SEC EACH SIDE",
+   "prompt": "The man in a half-kneeling lunge, one knee on the floor and the other foot forward, torso upright, hands on hips, pushing the hips forward, side view."},
+  {"kind": "move", "n": 4, "title": "CHIN TUCKS", "why": ["Stacks your head over", "your spine, not in front of it."], "dose": "3 × 10 REPS",
+   "prompt": "Two side views of the man's upper body next to each other: on the left the head pokes forward, on the right the chin is tucked back so the ear sits right above the shoulder, a small black arrow pointing backwards at the chin."}
+ ]
+}
