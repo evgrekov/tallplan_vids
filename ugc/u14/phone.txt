@@ -1,0 +1,7 @@
+Edit this real phone video frame. Keep EXACTLY the same framing, the hand holding the phone, the green phone case, the blurred pool and deck behind, the sunny daylight and the phone softness.
+
+Make these changes in a single edit:
+1. The phone's entire display, edge to edge inside the black bezel, becomes ONE flat solid pure chroma-key green color (#00FF00), perfectly even, no content, no status bar, no reflections, no glare, no shadows on it.
+2. The hand is a young white man's hand with fair skin and light freckles.
+3. Remove the caption bar and all text completely, fill it with the pool and the phone behind it.
+No text, no logos.

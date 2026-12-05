@@ -1,0 +1,18 @@
+{
+ "rules": "C-UGC-1, G01 G02 G06 G10 G11 G19 G20 G24 G25 G26 G30 G31 (app) G33",
+ "face": "ugc-curly (2_ugc), hook frame = Nano Banana Pro from the ref first frame + u01/avatar.png (nb_2); phone frame = ref frame 4.5 s, screen turned chroma green (nbp_1)",
+ "ref": "user's Downloads 'video (1).mp4' (35.6 s, 'WHEN did instagram get this update??😭' + VO demo of an editing app over a pool), 1-to-1 copy with TallPlan",
+ "numbers": "G26: VO says six-three = v01-reveal (now 5'11, adult 6'3, Top 7%)",
+ "caption": "WHEN did height apps get this good??😭",
+ "voice": "Puck",
+ "style": "A 19-year-old American guy filming himself by his pool, genuinely shocked and hyped, talking fast and casual like a real TikTok creator, not an ad voice.",
+ "hook": {"react": "hook.mp4", "say": "What? I'm gonna be six-three? What do you mean?"},
+ "demo": {
+  "clips": ["phone1.mp4", "phone2.mp4"],
+  "parts": [
+   {"say": "I just put my age, my height and my parents' heights into this app called TallPlan. Just like that.", "screen": "ft/video/v06-onboarding.mp4", "ss": 4.0, "src": 10.0},
+   {"say": "And bang, it estimates my adult height. Six-three.", "screen": "ft/video/v01-reveal.mp4", "ss": 0.0, "src": 6.3},
+   {"say": "And it builds my whole plan. Sleep, food, even jump workouts. That's crazy.", "screen": "ft/video/v03-jump-day.mp4", "ss": 0.5, "src": 6.0}
+  ]
+ }
+}
