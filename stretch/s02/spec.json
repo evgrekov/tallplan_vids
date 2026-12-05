@@ -1,0 +1,32 @@
+{
+ "format": "25_stretch",
+ "slug": "taller-while-you-sleep",
+ "rules": "C-WIS-1, G01, G08, G09, G19, G20, G30; no app (G31: 1st and 2nd post of the channel)",
+ "sound": "7626419915255270176",
+ "style": "Clean soft 3D render: a smooth matte white faceless mannequin with adult male proportions on a light grey-white studio background, the stretched part of the body glowing soft red, bold red direction arrows. Single figure, centered, full body visible, soft shadows, generous margin.",
+ "slides": [
+  {"kind": "cover", "dark": true, "title": ["GET TALLER", "WHILE YOU SLEEP.."], "pill": "SWIPE", "foot": "your spine resets every night",
+   "style": "Dramatic black and white manga ink illustration with warm sepia tones, heavy hatching.",
+   "prompt": "Top-down view of a lean athletic young man about 20 years old in a plain t-shirt and loose pants, asleep on his back on a thin floor mat, arms straight at his sides, calm face, a single warm spotlight from above, dark stone floor around him. The man fills the lower 65% of the image, the top 35% is dark empty background."},
+  {"kind": "grid", "title": "SLEEP POSTURE", "tip": "TIP: you get back up to 1 cm of height overnight", "cells": [
+   {"label": "Sleep on your back", "prompt": "The mannequin lies flat on its back on a thin mattress, side view, whole spine glowing red in a straight line, red arrow along the body."},
+   {"label": "Pillow under knees", "prompt": "The mannequin lies on its back on a mattress with a small pillow under the knees, side view, lower back glowing red, red arrow pointing at the knee pillow."},
+   {"label": "Thin pillow, neck straight", "prompt": "The mannequin lies on its back with a very thin flat pillow under the head, neck straight and neutral, side view, neck glowing red."},
+   {"label": "Arms at your sides", "prompt": "The mannequin lies on its back seen from above, arms straight along its sides, shoulders relaxed and glowing red, red arrows pointing down along the arms."}]},
+  {"kind": "grid", "title": "BEFORE BED ROUTINE", "tip": "TIP: 10 minutes, every night", "cells": [
+   {"label": "Dead hang · 30 sec", "prompt": "The mannequin hangs from a pull-up bar with straight arms, front view, spine glowing red, red arrows pointing down."},
+   {"label": "Cobra stretch · 20 sec", "prompt": "The mannequin lies face down and pushes the chest up with straight arms in cobra yoga pose, side view, lower back glowing red, curved red arrow."},
+   {"label": "Child's pose · 40 sec", "prompt": "The mannequin kneels in child's pose, sitting on its heels with arms stretched forward on the floor, side view, back glowing red, red arrow toward the hands."},
+   {"label": "Legs up the wall · 1 min", "prompt": "The mannequin lies on its back on the floor with straight legs resting up against a wall, side view, lower back glowing red, red arrows up the legs."}]},
+  {"kind": "grid", "title": "WAKE UP ROUTINE", "tip": "TIP: do it within 5 minutes of waking up", "cells": [
+   {"label": "Overhead reach · 10 sec", "prompt": "The mannequin stands tall on tiptoes reaching both arms straight overhead, front view, whole spine glowing red, red arrows pointing up."},
+   {"label": "Forward fold · 20 sec", "prompt": "The mannequin stands and folds forward from the hips, hands reaching toward the toes, legs straight, side view, back of the legs glowing red, red arrow down."},
+   {"label": "Cat-cow · 10 reps", "prompt": "The mannequin on hands and knees arching its back up in cat pose, side view, spine glowing red, curved red arrows up and down."},
+   {"label": "Spine twist · 5 each side", "prompt": "The mannequin stands and twists the upper body to the side with arms out at shoulder height, front view, mid back glowing red, circular red arrow around the waist."}]},
+  {"kind": "grid", "title": "SLEEP HABITS", "tip": "TIP: teens need 8–10 hours, most get 7", "cells": [
+   {"label": "8–10 hours of sleep", "prompt": "The mannequin sleeps peacefully on its back in a simple bed, next to it a large round analog alarm clock with a red ring."},
+   {"label": "No screens 1 hour before", "prompt": "The mannequin sits on the edge of a bed and puts a smartphone face down on a nightstand, a red crossed circle symbol floating above the phone."},
+   {"label": "Dark, cool room", "prompt": "The mannequin sleeps in a bed in a dark bedroom lit only by moonlight from a window, a small red snowflake symbol floating in the air."},
+   {"label": "Protein at dinner", "prompt": "The mannequin sits at a table in front of a plate with grilled chicken, eggs and vegetables and a glass of milk, a red check mark floating above the plate."}]}
+ ]
+}

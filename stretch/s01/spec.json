@@ -1,0 +1,24 @@
+{
+ "format": "25_stretch",
+ "slug": "not-short-just-compressed",
+ "rules": "C-WIS-1, G01, G08, G09, G19, G20, G30; no app (G31: 1st and 2nd post of the channel)",
+ "sound": "7558185346173864735",
+ "style": "Minimalist fitness anatomy infographic illustration: a glossy jet-black human skeleton (black bones with thin white edge highlights, like an x-ray negative), adult male proportions, on a pure white background, with bold orange curved motion arrows showing the direction of the stretch. Clean vector-like style, full body visible, centered with generous white margin.",
+ "slides": [
+  {"kind": "cover", "top": "175CM >>>> 177CM", "title": ["YOU'RE NOT SHORT", "YOU'RE COMPRESSED"], "pill": "6 STRETCHES · 10 MIN A DAY",
+   "foot": "save this for tonight",
+   "prompt": "Two full-body black skeletons standing side by side in profile view facing right on a white floor: the left one slouched with rounded shoulders, head forward and a hunched curved spine; the right one standing perfectly tall and upright with a straight neutral spine. A thin orange dashed horizontal line marks the top of each head, the right head clearly higher. The figures occupy only the lower 60% of the image, the top 40% is empty pure white."},
+  {"kind": "move", "n": 1, "title": "DEAD HANG", "why": ["Lets gravity take the", "weight off your spine."], "dose": "HOLD 30 SEC × 3",
+   "prompt": "The skeleton hangs from a horizontal pull-up bar with straight arms, front view, legs relaxed, orange arrows pointing down along the spine and legs showing decompression."},
+  {"kind": "move", "n": 2, "title": "COBRA STRETCH", "why": ["Opens your chest and undoes", "the desk slouch."], "dose": "HOLD 20 SEC × 3",
+   "prompt": "The skeleton lies face down on the floor and pushes the chest up with straight arms, hips on the floor, back arched (cobra yoga pose), side view, curved orange arrow along the arched back."},
+  {"kind": "move", "n": 3, "title": "CAT-COW", "why": ["Moves every part of your", "spine through its full range."], "dose": "10 SLOW REPS",
+   "prompt": "Two skeletons on hands and knees in side view, one above the other: the top one rounds the back up (cat pose), the bottom one arches the back down with head up (cow pose), circular orange arrows between them showing the flow."},
+  {"kind": "move", "n": 4, "title": "GLUTE BRIDGE", "why": ["Fixes the pelvic tilt that", "makes you look shorter."], "dose": "3 × 12 REPS",
+   "prompt": "The skeleton lies on its back with knees bent and feet flat, hips lifted high so knees, hips and shoulders form a straight line (glute bridge), side view, an orange straight arrow along the line from knees to shoulders."},
+  {"kind": "move", "n": 5, "title": "CHILD'S POSE", "why": ["Lengthens your lower back", "after a day of sitting."], "dose": "HOLD 40 SEC",
+   "prompt": "The skeleton kneels and sits back on its heels, torso folded forward over the thighs, arms stretched far forward on the floor (child's pose yoga), side view, orange arrow along the spine pointing toward the hands."},
+  {"kind": "move", "n": 6, "title": "SUPERMAN HOLD", "why": ["Builds the back muscles that", "hold you upright all day."], "dose": "3 × 20 SEC",
+   "prompt": "The skeleton lies face down and lifts both straight arms and both straight legs off the floor at the same time (superman exercise), side view, small orange upward arrows at the hands and feet."}
+ ]
+}
