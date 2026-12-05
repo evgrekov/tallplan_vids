@@ -1,0 +1,7 @@
+Image 1 is a real phone video frame. Image 2 shows our character. Make ONE new image in a single pass.
+
+Recreate EXACTLY Image 1: the same vertical framing, the same phone propped on the table at face height, the same distance, the same plain apartment with beige walls and a doorway on the right, the same warm evening indoor light, the same open takeout sushi containers with rolls and dumplings at the bottom of the frame. The ONLY change: the girl is replaced by the young man from Image 2, a regular guy.
+
+Keep EXACTLY his face from Image 2: round full cheeks, soft jaw, wide round nose tip, hazel eyes, pale eyebrows and lashes, light freckles, very fair skin, no stubble, platinum-blond tight curly hair, age 19-20, and his slightly chubby build. Same pose as Image 1: he sits at the table eating, his right hand holds chopsticks with a piece of salmon sushi right at his mouth, about to bite, looking into the camera with a bored, unimpressed face. He wears an oversized faded olive-green hoodie. No makeup, no stickers, no earrings.
+
+Natural real skin with pores, no smoothing, phone sensor noise. NO text, NO captions, NO black box, NO logos anywhere. It must look like the same unedited real phone frame, not AI-perfect.

@@ -1,0 +1,37 @@
+{
+ "face": "ugc-blond (22_ugcodds), frame = Nano Banana Pro one pass from the ref first frame + face2/01_base.png (nb_2)",
+ "rules": "C-UGC-1, G01 G02 G10 G11 G19 G20 G30 G33, no app (G31 count)",
+ "ref": "user's Downloads 'video (3).mp4' (53 s, girl eating sushi reads 'Ridiculous Texts from my Husband' about a GTA VI trip), 1-to-1 format remake about GTA 6 + height",
+ "facts": "GTA VI came out Nov 19, 2026 (GTA V 2013 → '13 years'); growth hormone is released mostly in deep sleep",
+ "title": "Ridiculous Texts\nfrom my Little Brother",
+ "voice": "Umbriel",
+ "style": "A 19-year-old American guy reading his little brother's texts out loud to his phone camera while eating sushi: dry, deadpan, a little annoyed, casual, not an ad voice.",
+ "clips": [
+  "react1.mp4",
+  "react2.mp4",
+  "react3.mp4"
+ ],
+ "msgs": [
+  [
+   "them",
+   "bro cover for me. tell mom I'm sleeping at Jake's this weekend"
+  ],
+  [
+   "me",
+   "for what??"
+  ],
+  [
+   "them",
+   "me and the boys are playing GTA 6 all night. 3 nights straight"
+  ],
+  [
+   "me",
+   "you literally said you want to hit 6 ft. growth hormone peaks while you sleep"
+  ],
+  [
+   "them",
+   "it's GTA 6. we waited 13 years for this. I can grow next year"
+  ]
+ ],
+ "speed": 1.15
+}
