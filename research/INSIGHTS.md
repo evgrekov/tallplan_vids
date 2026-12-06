@@ -520,3 +520,20 @@ For TallPlan:
 - 🟢 "Grow taller while you sleep" checklist carousel (sleep posture, before bed, wake up, nutrition) - best save rate, fits our sleep content and the app's routine.
 - 🟢 Before/after cover with a real guy (our 2_ugc face, boys only G33) + "first 14 days" plan → app slide with the same plan.
 - 🔴 Don't turn these into narrated explainers or put "link in bio" sales lines in the caption.
+
+## YouTube: Adam Lyttle "How to promote your app with TikTok Slideshows" (2026-12-04, fgpGNz_VrLQ)
+
+Digest of 3 app-dev case studies (all organic, no ads, no face):
+- Jul (20 y, day job): $4.9K / 9K users in 40 days. 20 slideshows before the first breakout (800K). 60 days: 1.2M views, 6.9K shares, 22.8K profile views. 2 accounts × 6 slideshows a day, posting through a bot.
+- Hiramaru: €50K from apps with slideshows only. Pinterest aesthetic photos ("couple in nature") + emotional hook ("7 heavy questions to ask your girlfriend"). Target: 20–30K median views/post → 200–300 downloads/day → ~$1K/month per account; repeat across accounts.
+- Endy (golf app): $1K in 6 weeks. Winner = pretty photo + relatable list + caption is a question (comments). Also photo-dump "UGC" slides.
+- Gian Maurice: weekly batch: 5–8 topics the app solves × 4–6 angles (checklist, mistakes, before/after, limited time, question-led, comparison) → 8–10 slideshows per topic in one sitting, keep the best, queue over 5–7 days.
+
+Rules:
+- Slide 1 = hook; weak hook → nothing else matters. Strong hooks: specific result + time frame ("I fixed my posture in 14 days with this"), direct pain ("Stop doing this if you want X"), curiosity + number ("3 things I wish I knew before…"), comparison ("expensive way vs cheap way").
+- App woven into the story, never on slide 1 (= ad, no swipe). CTA on slide 3, not the last slide (many never reach the end).
+- Images must match the target audience + hook. Pinterest → regenerate with AI (no copyright).
+- Copy formats already viral, don't invent ("proof of concept first").
+- 🟡 Author's caveat: the channel may saturate or TikTok may cut reach.
+
+Match with our data: @wisdomibj 1.3M "180 → 187 cm, do this before bed" = result + time frame; @tallrizz app slide #4 mid-swipe; @heightgrowthtips0 app on slide 5–6.
